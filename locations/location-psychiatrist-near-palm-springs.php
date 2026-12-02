@@ -246,6 +246,18 @@ Meta Description: Searching for a top-rated psychiatrist near Palm Springs, CA? 
             </div>
         </div>
     </section>
+<?php
+$ov_office = 'palm-springs';
+$ov_heading = 'Your Psychiatrist in Palm Springs: Office, Team and First Visit';
+$ov_intro = '<p>Our Palm Springs office is on S. Paseo Dorotea, a few minutes from downtown Palm Springs. It is where many of our patients from Palm Springs, Cathedral City and Desert Hot Springs come for psychiatric evaluations, medication follow-ups, therapy and TMS.</p><p>Your first visit is a full <a href="/psychiatric-evaluation" class="text-brand-purple font-semibold">psychiatric evaluation</a>. Your clinician takes time to learn your history, past medications and what you want to change, then talks through options with you. After that, many follow-ups can move to telehealth if that suits you better.</p>';
+$ov_faqs = [
+    ['q' => 'Where is your Palm Springs office, and when is it open?', 'a' => 'We are at 560 S. Paseo Dorotea, Suite 4-A, Palm Springs, CA 92264. The office is open Monday to Friday, 9:00 AM to 5:00 PM. Call (951) 297-8375 to book.'],
+    ['q' => 'Can I get TMS therapy in Palm Springs?', 'a' => 'Yes. TMS is offered at our Palm Springs office, as well as in Rancho Mirage and Twentynine Palms. It starts with an evaluation to confirm TMS fits your situation. See <a href="/tms">TMS therapy</a> and <a href="/tms-for-ocd">TMS for OCD</a>.'],
+    ['q' => 'Do I need a referral to see a psychiatrist in Palm Springs?', 'a' => 'Usually you can call us directly. Some insurance plans ask for a referral from your primary care doctor before they cover mental health care, so check with your plan. Our <a href="/insurance-rates">insurance page</a> lists the plans we accept, including Medicare, Tricare and TriWest.'],
+    ['q' => 'Do you see teens and older adults?', 'a' => 'Yes. We see adolescents, adults and older adults. A parent or guardian usually joins a teen&#8217;s first visit. Read about <a href="/adolescent-psychiatry">teen psychiatry</a> and <a href="/geriatric-psychiatry">care for older adults</a>.']
+];
+include __DIR__ . '/../template-parts/office-visit.php';
+?>
     <!-- SERVICES GRID -->
     <section style="padding: 120px 20px; background: var(--brand-gray);">
         <div style="max-width: 1000px; margin: 0 auto; text-align: center; margin-bottom: 80px;">

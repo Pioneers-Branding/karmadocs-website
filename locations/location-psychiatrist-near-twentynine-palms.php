@@ -246,6 +246,18 @@ Meta Description: Searching for a top-rated psychiatrist near Twentynine Palms, 
             </div>
         </div>
     </section>
+<?php
+$ov_office = 'twentynine-palms';
+$ov_heading = 'Our Twentynine Palms Office: Psychiatry and TMS in the High Desert';
+$ov_intro = '<p>Our Twentynine Palms office is on 29 Palms Highway, so patients from Twentynine Palms, Joshua Tree and Yucca Valley can get psychiatric care without driving down to the Coachella Valley. The office offers psychiatric evaluations, medication management and TMS, and you can also see us by telehealth.</p><p>Many of our high desert patients are service members, veterans and their families. We accept Tricare and TriWest. Read about our <a href="/veterans-mental-health" class="text-brand-purple font-semibold">care for veterans and military families</a> and our <a href="/tricare-psychiatrist" class="text-brand-purple font-semibold">Tricare psychiatry page</a>.</p>';
+$ov_faqs = [
+    ['q' => 'Is TMS offered in Twentynine Palms?', 'a' => 'Yes. TMS therapy is offered at our Twentynine Palms office, as well as in Palm Springs and Rancho Mirage. You start with an evaluation, and our team handles insurance pre-authorization. See <a href="/tms">TMS therapy</a>.'],
+    ['q' => 'Where is the Twentynine Palms office?', 'a' => 'We are at 72724 29 Palms Hwy., Suite 107-A, Twentynine Palms, CA 92277. The office is open Monday to Friday, 9:00 AM to 5:00 PM. Call (951) 297-8375.'],
+    ['q' => 'Do you accept Tricare and TriWest?', 'a' => 'Yes. We accept Tricare and TriWest, along with Medicare and many commercial plans. Benefits differ between plans, so our team helps you check your coverage before your first visit.'],
+    ['q' => 'Do you treat PTSD and combat trauma?', 'a' => 'Yes. Our team includes clinicians with military backgrounds, and we treat PTSD with medication management and trauma-focused therapy. See <a href="/ptsd">PTSD treatment</a> and <a href="/trauma-therapy">trauma therapy</a>.']
+];
+include __DIR__ . '/../template-parts/office-visit.php';
+?>
     <!-- SERVICES GRID -->
     <section style="padding: 120px 20px; background: var(--brand-gray);">
         <div style="max-width: 1000px; margin: 0 auto; text-align: center; margin-bottom: 80px;">

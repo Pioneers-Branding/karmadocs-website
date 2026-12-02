@@ -1150,6 +1150,16 @@ require_once __DIR__ . '/includes/header.php';
 </section>
 
 
+<?php
+$ov_office = 'palm-springs';
+$ov_heading = 'Visit Our Palm Springs Psychiatry Office';
+$ov_intro = '<p>Most new patients start at our main office in Palm Springs, with two more offices in Rancho Mirage and Twentynine Palms and telehealth across California. Read more about our <a href="/psychiatrist-near-palm-springs" class="text-brand-purple font-semibold">Palm Springs psychiatry office</a>, or browse <a href="/conditions" class="text-brand-purple font-semibold">the conditions we treat</a> and <a href="/treatments" class="text-brand-purple font-semibold">our treatments</a>.</p>';
+$ov_faqs = [
+    
+];
+include __DIR__ . '/template-parts/office-visit.php';
+?>
+
 <!-- FAQ Section -->
 <section class="py-16 bg-gray-50 mb-10" id="faq">
     <div class="container mx-auto px-4 max-w-4xl">

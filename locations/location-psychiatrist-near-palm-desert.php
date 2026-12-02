@@ -246,6 +246,18 @@ Meta Description: Searching for a top-rated psychiatrist near Palm Desert, CA? K
             </div>
         </div>
     </section>
+<?php
+$ov_office = 'rancho-mirage';
+$ov_heading = 'A Psychiatrist for Palm Desert Patients, Close to Home';
+$ov_intro = '<p>We do not have an office inside Palm Desert city limits. Our Rancho Mirage office on Bob Hope Drive is the closest one for most Palm Desert residents, and it offers psychiatric evaluations, medication management, therapy and TMS. Many follow-up visits can also be done by secure telehealth from home.</p><p>Palm Desert patients come to us for <a href="/depression" class="text-brand-purple font-semibold">depression</a>, <a href="/anxiety" class="text-brand-purple font-semibold">anxiety</a>, <a href="/adhd" class="text-brand-purple font-semibold">ADHD</a>, <a href="/ptsd" class="text-brand-purple font-semibold">PTSD</a> and medication that has stopped working. Your first visit is a full psychiatric evaluation, and we check your insurance before you come in.</p>';
+$ov_faqs = [
+    ['q' => 'Is there a Karma Doctors office in Palm Desert?', 'a' => 'Our nearest office to Palm Desert is in Rancho Mirage at 35400 Bob Hope Dr., Suite 206-A, Rancho Mirage, CA 92270. We also have offices in Palm Springs and Twentynine Palms, and we offer telehealth across California.'],
+    ['q' => 'Can I get TMS near Palm Desert?', 'a' => 'Yes. TMS therapy is offered at our Rancho Mirage office, which is the closest to Palm Desert, and at our Palm Springs and Twentynine Palms offices. Start with the <a href="/tms-quiz">TMS quiz</a> or call us to book an evaluation.'],
+    ['q' => 'Can Palm Desert patients be seen by telehealth?', 'a' => 'Yes. Many medication follow-ups and therapy sessions can be done by secure video. Some medications, such as stimulants, have extra rules and may need an in-person visit first. See <a href="/telehealth-psychiatry">telehealth psychiatry</a>.'],
+    ['q' => 'What insurance do you accept?', 'a' => 'We accept many plans, including Aetna, Anthem, Blue Shield of California, Cigna, Health Net, IEHP, Medicare, Optum, United Healthcare, Desert Oasis Healthcare, Tricare and TriWest. The full list is on our <a href="/insurance-rates">insurance and rates page</a>.']
+];
+include __DIR__ . '/../template-parts/office-visit.php';
+?>
     <!-- SERVICES GRID -->
     <section style="padding: 120px 20px; background: var(--brand-gray);">
         <div style="max-width: 1000px; margin: 0 auto; text-align: center; margin-bottom: 80px;">
