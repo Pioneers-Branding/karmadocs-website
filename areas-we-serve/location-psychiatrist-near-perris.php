@@ -1,7 +1,7 @@
 <?php
 $page_key = 'location';
-$page_title = "Psychiatrist Near Perris, CA | Karma Doctors";
-$meta_desc = "Looking for a psychiatrist near Perris, CA? Karma Doctors offers TMS therapy, medication management, and personalized mental health care.";
+$page_title = "Psychiatrist Near Perris, CA | TMS & Telehealth | KDA";
+$meta_desc = "Looking for a psychiatrist near Perris, CA? Karma Doctors offers psychiatric evaluations, medication management, telehealth and TMS. Call (951) 297-8375.";
 require_once __DIR__ . '/../includes/header.php';
 ?>
 <main id="main" class="site-main" role="main">

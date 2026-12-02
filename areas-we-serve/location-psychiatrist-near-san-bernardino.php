@@ -1,7 +1,7 @@
 <?php
 $page_key = 'location';
 $page_title = "Psychiatrist Near San Bernardino, CA | Karma Doctors";
-$meta_desc = "Looking for a psychiatrist near San Bernardino, CA? Karma Doctors offers TMS therapy, medication management, and personalized mental health care.";
+$meta_desc = "Need a psychiatrist near San Bernardino, CA? Karma Doctors offers evaluations, medication management, telehealth and FDA-cleared TMS. Call (951) 297-8375.";
 require_once __DIR__ . '/../includes/header.php';
 ?>
 <main id="main" class="site-main" role="main">

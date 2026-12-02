@@ -1,7 +1,7 @@
 <?php
 $page_key = 'location';
-$page_title = "Psychiatrist Near Rancho Mirage, CA | Karma Doctors";
-$meta_desc = "Looking for a psychiatrist near Rancho Mirage, CA? Karma Doctors offers TMS therapy, medication management, and personalized mental health care.";
+$page_title = "Rancho Mirage Psychiatrist & TMS Office | Karma Doctors";
+$meta_desc = "Karma Doctors & Associates has an office in Rancho Mirage, CA, offering psychiatric evaluations, medication management, therapy and TMS. Call (951) 297-8375.";
 require_once __DIR__ . '/../includes/header.php';
 ?>
 <main id="main" class="site-main" role="main">

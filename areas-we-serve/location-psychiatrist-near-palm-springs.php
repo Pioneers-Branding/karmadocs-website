@@ -1,7 +1,7 @@
 <?php
 $page_key = 'location';
-$page_title = "Psychiatrist Near Palm Springs, CA | Karma Doctors";
-$meta_desc = "Looking for a psychiatrist near Palm Springs, CA? Karma Doctors offers TMS therapy, medication management, and personalized mental health care.";
+$page_title = "Palm Springs Psychiatrist & TMS Office | Karma Doctors";
+$meta_desc = "Karma Doctors & Associates has an office in Palm Springs, CA, offering psychiatric evaluations, medication management, therapy and TMS. Call (951) 297-8375.";
 require_once __DIR__ . '/../includes/header.php';
 ?>
 <main id="main" class="site-main" role="main">

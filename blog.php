@@ -1,5 +1,6 @@
 <?php
 $page_key = 'blog';
+require_once __DIR__ . '/includes/config.php';
 require_once __DIR__ . '/includes/blog-data.php';
 
 $per_page   = 9;
@@ -14,8 +15,14 @@ $posts = $data['posts'];
 
 $page_title = $active_cat !== ''
     ? $active_cat . ' Articles | Karma Doctors Blog'
-    : 'Mental Health Blog & Insights | Karma Doctors & Associates';
-$meta_desc = 'Expert articles on TMS therapy, depression, anxiety, ADHD, PTSD and mental health from the psychiatric team at Karma Doctors & Associates.';
+    : get_page_title('blog');
+$meta_desc = get_meta_description('blog');
+if ($active_cat === '' && $data['page'] > 1) {
+    // Paginated archive pages are their own URLs: self-canonical, distinct title.
+    $page_title = 'Mental Health Blog, Page ' . (int) $data['page'] . ' | Karma Doctors';
+    $meta_desc = 'Page ' . (int) $data['page'] . ' of ' . $meta_desc;
+    $canonical_url = 'https://karmadocs.com/blog?paged=' . (int) $data['page'];
+}
 
 /** Build a listing URL that keeps the active category. */
 function blog_page_url($page, $cat) {
