@@ -23,8 +23,8 @@ require_once __DIR__ . '/includes/header.php';
                 </span>
             </div>
             <h1 class="font-sans text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight drop-shadow-lg tracking-tight hero-anim hero-up hero-d1">
-                TMS Therapy <br class="hidden md:block">for <span
-                    class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-yellow-300">Depression</span>
+                TMS Therapy for <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-yellow-300">Depression</span> <br class="hidden md:block">in Palm Springs
             </h1>
             <p class="text-lg md:text-xl text-gray-100 max-w-2xl mx-auto font-medium leading-relaxed drop-shadow-md opacity-90 hero-anim hero-up hero-d2">
                 When antidepressants fail, TMS offers a new path forward. An FDA-cleared, non-invasive breakthrough that
@@ -35,6 +35,10 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="<?php echo url('contact'); ?>"
                     class="px-8 py-3.5 rounded-full bg-brand-orange hover:bg-brand-orangeHover text-white font-bold uppercase tracking-wider transition-all shadow-lg hover:shadow-brand-orange/50 hover:-translate-y-1">
                     Am I a Candidate?
+                </a>
+                <a href="tel:+19512978375"
+                    class="px-8 py-3.5 rounded-full border-2 border-white text-white hover:bg-white hover:text-brand-purple font-bold uppercase tracking-wider transition-all shadow-lg hover:-translate-y-1">
+                    <i class="fas fa-phone-alt mr-2"></i>(951) 297-8375
                 </a>
             </div>
         </div>
@@ -538,4 +542,5 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- Content Rich Footer from Index -->
+    <?php $related = [['tms-for-ocd', 'TMS for OCD'], ['tms-vs-antidepressants', 'TMS vs. antidepressants'], ['medicare-psychiatrist', 'Medicare and TMS'], ['tricare-psychiatrist', 'Tricare and TMS'], ['tms-quiz', 'TMS pre-screening quiz'], ['is-tms-therapy-covered-by-insurance-complete-guide-for', 'Is TMS covered by insurance?']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>

@@ -15,11 +15,15 @@ require_once __DIR__ . '/includes/header.php';
 
         <div class="container mx-auto px-6 relative z-10 text-center">
             <h1 class="font-sans text-4xl md:text-6xl font-bold mb-4 text-white drop-shadow-lg hero-anim hero-up">
-                Insurance & Rates
+                Insurance &amp; Rates for Psychiatry and TMS
             </h1>
             <p class="text-xl text-gray-100 max-w-2xl mx-auto font-medium hero-anim hero-up hero-d1">
                 Transparent information about our pricing, accepted insurance plans, and payment policies.
             </p>
+            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:+19512978375" class="px-8 py-3.5 rounded-full bg-brand-orange hover:bg-brand-orangeHover text-white font-bold tracking-wider transition-all shadow-lg"><i class="fas fa-phone-alt mr-2"></i>Verify Benefits: (951) 297-8375</a>
+                <a href="<?php echo url('contact'); ?>" class="px-8 py-3.5 rounded-full bg-white text-brand-purple hover:bg-gray-100 font-bold tracking-wider transition-all shadow-lg">Request an Appointment</a>
+            </div>
         </div>
     </section>
 
@@ -126,4 +130,6 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- Footer -->
+    <?php $related = [['medicare-psychiatrist', 'Psychiatrist that accepts Medicare'], ['tricare-psychiatrist', 'Tricare and TriWest psychiatry'], ['does-medicare-cover-tms-therapy', 'Does Medicare cover TMS?'], ['does-aetna-cover-tms-therapy', 'Does Aetna cover TMS?'], ['does-cigna-cover-tms-therapy', 'Does Cigna cover TMS?'], ['faq', 'Insurance FAQ']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php include __DIR__ . '/template-parts/cta-band.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>

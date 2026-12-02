@@ -47,6 +47,14 @@ require_once __DIR__ . '/includes/header.php';
                     class="px-8 py-3.5 rounded-full bg-brand-orange hover:bg-brand-orangeHover text-white font-bold uppercase tracking-wider transition-all shadow-lg hover:shadow-brand-orange/50 hover:-translate-y-1">
                     Explore FDA-Cleared Protocols
                 </a>
+                <a href="<?php echo url('contact'); ?>"
+                    class="px-8 py-3.5 rounded-full bg-white text-brand-purple hover:bg-gray-100 font-bold uppercase tracking-wider transition-all shadow-lg hover:-translate-y-1">
+                    Book an Evaluation
+                </a>
+                <a href="tel:+19512978375"
+                    class="px-8 py-3.5 rounded-full border-2 border-white text-white hover:bg-white hover:text-brand-purple font-bold uppercase tracking-wider transition-all shadow-lg hover:-translate-y-1">
+                    <i class="fas fa-phone-alt mr-2"></i>(951) 297-8375
+                </a>
                 
             </div>
         </div>
@@ -851,4 +859,6 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- Footer -->
+    <?php $related = [['psychiatric-evaluation', 'Start with a psychiatric evaluation'], ['therapy', 'Therapy for anxiety in Palm Springs'], ['medication-management', 'Anxiety medication management'], ['telehealth-psychiatry', 'Telehealth psychiatry visits'], ['physical-symptoms-of-anxiety-most-people-dont-recognize', 'Physical symptoms of anxiety'], ['faq', 'Patient FAQ']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php include __DIR__ . '/template-parts/cta-band.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>

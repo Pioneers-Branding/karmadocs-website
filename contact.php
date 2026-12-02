@@ -13,7 +13,7 @@ require_once __DIR__ . '/includes/header.php';
 
     <div class="container mx-auto px-4 relative z-10 text-center">
         <h1 class="text-3xl md:text-5xl font-bold text-white mb-4 font-sans tracking-tight hero-anim hero-up">
-            Contact Us</h1>
+            Contact Our Palm Springs Psychiatry Team</h1>
         <nav class="flex justify-center hero-anim hero-up hero-d1" aria-label="Breadcrumb">
             <ol class="inline-flex items-center space-x-1 md:space-x-3 text-sm font-medium text-white/80">
                 <li class="inline-flex items-center">

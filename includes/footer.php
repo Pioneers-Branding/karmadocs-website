@@ -133,6 +133,12 @@ require_once __DIR__ . '/config.php';
                         <li><a href="<?php echo url('about'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">About Us</a></li>
                         <li><a href="<?php echo url('about#team'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Our Team</a></li>
                         <li><a href="<?php echo url('tms'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">TMS Therapy</a></li>
+                        <li><a href="<?php echo url('psychiatric-evaluation'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Psychiatric Evaluation</a></li>
+                        <li><a href="<?php echo url('medication-management'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Medication Management</a></li>
+                        <li><a href="<?php echo url('therapy'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Therapy &amp; Counseling</a></li>
+                        <li><a href="<?php echo url('telehealth-psychiatry'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Telehealth Psychiatry</a></li>
+                        <li><a href="<?php echo url('insurance-rates'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Insurance &amp; Rates</a></li>
+                        <li><a href="<?php echo url('faq'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">FAQ</a></li>
                     </ul>
                 </div>
 
@@ -229,6 +235,13 @@ require_once __DIR__ . '/config.php';
         </div>
     </div>
 </footer>
+
+<!-- Sticky mobile call / book bar -->
+<div class="h-16 lg:hidden" aria-hidden="true"></div>
+<div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-white border-t border-gray-200 shadow-[0_-4px_12px_rgba(0,0,0,0.08)] grid grid-cols-2 gap-2 p-2">
+    <a href="tel:+19512978375" class="flex items-center justify-center rounded-xl bg-brand-orange text-white font-bold text-sm py-3"><i class="fas fa-phone-alt mr-2"></i> Call Now</a>
+    <a href="<?php echo url('contact'); ?>" class="flex items-center justify-center rounded-xl bg-brand-purple text-white font-bold text-sm py-3">Book Online</a>
+</div>
 
 <!-- Scripts -->
 <script src="<?php echo url('assets/vendor/aos/aos.js'); ?>?v=20261017" defer></script>

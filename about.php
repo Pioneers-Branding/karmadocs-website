@@ -17,7 +17,7 @@ require_once __DIR__ . '/includes/header.php';
     <div class="container mx-auto px-6 relative z-10 pt-20">
         <div class="max-w-3xl">
             <h1 class="font-sans text-4xl md:text-6xl font-bold mb-6 leading-tight text-white drop-shadow-md hero-anim hero-right">
-                Empowering Minds. <br><span class="text-brand-orange">Enhancing Lives.</span>
+                About Karma Doctors: <br><span class="text-brand-orange">Psychiatry in Palm Springs</span>
             </h1>
 
             <!-- SVG Divider -->
