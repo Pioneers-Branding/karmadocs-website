@@ -14,13 +14,13 @@ $data  = get_blog_posts_paged($paged, $per_page, $active_cat);
 $posts = $data['posts'];
 
 $page_title = $active_cat !== ''
-    ? $active_cat . ' Articles | Karma Doctors Blog'
+    ? $active_cat . ' Articles' . ($data['page'] > 1 ? ', Page ' . (int) $data['page'] : '') . ' | Karma Doctors Blog'
     : get_page_title('blog');
 $meta_desc = get_meta_description('blog');
 if ($active_cat === '' && $data['page'] > 1) {
     // Paginated archive pages are their own URLs: self-canonical, distinct title.
     $page_title = 'Mental Health Blog, Page ' . (int) $data['page'] . ' | Karma Doctors';
-    $meta_desc = 'Page ' . (int) $data['page'] . ' of ' . $meta_desc;
+    $meta_desc = 'Page ' . (int) $data['page'] . ' of the Karma Doctors & Associates blog: articles on TMS therapy, depression, anxiety, ADHD, PTSD and insurance from our Palm Springs psychiatry team.';
     $canonical_url = 'https://karmadocs.com/blog?paged=' . (int) $data['page'];
 }
 
