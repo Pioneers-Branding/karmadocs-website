@@ -83,6 +83,24 @@ foreach ($area_files as $file) {
     echo "  </url>\n";
 }
 
+// Blog listing pages: pagination and category views (self-canonical listing URLs).
+$listing = [];
+$blog_total = get_blog_posts_paged(1, 9, '')['total_pages'];
+for ($i = 2; $i <= $blog_total; $i++) { $listing[] = '/blog?' . http_build_query(['paged' => $i]); }
+foreach (get_blog_categories() as $cat_name => $cat_count) {
+    $pages_in_cat = get_blog_posts_paged(1, 9, $cat_name)['total_pages'];
+    for ($i = 1; $i <= $pages_in_cat; $i++) {
+        $q = ['cat' => $cat_name];
+        if ($i > 1) { $q['paged'] = $i; }
+        $listing[] = '/blog?' . http_build_query($q);
+    }
+}
+$blog_mod = !empty($posts[0]['date_iso']) ? $posts[0]['date_iso'] : date('Y-m-d');
+foreach ($listing as $path) {
+    $loc = htmlspecialchars($base . $path, ENT_XML1, 'UTF-8');
+    echo "  <url>\n    <loc>{$loc}</loc>\n    <lastmod>{$blog_mod}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.4</priority>\n  </url>\n";
+}
+
 foreach ($posts as $post) {
     $loc = htmlspecialchars($base . '/' . $post['slug'], ENT_XML1, 'UTF-8');
     $lastmod = !empty($post['date_iso']) ? $post['date_iso'] : '';

@@ -24,6 +24,16 @@ if ($active_cat === '' && $data['page'] > 1) {
     $canonical_url = 'https://karmadocs.com/blog?paged=' . (int) $data['page'];
 }
 
+if ($active_cat !== '') {
+    // Category views are their own listing pages: self-canonical, distinct description.
+    $kd_q = ['cat' => $active_cat];
+    if ($data['page'] > 1) { $kd_q['paged'] = (int) $data['page']; }
+    $canonical_url = 'https://karmadocs.com/blog?' . http_build_query($kd_q);
+    $meta_desc = ($data['page'] > 1 ? 'Page ' . (int) $data['page'] . ': ' : '')
+        . $active_cat . ' articles from the Karma Doctors & Associates psychiatry team in Palm Springs, CA: plain guides on symptoms, treatment and insurance.';
+    if (strlen($meta_desc) < 140) { $meta_desc .= ' Call (951) 297-8375.'; }
+}
+
 /** Build a listing URL that keeps the active category. */
 function blog_page_url($page, $cat) {
     $q = [];

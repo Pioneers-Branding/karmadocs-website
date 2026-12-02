@@ -172,7 +172,7 @@ function get_blog_index() {
             'author' => 'Karma Doctors Team',
             'date' => 'July 14, 2026',
             'date_iso' => '2026-07-14',
-            'category' => 'Uncategorized',
+            'category' => 'TMS Therapy',
             'image' => '/assets/blog/chatgpt-image-jul-14-2026-03-28-20-pm.webp',
             'excerpt' => 'If you’ve been considering TMS therapy in Palm Springs for depression, anxiety, OCD, or PTSD, chances are you’ve asked one important question: “Does TMS therapy hurt?” It’s one of the most common concerns people have...',
             'meta_desc' => 'Does TMS therapy hurt? Learn what a session feels like, common mild discomfort, and how clinicians adjust treatment. Book a TMS consultation in Palm Springs.',
