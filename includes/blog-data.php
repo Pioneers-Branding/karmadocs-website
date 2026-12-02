@@ -422,7 +422,7 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/freepik-calm-psychiatrist-office-modern-tidy-desk-comforta-4.webp',
             'excerpt' => '📋 Table of Contents Understanding psychiatrist costs helps you plan for care. Learn more about finding the best psychiatrist in California for your needs. If you’re exploring TMS Therapy, read about TMS cost without...',
-            'meta_title' => 'How Much Does a Psychiatrist Cost Without Insurance?',
+            'meta_title' => 'How Much Does a Psychiatrist Cost? Out-of-Pocket Guide',
             'meta_desc' => 'How much does a psychiatrist cost? See typical visit costs with and without insurance, what changes the price, and ways to make care affordable in California.',
         ],
         [
