@@ -206,9 +206,7 @@ Meta Description: Searching for a top-rated psychiatrist near Indio, CA? Karma D
                     <div>
                         <h4
                             style="font-weight: 800; color: var(--brand-dark); font-size: 20px; margin-bottom: 8px; display: inline-flex; align-items: center; gap: 8px; justify-content: center; flex-wrap: wrap;">
-                            Palm Springs <span
-                                style="background: var(--brand-orange); color: white; font-size: 11px; padding: 2px 10px; border-radius: 10px; font-weight: 800; text-transform: uppercase; white-space: nowrap;">Closest
-                                Office</span></h4>
+                            Palm Springs</h4>
                         <p style="color: #6B7280; font-size: 15px; line-height: 1.6; max-width: 280px; margin: 0 auto;">
                             560 S. Paseo Dorotea, Suite 4-A Palm Springs, CA 92264</p>
                     </div>
@@ -220,7 +218,9 @@ Meta Description: Searching for a top-rated psychiatrist near Indio, CA? Karma D
                         2</div>
                     <div>
                         <h4 style="font-weight: 800; color: var(--brand-dark); font-size: 20px; margin-bottom: 8px;">
-                            Rancho Mirage</h4>
+                            Rancho Mirage <span
+                                style="background: var(--brand-orange); color: white; font-size: 11px; padding: 2px 10px; border-radius: 10px; font-weight: 800; text-transform: uppercase; white-space: nowrap;">Closest
+                                Office</span></h4>
                         <p style="color: #6B7280; font-size: 15px; line-height: 1.6; max-width: 280px; margin: 0 auto;">
                             35400 Bob Hope Dr. Suite 206-A Rancho Mirage, CA 92270</p>
                     </div>
