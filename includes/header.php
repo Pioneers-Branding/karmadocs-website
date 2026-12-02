@@ -101,89 +101,7 @@ $is_active = function($key) use ($page_key) {
     <meta name="facebook-domain-verification" content="zgpw5nbikaspzue5i5cgtacxo1gt49" />
     <?php endif; ?>
 
-    <script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
- {
- "@type": ["MedicalBusiness", "MedicalOrganization"],
- "@id": "https://karmadocs.com/#palm-springs",
- "name": "Karma Doctors & Associates — Palm Springs",
- "url": "https://karmadocs.com/",
- "telephone": "+1-951-297-8375",
- "email": "contact@karmadocs.com",
- "image": "<?php echo url('assets/cloudinary/Karma-Docs-Logo-Horizental_w48ja1.webp'); ?>",
- "logo": "<?php echo url('assets/cloudinary/Logo-2_bchwgb.webp'); ?>",
- "priceRange": "$$",
- "description": "Double board-certified psychiatry and FDA-cleared TMS therapy.",
- "medicalSpecialty": [
- { "@type": "MedicalSpecialty", "name": "Psychiatry" },
- { "@type": "MedicalSpecialty", "name": "Addiction Medicine" }
- ],
- "address": {
- "@type": "PostalAddress",
- "streetAddress": "560 S Paseo Dorotea, Suite 4-A",
- "addressLocality": "Palm Springs",
- "addressRegion": "CA",
- "postalCode": "92264",
- "addressCountry": "US"
- },
- "geo": {
- "@type": "GeoCoordinates",
- "latitude": 33.8189,
- "longitude": -116.5453
- },
- "openingHoursSpecification": [{
- "@type": "OpeningHoursSpecification",
- "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
- "opens": "09:00",
- "closes": "17:00"
- }],
- "aggregateRating": {
- "@type": "AggregateRating",
- "ratingValue": "4.9",
- "reviewCount": "50"
- }
- },
- {
- "@type": ["Physician", "Person"],
- "@id": "https://karmadocs.com/#dr-sunder",
- "name": "Dr. Keerthy Sunder, MD",
- "jobTitle": "Double Board-Certified Psychiatrist",
- "description": "Double Board-Certified Psychiatrist with 20+ years of experience...",
- "image": "<?php echo url('assets/cloudinary/4990c7a6-07b7-48c2-9a5f-cd188d2ad944.webp'); ?>",
- "medicalSpecialty": [
- { "@type": "MedicalSpecialty", "name": "Psychiatry" },
- { "@type": "MedicalSpecialty", "name": "Addiction Medicine" }
- ],
- "alumniOf": {
- "@type": "EducationalOrganization",
- "name": "Mayo Clinic"
- },
- "worksFor": { "@id": "https://karmadocs.com/#palm-springs" },
- "sameAs": ["https://www.healthgrades.com/physician/dr-rajagopal-keerthy-sunder-yhxfj"]
- },
- {
- "@type": ["MedicalProcedure", "Service"],
- "@id": "https://karmadocs.com/#tms",
- "name": "TMS Therapy",
- "description": "FDA-cleared, non-invasive treatment using focused magnetic pulses.",
- "procedureType": {
- "@type": "MedicalProcedureType",
- "name": "NoninvasiveProcedure"
- },
- "provider": { "@id": "https://karmadocs.com/#palm-springs" }
- },
- {
- "@type": "Service",
- "@id": "https://karmadocs.com/#medication-management",
- "name": "Medication Management",
- "url": "https://karmadocs.com/medication-management",
- "provider": { "@id": "https://karmadocs.com/#palm-springs" }
- }
- ]
-}
-</script>
+<?php require __DIR__ . '/seo-head.php'; ?>
 
     <!-- Fonts (self-hosted + preloaded) -->
     <link rel="preload" as="font" type="font/woff2" href="<?php echo url('assets/fonts/montserrat.woff2'); ?>" crossorigin>
@@ -252,27 +170,34 @@ $is_active = function($key) use ($page_key) {
 
                 <!-- Services Dropdown -->
                 <div class="group relative py-2">
-                    <button class="<?php echo $is_active(['medication-management', 'tms']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
+                    <button class="<?php echo $is_active(['medication-management', 'tms', 'psychiatric-evaluation', 'tms-for-ocd', 'therapy', 'telehealth-psychiatry']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
                         Services
                         <i class="fas fa-chevron-down text-[10px] text-gray-400 group-hover:text-brand-purple group-hover:rotate-180 transition-transform"></i>
                     </button>
                     <div class="absolute top-full left-0 pt-2 w-60 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                         <div class="bg-white rounded-xl shadow-xl border border-gray-100 py-2">
+                            <a href="<?php echo url('psychiatric-evaluation'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Psychiatric Evaluation</a>
                             <a href="<?php echo url('medication-management'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Medication Management</a>
                             <a href="<?php echo url('tms'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">TMS Therapy</a>
+                            <a href="<?php echo url('tms-for-ocd'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">TMS for OCD</a>
+                            <a href="<?php echo url('therapy'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Therapy &amp; Counseling</a>
+                            <a href="<?php echo url('telehealth-psychiatry'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Telehealth Psychiatry</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Patient Resources Dropdown -->
                 <div class="group relative py-2">
-                    <button class="<?php echo $is_active(['insurance-rates', 'patient-education', 'blog', 'single-blog']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
+                    <button class="<?php echo $is_active(['insurance-rates', 'patient-education', 'blog', 'single-blog', 'medicare-psychiatrist', 'tricare-psychiatrist', 'faq']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
                         Patient Resources
                         <i class="fas fa-chevron-down text-[10px] text-gray-400 group-hover:text-brand-purple group-hover:rotate-180 transition-transform"></i>
                     </button>
                     <div class="absolute top-full left-0 pt-2 w-60 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                         <div class="bg-white rounded-xl shadow-xl border border-gray-100 py-2">
                             <a href="<?php echo url('insurance-rates'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Insurance & Rates</a>
+                            <a href="<?php echo url('medicare-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Medicare Patients</a>
+                            <a href="<?php echo url('tricare-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Tricare &amp; TriWest</a>
+                            <a href="<?php echo url('faq'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">FAQ</a>
                             <a href="<?php echo url('patient-education'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Patient Education</a>
                             <a href="<?php echo url('blog'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Blogs</a>
                             <a href="https://sunderfoundation.org/" target="_blank" rel="noopener" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800 border-t border-gray-100 mt-1 pt-3">
@@ -335,8 +260,12 @@ $is_active = function($key) use ($page_key) {
                         </span>
                     </summary>
                     <div class="flex flex-col pl-4 mt-5 space-y-5 text-xs font-semibold text-gray-500 border-l border-brand-orange/30 animate-fade-in-up">
+                        <a href="<?php echo url('psychiatric-evaluation'); ?>" class="block hover:text-brand-purple transition-colors">Psychiatric Evaluation</a>
                         <a href="<?php echo url('medication-management'); ?>" class="block hover:text-brand-purple transition-colors">Medication Management</a>
                         <a href="<?php echo url('tms'); ?>" class="block hover:text-brand-purple transition-colors">TMS Therapy</a>
+                        <a href="<?php echo url('tms-for-ocd'); ?>" class="block hover:text-brand-purple transition-colors">TMS for OCD</a>
+                        <a href="<?php echo url('therapy'); ?>" class="block hover:text-brand-purple transition-colors">Therapy &amp; Counseling</a>
+                        <a href="<?php echo url('telehealth-psychiatry'); ?>" class="block hover:text-brand-purple transition-colors">Telehealth Psychiatry</a>
                     </div>
                 </details>
 
@@ -350,6 +279,9 @@ $is_active = function($key) use ($page_key) {
                     </summary>
                     <div class="flex flex-col pl-4 mt-5 space-y-5 text-xs font-semibold text-gray-500 border-l border-brand-orange/30 animate-fade-in-up">
                         <a href="<?php echo url('insurance-rates'); ?>" class="block hover:text-brand-purple transition-colors">Insurance & Rates</a>
+                        <a href="<?php echo url('medicare-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Medicare Patients</a>
+                        <a href="<?php echo url('tricare-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Tricare &amp; TriWest</a>
+                        <a href="<?php echo url('faq'); ?>" class="block hover:text-brand-purple transition-colors">FAQ</a>
                         <a href="<?php echo url('patient-education'); ?>" class="block hover:text-brand-purple transition-colors">Patient Education</a>
                         <a href="<?php echo url('blog'); ?>" class="block hover:text-brand-purple transition-colors">Blogs</a>
                         <a href="https://sunderfoundation.org/" target="_blank" rel="noopener" class="flex items-center gap-2 hover:text-brand-purple transition-colors">
