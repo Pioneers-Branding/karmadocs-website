@@ -987,15 +987,7 @@ Meta Description: Searching for a top-rated psychiatrist near Rancho Mirage, CA?
                     <details class="faq-item">
                         <summary>How far is Karma Doctors from Rancho Mirage?</summary>
                         <div class="faq-answer">
-                            <p>Our nearest location in Rancho Mirage is just a short 15-minute drive from central Rancho
-                                Mirage via
-                                Highway
-                                111. We also have offices in Palm Springs and Twentynine Palms, giving Rancho Mirage
-                                residents
-                                multiple
-                                convenient options for world-class psychiatric care without a long commute to a major
-                                metropolitan
-                                hub.</p>
+                            <p>Our Rancho Mirage office is right in town at 35400 Bob Hope Dr., Suite 206-A. We also see patients at our other two offices and by secure telehealth, so you can pick what fits your week.</p>
                         </div>
                     </details>
 
@@ -1013,9 +1005,7 @@ Meta Description: Searching for a top-rated psychiatrist near Rancho Mirage, CA?
                                 TMS (PrTMS), which uses your unique brain map (qEEG) to tailor each session. This
                                 advanced
                                 therapy
-                                is available at our Rancho Mirage and Palm Springs locations, both easily accessible
-                                from
-                                Rancho Mirage.</p>
+                                is offered at all three of our offices: Palm Springs, Rancho Mirage and Twentynine Palms.</p>
                         </div>
                     </details>
 

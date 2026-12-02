@@ -986,15 +986,7 @@ Meta Description: Searching for a top-rated psychiatrist near Palm Springs, CA? 
                     <details class="faq-item">
                         <summary>How far is Karma Doctors from Palm Springs?</summary>
                         <div class="faq-answer">
-                            <p>Our nearest location in Rancho Mirage is just a short 15-minute drive from central Palm
-                                Springs via
-                                Highway
-                                111. We also have offices in Palm Springs and Twentynine Palms, giving Palm Springs
-                                residents
-                                multiple
-                                convenient options for world-class psychiatric care without a long commute to a major
-                                metropolitan
-                                hub.</p>
+                            <p>Our Palm Springs office is right in town at 560 S. Paseo Dorotea, Suite 4-A. We also see patients at our other two offices and by secure telehealth, so you can pick what fits your week.</p>
                         </div>
                     </details>
 
@@ -1012,9 +1004,7 @@ Meta Description: Searching for a top-rated psychiatrist near Palm Springs, CA? 
                                 TMS (PrTMS), which uses your unique brain map (qEEG) to tailor each session. This
                                 advanced
                                 therapy
-                                is available at our Rancho Mirage and Palm Springs locations, both easily accessible
-                                from
-                                Palm Springs.</p>
+                                is offered at all three of our offices: Palm Springs, Rancho Mirage and Twentynine Palms.</p>
                         </div>
                     </details>
 

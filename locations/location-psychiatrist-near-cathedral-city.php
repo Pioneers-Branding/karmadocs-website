@@ -986,15 +986,7 @@ Meta Description: Searching for a top-rated psychiatrist near Cathedral City, CA
                     <details class="faq-item">
                         <summary>How far is Karma Doctors from Cathedral City?</summary>
                         <div class="faq-answer">
-                            <p>Our nearest location in Rancho Mirage is just a short 15-minute drive from central
-                                Cathedral City via
-                                Highway
-                                111. We also have offices in Palm Springs and Twentynine Palms, giving Cathedral City
-                                residents
-                                multiple
-                                convenient options for world-class psychiatric care without a long commute to a major
-                                metropolitan
-                                hub.</p>
+                            <p>For most people in Cathedral City, our closest offices are Palm Springs (560 S. Paseo Dorotea, Suite 4-A) and Rancho Mirage (35400 Bob Hope Dr., Suite 206-A). We have three offices in all: Palm Springs, Rancho Mirage and Twentynine Palms. Follow-up visits can often be done by secure telehealth, which saves the drive.</p>
                         </div>
                     </details>
 
@@ -1012,9 +1004,7 @@ Meta Description: Searching for a top-rated psychiatrist near Cathedral City, CA
                                 TMS (PrTMS), which uses your unique brain map (qEEG) to tailor each session. This
                                 advanced
                                 therapy
-                                is available at our Rancho Mirage and Palm Springs locations, both easily accessible
-                                from
-                                Cathedral City.</p>
+                                is offered at all three of our offices: Palm Springs, Rancho Mirage and Twentynine Palms.</p>
                         </div>
                     </details>
 
