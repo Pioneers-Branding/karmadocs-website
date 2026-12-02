@@ -108,7 +108,7 @@ $is_active = function($key) use ($page_key) {
     <link rel="stylesheet" href="<?php echo url('assets/css/fonts.css'); ?>?v=20261017">
 
     <!-- Site styles: prebuilt Tailwind, subset Font Awesome, AOS, custom -->
-    <link rel="stylesheet" href="<?php echo url('assets/css/tailwind.min.css'); ?>?v=20261017">
+    <link rel="stylesheet" href="<?php echo url('assets/css/tailwind.min.css'); ?>?v=20261203">
     <link rel="stylesheet" href="<?php echo url('assets/css/fontawesome.min.css'); ?>?v=20261017">
     <link rel="stylesheet" href="<?php echo url('assets/vendor/aos/aos.css'); ?>?v=20261017">
     <link rel="stylesheet" href="<?php echo url('style.css'); ?>?v=20261017">

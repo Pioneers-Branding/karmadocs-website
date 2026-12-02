@@ -25,13 +25,21 @@ $static_pages = [
     ['path' => '/areas-we-serve', 'changefreq' => 'monthly', 'priority' => '0.8'],
     ['path' => '/research-publications', 'changefreq' => 'monthly', 'priority' => '0.8'],
     ['path' => '/blog', 'changefreq' => 'weekly', 'priority' => '0.8'],
+    ['path' => '/psychiatric-evaluation', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/therapy', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/telehealth-psychiatry', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/tms-for-ocd', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/tms-vs-antidepressants', 'changefreq' => 'monthly', 'priority' => '0.8'],
+    ['path' => '/medicare-psychiatrist', 'changefreq' => 'monthly', 'priority' => '0.8'],
+    ['path' => '/tricare-psychiatrist', 'changefreq' => 'monthly', 'priority' => '0.8'],
+    ['path' => '/faq', 'changefreq' => 'monthly', 'priority' => '0.7'],
     ['path' => '/tms-quiz', 'changefreq' => 'monthly', 'priority' => '0.7'],
     ['path' => '/client-forms', 'changefreq' => 'monthly', 'priority' => '0.6'],
     ['path' => '/privacy-policy', 'changefreq' => 'yearly', 'priority' => '0.3'],
     ['path' => '/terms-conditions', 'changefreq' => 'yearly', 'priority' => '0.3'],
 ];
 
-$area_files = glob(__DIR__ . '/areas-we-serve/location-psychiatrist-near-*.php');
+$area_files = glob(__DIR__ . '/locations/location-psychiatrist-near-*.php');
 sort($area_files);
 
 $posts = get_all_blog_posts();
@@ -40,9 +48,14 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
 echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
 
 foreach ($static_pages as $page) {
+    $file = __DIR__ . ($page['path'] === '/' ? '/index' : $page['path']) . '.php';
+    if (!is_file($file)) {
+        continue;
+    }
     $loc = htmlspecialchars($base . $page['path'], ENT_XML1, 'UTF-8');
     echo "  <url>\n";
     echo "    <loc>{$loc}</loc>\n";
+    echo "    <lastmod>" . date('Y-m-d', filemtime($file)) . "</lastmod>\n";
     echo "    <changefreq>{$page['changefreq']}</changefreq>\n";
     echo "    <priority>{$page['priority']}</priority>\n";
     echo "  </url>\n";
@@ -53,6 +66,7 @@ foreach ($area_files as $file) {
     $loc = htmlspecialchars($base . '/' . $slug, ENT_XML1, 'UTF-8');
     echo "  <url>\n";
     echo "    <loc>{$loc}</loc>\n";
+    echo "    <lastmod>" . date('Y-m-d', filemtime($file)) . "</lastmod>\n";
     echo "    <changefreq>monthly</changefreq>\n";
     echo "    <priority>0.7</priority>\n";
     echo "  </url>\n";
