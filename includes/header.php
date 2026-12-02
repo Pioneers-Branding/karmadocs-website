@@ -142,7 +142,7 @@ $is_active = function($key) use ($page_key) {
         <div class="container mx-auto px-4 flex justify-between items-center">
             <!-- Logo -->
             <a href="<?php echo url('/'); ?>" class="text-2xl font-bold font-sans tracking-tight flex items-center transition-all duration-500">
-                <img src="<?php echo url('assets/cloudinary/Karma-Docs-Logo-Horizental_w48ja1.webp'); ?>" alt="KDA logo" class="h-16 md:h-20 transition-all duration-500">
+                <img width="400" height="100" src="<?php echo url('assets/cloudinary/Karma-Docs-Logo-Horizental_w48ja1.webp'); ?>" alt="KDA logo" class="w-auto h-16 md:h-20 transition-all duration-500">
             </a>
 
             <!-- Desktop Nav -->

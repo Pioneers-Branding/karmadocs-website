@@ -334,44 +334,44 @@ require_once __DIR__ . '/includes/header.php';
         <div
             class="flex flex-wrap justify-center items-center gap-6 md:gap-8 lg:gap-12 hover:opacity-100 transition-all duration-500">
             <!-- <div class="h-12 w-auto flex items-center justify-center">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/logo-bcbssc-mobile-2x_ytdpm3.png"
-                        alt="BlueCross BlueShield" class="h-full object-contain">
+                    <img width="409" height="80" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/logo-bcbssc-mobile-2x_ytdpm3.png"
+                        alt="BlueCross BlueShield" class="w-auto h-full object-contain">
                 </div> -->
             <div class="h-10 w-auto flex items-center justify-center">
-                <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Cigna_Healthcare_Logo_2_yxpvat.webp"
-                    alt="Cigna" class="h-full object-contain">
+                <img width="800" height="426" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Cigna_Healthcare_Logo_2_yxpvat.webp"
+                    alt="Cigna" class="w-auto h-full object-contain">
             </div>
             <div class="h-10 w-auto flex items-center justify-center">
-                <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/idbC40zm_a_logos_addxec.png"
-                    alt="Tricare" class="h-full object-contain">
+                <img width="820" height="411" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/idbC40zm_a_logos_addxec.webp"
+                    alt="Tricare" class="w-auto h-full object-contain">
             </div>
             <div class="h-10 w-auto flex items-center justify-center">
-                <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Aetna_Logo_ss_Violet_RGB_Coated_vchoob.svg"
-                    alt="Aetna" class="h-full object-contain">
+                <img width="185" height="36" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Aetna_Logo_ss_Violet_RGB_Coated_vchoob.svg"
+                    alt="Aetna" class="w-auto h-full object-contain">
             </div>
             <div class="h-10 w-auto flex items-center justify-center">
-                <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/download_ijs4qw.svg"
-                    alt="Insurance" class="h-full object-contain">
+                <img width="172" height="60" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/download_ijs4qw.svg"
+                    alt="Insurance" class="w-auto h-full object-contain">
             </div>
             <div class="h-12 w-auto flex items-center justify-center">
-                <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/desert-oasis-logo.jpg"
-                    alt="Desert Oasis Healthcare" class="h-full object-contain scale-110 mix-blend-multiply">
+                <img width="950" height="350" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/desert-oasis-logo.webp"
+                    alt="Desert Oasis Healthcare" class="w-auto h-full object-contain scale-110 mix-blend-multiply">
             </div>
             <div class="h-10 w-auto flex items-center justify-center">
-                <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/health-net.png"
-                    alt="Health Net" class="h-full object-contain">
+                <img width="458" height="218" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/health-net.png"
+                    alt="Health Net" class="w-auto h-full object-contain">
             </div>
             <div class="h-10 w-auto flex items-center justify-center">
-                <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/iehp.png"
-                    alt="IEHP" class="h-full object-contain">
+                <img width="128" height="128" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/iehp.webp"
+                    alt="IEHP" class="w-auto h-full object-contain">
             </div>
             <div class="h-10 w-auto flex items-center justify-center">
-                <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/medicare.webp"
-                    alt="Medicare" class="h-full object-contain">
+                <img width="167" height="96" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/medicare.webp"
+                    alt="Medicare" class="w-auto h-full object-contain">
             </div>
             <div class="h-10 w-auto flex items-center justify-center">
-                <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/triwest.png"
-                    alt="TriWest" class="h-full object-contain">
+                <img width="800" height="300" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/triwest.png"
+                    alt="TriWest" class="w-auto h-full object-contain">
             </div>
             <div
                 class="h-10 flex items-center justify-center px-4 rounded-full bg-white/90 border border-gray-200 text-xs font-bold uppercase text-gray-600 shadow-sm">
@@ -641,7 +641,7 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="<?php echo url('ptsd'); ?>"
                     class="relative group block overflow-hidden rounded-2xl h-64 cursor-pointer" data-aos="fade-up"
                     data-aos-delay="200">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Gemini_Generated_Image_pl82z1pl82z1pl82_pqce33.webp"
+                    <img width="1300" height="1178" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Gemini_Generated_Image_pl82z1pl82z1pl82_pqce33.webp"
                         alt="PTSD"
                         class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
@@ -671,7 +671,7 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="<?php echo url('adhd'); ?>"
                     class="relative group block overflow-hidden rounded-2xl h-64 cursor-pointer" data-aos="fade-up"
                     data-aos-delay="300">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Gemini_Generated_Image_ezawtnezawtnezaw_e5bgqx.webp"
+                    <img width="1300" height="1182" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Gemini_Generated_Image_ezawtnezawtnezaw_e5bgqx.webp"
                         alt="ADHD"
                         class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
@@ -701,7 +701,7 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="<?php echo url('bipolar'); ?>"
                     class="relative group block overflow-hidden rounded-2xl h-64 cursor-pointer" data-aos="fade-up"
                     data-aos-delay="400">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Gemini_Generated_Image_kailvakailvakail_shww2m.webp"
+                    <img width="1300" height="1088" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Gemini_Generated_Image_kailvakailvakail_shww2m.webp"
                         alt="Bipolar Disorder"
                         class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
@@ -731,7 +731,7 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="<?php echo url('ocd'); ?>"
                     class="relative group block overflow-hidden rounded-2xl h-64 cursor-pointer" data-aos="fade-up"
                     data-aos-delay="500">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Gemini_Generated_Image_g8re93g8re93g8re_vgiygt.webp"
+                    <img width="1300" height="1178" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/Gemini_Generated_Image_g8re93g8re93g8re_vgiygt.webp"
                         alt="OCD"
                         class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
@@ -793,7 +793,7 @@ require_once __DIR__ . '/includes/header.php';
                     </div>
 
                     <!-- Main Image -->
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/4990c7a6-07b7-48c2-9a5f-cd188d2ad944.webp"
+                    <img width="800" height="878" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/cloudinary/4990c7a6-07b7-48c2-9a5f-cd188d2ad944.webp"
                         alt="Dr. Keerthy Sunder"
                         class="rounded-2xl shadow-xl w-full max-w-sm object-cover object-top h-[420px]">
                 </div>

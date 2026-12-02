@@ -8,7 +8,7 @@ require_once __DIR__ . '/config.php';
 
     <!-- Subtle Logo Watermark -->
     <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] opacity-[0.06] pointer-events-none" aria-hidden="true">
-        <img src="<?php echo url('assets/cloudinary/Logo-2_bchwgb.webp'); ?>" alt="Karma Doctors & Associates logo watermark" class="w-full h-full object-contain">
+        <img width="1000" height="410" src="<?php echo url('assets/cloudinary/Logo-2_bchwgb.webp'); ?>" alt="Karma Doctors & Associates logo watermark" class="w-full h-full object-contain">
     </div>
 
     <!-- Decorative Top Border -->
@@ -84,7 +84,7 @@ require_once __DIR__ . '/config.php';
                 <!-- Brand Column -->
                 <div class="md:col-span-4 lg:col-span-4">
                     <a href="<?php echo url('/'); ?>" class="inline-block mb-6">
-                        <img src="<?php echo url('assets/cloudinary/Logo-2_bchwgb.webp'); ?>" alt="Karma Doctors" class="h-16">
+                        <img width="1000" height="410" src="<?php echo url('assets/cloudinary/Logo-2_bchwgb.webp'); ?>" alt="Karma Doctors" class="w-auto h-16">
                     </a>
                     <p class="text-gray-400 text-sm leading-relaxed mb-6 max-w-xs">
                         Providing top-tier psychiatric care and TMS therapy with a compassionate, integrative approach. Your journey to wellness starts here.

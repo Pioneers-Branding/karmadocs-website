@@ -92,38 +92,38 @@ require_once __DIR__ . '/includes/header.php';
                 <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-8">We Accept Major Plans</p>
                 <div
                     class="flex flex-wrap justify-center items-center gap-8 md:gap-12 max-w-6xl mx-auto opacity-80 grayscale hover:grayscale-0 transition-all duration-500">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/aetna.webp"
-                        alt="Aetna" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/anthem.webp"
-                        alt="Anthem" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/blue-california.webp"
-                        alt="Blue Shield of California" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/cigna.webp"
-                        alt="Cigna" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/unitedhealthcare.png"
-                        alt="United Healthcare" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/medicare.webp"
-                        alt="Medicare" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/optum.webp"
-                        alt="Optum" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/tricare.webp"
-                        alt="Tricare" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/triwest.png"
-                        alt="TriWest" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/iehp.png"
-                        alt="IEHP" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/health-net.png"
-                        alt="Health Net" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/evernorth.png"
-                        alt="Evernorth" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/megallan-health-logo.png"
-                        alt="Magellan Health" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/mhn.webp"
-                        alt="MHN" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/desert-oasis-logo.jpg"
-                        alt="Desert Oasis Healthcare" class="h-12 md:h-14 object-contain hover:scale-110 transition-transform mix-blend-multiply">
-                    <img loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/livewell-logo.png"
-                        alt="Live Well" class="h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="127" height="68" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/aetna.webp"
+                        alt="Aetna" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="204" height="68" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/anthem.webp"
+                        alt="Anthem" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="104" height="104" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/blue-california.webp"
+                        alt="Blue Shield of California" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="139" height="78" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/cigna.webp"
+                        alt="Cigna" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="128" height="128" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/unitedhealthcare.png"
+                        alt="United Healthcare" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="167" height="96" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/medicare.webp"
+                        alt="Medicare" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="152" height="152" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/optum.webp"
+                        alt="Optum" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="1513" height="756" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/tricare.webp"
+                        alt="Tricare" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="800" height="300" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/triwest.png"
+                        alt="TriWest" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="128" height="128" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/iehp.webp"
+                        alt="IEHP" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="458" height="218" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/health-net.png"
+                        alt="Health Net" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="128" height="128" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/evernorth.png"
+                        alt="Evernorth" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="418" height="142" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/megallan-health-logo.png"
+                        alt="Magellan Health" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="328" height="89" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/mhn.webp"
+                        alt="MHN" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
+                    <img width="950" height="350" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/desert-oasis-logo.webp"
+                        alt="Desert Oasis Healthcare" class="w-auto h-12 md:h-14 object-contain hover:scale-110 transition-transform mix-blend-multiply">
+                    <img width="170" height="170" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/livewell-logo.png"
+                        alt="Live Well" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
                 </div>
             </div>
         </div>
