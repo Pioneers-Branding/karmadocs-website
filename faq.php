@@ -33,7 +33,7 @@ $faqs = [
 
     // Offices & hours
     ['group' => 'Offices & Hours', 'q' => "Where are your offices?", 'a' => "We have three offices: <a href='/psychiatrist-near-palm-springs'>Palm Springs</a> at 560 S. Paseo Dorotea, Suite 4-A; <a href='/psychiatrist-near-rancho-mirage'>Rancho Mirage</a> at 35400 Bob Hope Dr. Suite 206-A; and <a href='/psychiatrist-near-twentynine-palms'>Twentynine Palms</a> at 72724 29 Palms Hwy. Suite 107-A. Patients come from across the Coachella Valley and high desert. See <a href='/areas-we-serve'>areas we serve</a>."],
-    ['group' => 'Offices & Hours', 'q' => "What are your hours, and how do I reach you?", 'a' => "We are open Monday to Friday, 9:00 AM to 5:00 PM. Call (951) 297-8375, fax (951) 602-8264 or email contact@karmadocs.com. You can also send a request through our <a href='/contact'>contact page</a>. We are not an emergency service. If you are in crisis, call or text 988, or call 911."],
+    ['group' => 'Offices & Hours', 'q' => "What are your hours, and how do I reach you?", 'a' => "We are open Monday to Friday, 9:00 AM to 5:00 PM. Call (951) 297-8375, fax (951) 602-8264 or email <!--email_off-->contact@karmadocs.com<!--/email_off-->. You can also send a request through our <a href='/contact'>contact page</a>. We are not an emergency service. If you are in crisis, call or text 988, or call 911."],
 ];
 require_once __DIR__ . '/includes/header.php';
 
