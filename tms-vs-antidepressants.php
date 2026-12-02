@@ -127,6 +127,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <?php include __DIR__ . '/template-parts/faq-list.php'; ?>
+    <?php $related = [['treatment-resistant-depression', 'Treatment-resistant depression'], ['pharmacogenomic-testing', 'Pharmacogenomic testing'], ['tms', 'TMS therapy'], ['treatments', 'All treatments']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php $cta_heading = 'Talk Through Your Options with a Psychiatrist'; include __DIR__ . '/template-parts/cta-band.php'; ?>
 </main>
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

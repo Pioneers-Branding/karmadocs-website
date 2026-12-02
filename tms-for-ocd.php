@@ -131,6 +131,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <?php include __DIR__ . '/template-parts/faq-list.php'; ?>
+    <?php $related = [['tms-for-anxiety', 'TMS for anxiety'], ['ocd', 'OCD treatment'], ['cognitive-behavioral-therapy', 'CBT and ERP-informed therapy'], ['treatments', 'All treatments']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php $cta_heading = 'Find Out If TMS for OCD Fits You'; include __DIR__ . '/template-parts/cta-band.php'; ?>
 </main>
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

@@ -856,6 +856,6 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- Footer -->
-    <?php $related = [['therapy', 'Trauma-focused therapy'], ['tricare-psychiatrist', 'Tricare and TriWest care for veterans'], ['medication-management', 'PTSD medication management'], ['can-tms-therapy-help-ptsd', 'Can TMS help PTSD?'], ['psychiatrist-near-twentynine-palms', 'Twentynine Palms office'], ['psychiatric-evaluation', 'Book a psychiatric evaluation']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related = [['trauma-therapy', 'Trauma therapy in Palm Springs'], ['veterans-mental-health', 'Care for veterans and military families'], ['conditions', 'All conditions we treat'], ['therapy', 'Trauma-focused therapy'], ['tricare-psychiatrist', 'Tricare and TriWest care for veterans'], ['medication-management', 'PTSD medication management'], ['can-tms-therapy-help-ptsd', 'Can TMS help PTSD?'], ['psychiatrist-near-twentynine-palms', 'Twentynine Palms office'], ['psychiatric-evaluation', 'Book a psychiatric evaluation']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php include __DIR__ . '/template-parts/cta-band.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>

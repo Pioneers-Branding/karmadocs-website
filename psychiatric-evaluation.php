@@ -141,6 +141,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <?php include __DIR__ . '/template-parts/faq-list.php'; ?>
+    <?php $related = [['conditions', 'Conditions we treat'], ['treatments', 'Treatments we offer'], ['pharmacogenomic-testing', 'Pharmacogenomic testing'], ['adolescent-psychiatry', 'Teen evaluations'], ['geriatric-psychiatry', 'Older adults']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php $cta_heading = 'Book Your Psychiatric Evaluation'; include __DIR__ . '/template-parts/cta-band.php'; ?>
 </main>
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

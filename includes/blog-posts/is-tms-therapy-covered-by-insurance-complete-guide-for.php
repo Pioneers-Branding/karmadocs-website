@@ -45,6 +45,8 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph"><strong>If you’ve been researching TMS therapy for depression or anxiety, you’re likely wondering: </strong><strong><em>Is TMS therapy covered by insurance?</em></strong><strong><em><br></em></strong>The short answer is — <strong>yes, most major insurance providers now cover TMS therapy</strong> for patients who meet specific medical criteria.</p>
 
+<p class="wp-block-paragraph">Already got a denial letter? Read <a href="/tms-denied-by-insurance-what-to-do">what to do when insurance denies TMS</a>.</p>
+
 <p class="wp-block-paragraph">Considering TMS Therapy? Also read about <a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">TMS cost without insurance</a> for a complete financial picture. Learn more about our <a href="/mental-health-palm-springs-ca-karmadocs">mental health services in Palm Springs</a> and how Karma Doctors can guide your TMS journey.</p>
 
 <p class="wp-block-paragraph">According to <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" rel="nofollow noopener" target="_blank">Wikipedia&#8217;s article on transcranial magnetic stimulation (TMS)</a>, this non-invasive brain stimulation technique uses magnetic fields to modulate neuronal activity — and has FDA-cleared indications for treatment-resistant depression and OCD.</p>

@@ -152,35 +152,46 @@ $is_active = function($key) use ($page_key) {
 
                 <!-- Conditions Dropdown -->
                 <div class="group  relative py-2">
-                    <button class="<?php echo $is_active(['anxiety', 'depression', 'ptsd', 'adhd', 'bipolar', 'ocd']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
+                    <button class="<?php echo $is_active(['conditions', 'anxiety', 'depression', 'treatment-resistant-depression', 'ptsd', 'adhd', 'bipolar', 'ocd', 'schizophrenia', 'adolescent-psychiatry', 'geriatric-psychiatry', 'veterans-mental-health']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
                         Conditions
                         <i class="fas fa-chevron-down text-[10px] text-gray-400 group-hover:text-brand-purple group-hover:rotate-180 transition-transform"></i>
                     </button>
                     <div class="absolute top-full left-0 pt-2 w-52 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                         <div class="bg-white rounded-xl shadow-xl border border-gray-100 py-2">
+                            <a href="<?php echo url('conditions'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">All Conditions</a>
                             <a href="<?php echo url('anxiety'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Anxiety</a>
                             <a href="<?php echo url('depression'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Depression</a>
+                            <a href="<?php echo url('treatment-resistant-depression'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Treatment-Resistant Depression</a>
                             <a href="<?php echo url('ptsd'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">PTSD</a>
                             <a href="<?php echo url('adhd'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">ADHD</a>
                             <a href="<?php echo url('bipolar'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Bipolar Disorder</a>
                             <a href="<?php echo url('ocd'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">OCD</a>
+                            <a href="<?php echo url('schizophrenia'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Schizophrenia</a>
+                            <a href="<?php echo url('adolescent-psychiatry'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Teens &amp; Adolescents</a>
+                            <a href="<?php echo url('geriatric-psychiatry'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Older Adults</a>
+                            <a href="<?php echo url('veterans-mental-health'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Veterans &amp; Military</a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Services Dropdown -->
                 <div class="group relative py-2">
-                    <button class="<?php echo $is_active(['medication-management', 'tms', 'psychiatric-evaluation', 'tms-for-ocd', 'therapy', 'telehealth-psychiatry']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
+                    <button class="<?php echo $is_active(['treatments', 'medication-management', 'pharmacogenomic-testing', 'tms', 'psychiatric-evaluation', 'tms-for-ocd', 'tms-for-anxiety', 'therapy', 'cognitive-behavioral-therapy', 'trauma-therapy', 'telehealth-psychiatry']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
                         Services
                         <i class="fas fa-chevron-down text-[10px] text-gray-400 group-hover:text-brand-purple group-hover:rotate-180 transition-transform"></i>
                     </button>
                     <div class="absolute top-full left-0 pt-2 w-60 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
                         <div class="bg-white rounded-xl shadow-xl border border-gray-100 py-2">
+                            <a href="<?php echo url('treatments'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">All Treatments</a>
                             <a href="<?php echo url('psychiatric-evaluation'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Psychiatric Evaluation</a>
                             <a href="<?php echo url('medication-management'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Medication Management</a>
+                            <a href="<?php echo url('pharmacogenomic-testing'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Pharmacogenomic Testing</a>
                             <a href="<?php echo url('tms'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">TMS Therapy</a>
                             <a href="<?php echo url('tms-for-ocd'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">TMS for OCD</a>
+                            <a href="<?php echo url('tms-for-anxiety'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">TMS for Anxiety</a>
                             <a href="<?php echo url('therapy'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Therapy &amp; Counseling</a>
+                            <a href="<?php echo url('cognitive-behavioral-therapy'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">CBT</a>
+                            <a href="<?php echo url('trauma-therapy'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Trauma Therapy</a>
                             <a href="<?php echo url('telehealth-psychiatry'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Telehealth Psychiatry</a>
                         </div>
                     </div>
@@ -242,12 +253,18 @@ $is_active = function($key) use ($page_key) {
                         </span>
                     </summary>
                     <div class="flex flex-col pl-4 mt-5 space-y-5 text-xs font-semibold text-gray-500 border-l border-brand-orange/30 animate-fade-in-up">
+                        <a href="<?php echo url('conditions'); ?>" class="block hover:text-brand-purple transition-colors">All Conditions</a>
                         <a href="<?php echo url('anxiety'); ?>" class="block hover:text-brand-purple transition-colors">Anxiety</a>
                         <a href="<?php echo url('depression'); ?>" class="block hover:text-brand-purple transition-colors">Depression</a>
+                        <a href="<?php echo url('treatment-resistant-depression'); ?>" class="block hover:text-brand-purple transition-colors">Treatment-Resistant Depression</a>
                         <a href="<?php echo url('ptsd'); ?>" class="block hover:text-brand-purple transition-colors">PTSD</a>
                         <a href="<?php echo url('adhd'); ?>" class="block hover:text-brand-purple transition-colors">ADHD</a>
                         <a href="<?php echo url('bipolar'); ?>" class="block hover:text-brand-purple transition-colors">Bipolar Disorder</a>
                         <a href="<?php echo url('ocd'); ?>" class="block hover:text-brand-purple transition-colors">OCD</a>
+                        <a href="<?php echo url('schizophrenia'); ?>" class="block hover:text-brand-purple transition-colors">Schizophrenia</a>
+                        <a href="<?php echo url('adolescent-psychiatry'); ?>" class="block hover:text-brand-purple transition-colors">Teens &amp; Adolescents</a>
+                        <a href="<?php echo url('geriatric-psychiatry'); ?>" class="block hover:text-brand-purple transition-colors">Older Adults</a>
+                        <a href="<?php echo url('veterans-mental-health'); ?>" class="block hover:text-brand-purple transition-colors">Veterans &amp; Military</a>
                     </div>
                 </details>
 
@@ -260,11 +277,16 @@ $is_active = function($key) use ($page_key) {
                         </span>
                     </summary>
                     <div class="flex flex-col pl-4 mt-5 space-y-5 text-xs font-semibold text-gray-500 border-l border-brand-orange/30 animate-fade-in-up">
+                        <a href="<?php echo url('treatments'); ?>" class="block hover:text-brand-purple transition-colors">All Treatments</a>
                         <a href="<?php echo url('psychiatric-evaluation'); ?>" class="block hover:text-brand-purple transition-colors">Psychiatric Evaluation</a>
                         <a href="<?php echo url('medication-management'); ?>" class="block hover:text-brand-purple transition-colors">Medication Management</a>
+                        <a href="<?php echo url('pharmacogenomic-testing'); ?>" class="block hover:text-brand-purple transition-colors">Pharmacogenomic Testing</a>
                         <a href="<?php echo url('tms'); ?>" class="block hover:text-brand-purple transition-colors">TMS Therapy</a>
                         <a href="<?php echo url('tms-for-ocd'); ?>" class="block hover:text-brand-purple transition-colors">TMS for OCD</a>
+                        <a href="<?php echo url('tms-for-anxiety'); ?>" class="block hover:text-brand-purple transition-colors">TMS for Anxiety</a>
                         <a href="<?php echo url('therapy'); ?>" class="block hover:text-brand-purple transition-colors">Therapy &amp; Counseling</a>
+                        <a href="<?php echo url('cognitive-behavioral-therapy'); ?>" class="block hover:text-brand-purple transition-colors">CBT</a>
+                        <a href="<?php echo url('trauma-therapy'); ?>" class="block hover:text-brand-purple transition-colors">Trauma Therapy</a>
                         <a href="<?php echo url('telehealth-psychiatry'); ?>" class="block hover:text-brand-purple transition-colors">Telehealth Psychiatry</a>
                     </div>
                 </details>

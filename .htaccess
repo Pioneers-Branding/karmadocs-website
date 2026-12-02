@@ -58,7 +58,6 @@
     RewriteRule ^providers/?$ /about [R=301,L]
     RewriteRule ^about/.+$ /about [R=301,L]
     RewriteRule ^content/client-forms/?$ /client-forms [R=301,L]
-    RewriteRule ^conditions/?$ /patient-education [R=301,L]
     RewriteRule ^privacy-policy-2/?$ /privacy-policy [R=301,L]
     RewriteRule ^quiz/?$ /tms-quiz [R=301,L]
     RewriteRule ^insurance/?$ /insurance-rates [R=301,L]
@@ -70,9 +69,9 @@
     RewriteRule ^381/?$ /is-tms-therapy-covered-by-insurance-complete-guide-for [R=301,L]
 
     # Service hub, and services with no dedicated page on the new site
-    RewriteRule ^services?/?$ /tms [R=301,L]
+    RewriteRule ^services?/?$ /treatments [R=301,L]
     RewriteRule ^services?/mood-disorders/?$ /bipolar [R=301,L]
-    RewriteRule ^services?/schizophrenia/?$ /what-are-the-5-causes-of-schizophrenia [R=301,L]
+    RewriteRule ^services?/schizophrenia/?$ /schizophrenia [R=301,L]
 
     # Articles whose slug changed during the migration
     RewriteRule ^is-anxiety-a-disability/?$ /is-anxiety-a-disability-the-legal-and-medical-truth [R=301,L]

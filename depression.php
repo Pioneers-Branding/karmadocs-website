@@ -845,6 +845,6 @@ require_once __DIR__ . '/includes/header.php';
 </section>
 
 <!-- Footer -->
-<?php $related = [['tms', 'TMS therapy for depression'], ['tms-vs-antidepressants', 'TMS vs. antidepressants'], ['medication-management', 'Depression medication management'], ['therapy', 'Therapy and counseling'], ['medicare-psychiatrist', 'Medicare coverage for psychiatry and TMS'], ['treatment-resistant-depression-when-medication-stops-working', 'Treatment-resistant depression']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+<?php $related = [['treatment-resistant-depression', 'Treatment-resistant depression care'], ['pharmacogenomic-testing', 'Pharmacogenomic testing'], ['conditions', 'All conditions we treat'], ['tms', 'TMS therapy for depression'], ['tms-vs-antidepressants', 'TMS vs. antidepressants'], ['medication-management', 'Depression medication management'], ['therapy', 'Therapy and counseling'], ['medicare-psychiatrist', 'Medicare coverage for psychiatry and TMS'], ['treatment-resistant-depression-when-medication-stops-working', 'Treatment-resistant depression']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php include __DIR__ . '/template-parts/cta-band.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>

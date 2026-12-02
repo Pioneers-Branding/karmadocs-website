@@ -132,6 +132,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <?php include __DIR__ . '/template-parts/faq-list.php'; ?>
+    <?php $related = [['geriatric-psychiatry', 'Psychiatry for older adults'], ['tms', 'TMS therapy'], ['medication-management', 'Medication management'], ['insurance-rates', 'Insurance we accept']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php $cta_heading = 'Check Your Medicare Coverage with Our Team'; include __DIR__ . '/template-parts/cta-band.php'; ?>
 </main>
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

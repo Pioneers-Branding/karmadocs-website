@@ -21,6 +21,8 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">When people think about anxiety, they tend to picture racing thoughts, worrying, or panic attacks. But anxiety is as much a physical condition as it is a mental one — and many of its most disruptive symptoms are felt in the body, not the mind. If you&#8217;ve been experiencing unexplained physical complaints that haven&#8217;t been fully explained by a medical evaluation, anxiety may be the underlying cause. This guide covers the physical symptoms of anxiety that most people don&#8217;t recognize, explaining the science behind why they occur and what you can do about them.</p>
 
+<p class="wp-block-paragraph">If anxiety has not eased with medication and therapy, read about <a href="/tms-for-anxiety">TMS for anxiety</a> and our <a href="/anxiety">anxiety treatment in Palm Springs</a>.</p>
+
 <p class="wp-block-paragraph">Anxiety disorders are among the most common mental health conditions. Learn more about <a href="/benefits-of-therapy-for-anxiety-how-professional-support-can-transform-mental-health">the benefits of therapy for anxiety</a> and how professional treatment can help you manage both emotional and physical symptoms effectively.</p>
 
 <p class="wp-block-paragraph">According to <a href="https://en.wikipedia.org/wiki/Anxiety" rel="nofollow noopener" target="_blank">Wikipedia&#8217;s overview of anxiety</a>, the condition encompasses a range of disorders including generalized anxiety disorder (GAD), panic disorder, and social anxiety disorder — all of which can produce significant physical symptoms throughout the body.</p>

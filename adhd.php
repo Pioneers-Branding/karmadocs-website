@@ -876,6 +876,6 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- Footer -->
-    <?php $related = [['telehealth-psychiatry', 'Online ADHD care by telehealth'], ['psychiatric-evaluation', 'Adult ADHD evaluation'], ['medication-management', 'ADHD medication management'], ['how-do-psychiatrists-diagnose-adhd-in-adults', 'How adults are diagnosed with ADHD'], ['is-adhd-a-disability-what-you-need-to-know', 'Is ADHD a disability?'], ['faq', 'Patient FAQ']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related = [['adolescent-psychiatry', 'ADHD care for teens'], ['pharmacogenomic-testing', 'Pharmacogenomic testing'], ['conditions', 'All conditions we treat'], ['telehealth-psychiatry', 'Online ADHD care by telehealth'], ['psychiatric-evaluation', 'Adult ADHD evaluation'], ['medication-management', 'ADHD medication management'], ['how-do-psychiatrists-diagnose-adhd-in-adults', 'How adults are diagnosed with ADHD'], ['is-adhd-a-disability-what-you-need-to-know', 'Is ADHD a disability?'], ['faq', 'Patient FAQ']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php include __DIR__ . '/template-parts/cta-band.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>

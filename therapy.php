@@ -119,6 +119,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <?php include __DIR__ . '/template-parts/faq-list.php'; ?>
+    <?php $related = [['cognitive-behavioral-therapy', 'Cognitive behavioral therapy (CBT)'], ['trauma-therapy', 'Trauma therapy'], ['anxiety', 'Anxiety treatment'], ['depression', 'Depression treatment'], ['adolescent-psychiatry', 'Teen psychiatry'], ['treatments', 'All treatments']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php $cta_heading = 'Start Therapy With Our Team'; include __DIR__ . '/template-parts/cta-band.php'; ?>
 </main>
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

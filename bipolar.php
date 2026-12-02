@@ -853,6 +853,6 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- Footer -->
-    <?php $related = [['medication-management', 'Mood stabilizer management'], ['psychiatric-evaluation', 'Bipolar disorder evaluation'], ['therapy', 'Therapy and counseling'], ['how-do-i-know-if-i-have-bipolar-disorder-early-warning-signs', 'Early warning signs of bipolar disorder'], ['bipolar-disorder-vs-mood-swings-whats-the-difference', 'Bipolar disorder vs. mood swings'], ['telehealth-psychiatry', 'Telehealth follow-ups']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related = [['schizophrenia', 'Schizophrenia and psychosis care'], ['conditions', 'All conditions we treat'], ['medication-management', 'Mood stabilizer management'], ['psychiatric-evaluation', 'Bipolar disorder evaluation'], ['therapy', 'Therapy and counseling'], ['how-do-i-know-if-i-have-bipolar-disorder-early-warning-signs', 'Early warning signs of bipolar disorder'], ['bipolar-disorder-vs-mood-swings-whats-the-difference', 'Bipolar disorder vs. mood swings'], ['telehealth-psychiatry', 'Telehealth follow-ups']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php include __DIR__ . '/template-parts/cta-band.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>

@@ -5,6 +5,8 @@
  */
 return '<p class="wp-block-paragraph">Trauma can leave lasting emotional wounds that affect every part of life, relationships, sleep, work performance, mood, and even physical health. For many people living with post-traumatic stress disorder (PTSD), symptoms don’t simply “go away with time.” Even with therapy or medication, some individuals continue to struggle with flashbacks, anxiety, emotional numbness, panic, or hypervigilance for years.</p>
 
+<p class="wp-block-paragraph">Veterans and military families can also read about our <a href="/veterans-mental-health">care for veterans in Twentynine Palms and the Coachella Valley</a> and <a href="/trauma-therapy">trauma therapy</a>.</p>
+
 <p class="wp-block-paragraph">This has led many patients to ask an important question:</p>
 
 <p class="wp-block-paragraph">Can TMS therapy help PTSD?</p>

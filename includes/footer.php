@@ -136,6 +136,7 @@ require_once __DIR__ . '/config.php';
                         <li><a href="<?php echo url('psychiatric-evaluation'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Psychiatric Evaluation</a></li>
                         <li><a href="<?php echo url('medication-management'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Medication Management</a></li>
                         <li><a href="<?php echo url('therapy'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Therapy &amp; Counseling</a></li>
+                        <li><a href="<?php echo url('treatments'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">All Treatments</a></li>
                         <li><a href="<?php echo url('telehealth-psychiatry'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Telehealth Psychiatry</a></li>
                         <li><a href="<?php echo url('insurance-rates'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Insurance &amp; Rates</a></li>
                         <li><a href="<?php echo url('faq'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">FAQ</a></li>
@@ -155,6 +156,9 @@ require_once __DIR__ . '/config.php';
                         <li><a href="<?php echo url('adhd'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">ADHD</a></li>
                         <li><a href="<?php echo url('bipolar'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Bipolar Disorder</a></li>
                         <li><a href="<?php echo url('ocd'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">OCD</a></li>
+                        <li><a href="<?php echo url('schizophrenia'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Schizophrenia</a></li>
+                        <li><a href="<?php echo url('treatment-resistant-depression'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Treatment-Resistant Depression</a></li>
+                        <li><a href="<?php echo url('conditions'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">All Conditions</a></li>
                     </ul>
                 </div>
 

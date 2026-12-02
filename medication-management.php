@@ -577,5 +577,5 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- Content Rich Footer from Index -->
-    <?php $related = [['psychiatric-evaluation', 'Your first psychiatric evaluation'], ['telehealth-psychiatry', 'Medication follow-ups by telehealth'], ['tms-vs-antidepressants', 'TMS vs. antidepressants'], ['therapy', 'Therapy alongside medication'], ['insurance-rates', 'Insurance accepted'], ['faq', 'Patient FAQ']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related = [['pharmacogenomic-testing', 'Pharmacogenomic testing'], ['treatment-resistant-depression', 'Treatment-resistant depression'], ['treatments', 'All treatments'], ['psychiatric-evaluation', 'Your first psychiatric evaluation'], ['telehealth-psychiatry', 'Medication follow-ups by telehealth'], ['tms-vs-antidepressants', 'TMS vs. antidepressants'], ['therapy', 'Therapy alongside medication'], ['insurance-rates', 'Insurance accepted'], ['faq', 'Patient FAQ']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>

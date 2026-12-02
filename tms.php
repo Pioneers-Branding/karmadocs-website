@@ -542,5 +542,5 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- Content Rich Footer from Index -->
-    <?php $related = [['tms-for-ocd', 'TMS for OCD'], ['tms-vs-antidepressants', 'TMS vs. antidepressants'], ['medicare-psychiatrist', 'Medicare and TMS'], ['tricare-psychiatrist', 'Tricare and TMS'], ['tms-quiz', 'TMS pre-screening quiz'], ['is-tms-therapy-covered-by-insurance-complete-guide-for', 'Is TMS covered by insurance?']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related = [['treatment-resistant-depression', 'Treatment-resistant depression'], ['tms-for-anxiety', 'TMS for anxiety'], ['tms-denied-by-insurance-what-to-do', 'TMS denied by insurance?'], ['treatments', 'All treatments'], ['tms-for-ocd', 'TMS for OCD'], ['tms-vs-antidepressants', 'TMS vs. antidepressants'], ['medicare-psychiatrist', 'Medicare and TMS'], ['tricare-psychiatrist', 'Tricare and TMS'], ['tms-quiz', 'TMS pre-screening quiz'], ['is-tms-therapy-covered-by-insurance-complete-guide-for', 'Is TMS covered by insurance?']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>

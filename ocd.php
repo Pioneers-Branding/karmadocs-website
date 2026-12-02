@@ -856,6 +856,6 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- Footer -->
-    <?php $related = [['tms-for-ocd', 'TMS for OCD in Palm Springs'], ['therapy', 'ERP-informed therapy'], ['medication-management', 'OCD medication management'], ['does-ocd-go-away-without-treatment', 'Does OCD go away without treatment?'], ['tms-quiz', 'TMS pre-screening quiz'], ['psychiatric-evaluation', 'Book an evaluation']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related = [['cognitive-behavioral-therapy', 'CBT and ERP-informed therapy'], ['conditions', 'All conditions we treat'], ['tms-for-ocd', 'TMS for OCD in Palm Springs'], ['therapy', 'ERP-informed therapy'], ['medication-management', 'OCD medication management'], ['does-ocd-go-away-without-treatment', 'Does OCD go away without treatment?'], ['tms-quiz', 'TMS pre-screening quiz'], ['psychiatric-evaluation', 'Book an evaluation']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php include __DIR__ . '/template-parts/cta-band.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>
