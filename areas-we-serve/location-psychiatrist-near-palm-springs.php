@@ -1163,4 +1163,5 @@ Meta Description: Searching for a top-rated psychiatrist near Palm Springs, CA? 
     </section>
 
 </main>
+<?php $related_heading = 'Care for Palm Springs Patients'; $related = [['psychiatric-evaluation', 'Psychiatric evaluation'], ['medication-management', 'Medication management'], ['tms', 'TMS therapy'], ['therapy', 'Therapy and counseling'], ['telehealth-psychiatry', 'Telehealth psychiatry'], ['insurance-rates', 'Insurance we accept'], ['medicare-psychiatrist', 'Medicare patients']]; include __DIR__ . '/../template-parts/related-links.php'; ?>
 <?php require_once __DIR__ . '/../includes/footer.php'; ?>
