@@ -15,10 +15,10 @@ require_once __DIR__ . '/includes/header.php';
 
         <div class="container mx-auto px-6 relative z-10 text-center">
             <h1 class="font-sans text-4xl md:text-6xl font-bold mb-4 text-white drop-shadow-lg" data-aos="fade-up">
-                Client Forms
+                New Patient Forms
             </h1>
             <p class="text-xl text-gray-100 max-w-2xl mx-auto font-medium" data-aos="fade-up" data-aos-delay="100">
-                Securely complete your registration and intake forms online prior to your appointment.
+                What new patients complete before or at their first visit with Karma Doctors &amp; Associates.
             </p>
         </div>
     </section>
@@ -38,9 +38,10 @@ require_once __DIR__ . '/includes/header.php';
                         Patients</span>
                     <h2 class="font-sans text-3xl md:text-5xl font-bold mb-6">Digital Registration Forms</h2>
                     <p class="text-lg text-purple-100 mb-8 max-w-lg leading-relaxed">
-                        If you are new, please feel free to fill out these intake forms before our first session to save
-                        time.
-                        These forms can also be filled out during the first session.
+                        New patients can complete their intake forms at the first visit. Our online form links are being
+                        updated, so to get started, send us an appointment request or call
+                        <a href="tel:+19512978375" class="underline font-semibold text-white">(951) 297-8375</a> and our
+                        team will help you with the paperwork.
                     </p>
                     <div class="flex items-center gap-4 text-sm text-purple-200">
                         <i class="fas fa-lock"></i>
@@ -50,8 +51,7 @@ require_once __DIR__ . '/includes/header.php';
 
                 <div class="space-y-4">
                     <!-- Form 1 -->
-                    <a href="https://karmadocs.com/registration?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHBpcmF0aW9uIjpudWxsLCJjb250ZXh0Ijp7InBhdGllbnRfaWQiOm51bGwsImZvcm1faWQiOiJmOWU1NzRlZi0wOWZhLTQwZjUtYTg5NC0yMDIxOGZmZjBmZWEiLCJhcHBvaW50bWVudF9pZCI6bnVsbCwicGF0aWVudF90eXBlIjpudWxsfX0.Of7yOG0oixgLCxjyAhFQVSAY2xvSb4cYWhu1mru3iXo"
-                        target="_blank"
+                    <a href="<?php echo url('contact'); ?>"
                         class="group flex items-center justify-between bg-white text-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl hover:translate-x-2 transition-all duration-300">
                         <div class="flex items-center">
                             <div
@@ -67,8 +67,7 @@ require_once __DIR__ . '/includes/header.php';
                     </a>
 
                     <!-- Form 2 -->
-                    <a href="https://karmadocs.com/registration?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHBpcmF0aW9uIjpudWxsLCJjb250ZXh0Ijp7ImZvcm1faWQiOiIzYzliMGU5ZS1hYTFkLTRhOTAtYmM2Yy1hZmQzY2UyZDRkZDEiLCJwYXRpZW50X3R5cGUiOm51bGwsInBhdGllbnRfaWQiOm51bGwsImFwcG9pbnRtZW50X2lkIjpudWxsfX0.nDE_BaxaMWUB5WOROhmajjtb1aIfV8kCoSsZkNZ__Jg"
-                        target="_blank"
+                    <a href="<?php echo url('contact'); ?>"
                         class="group flex items-center justify-between bg-white text-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl hover:translate-x-2 transition-all duration-300">
                         <div class="flex items-center">
                             <div
@@ -84,8 +83,7 @@ require_once __DIR__ . '/includes/header.php';
                     </a>
 
                     <!-- Form 3 -->
-                    <a href="https://karmadocs.com/registration?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHBpcmF0aW9uIjpudWxsLCJjb250ZXh0Ijp7ImZvcm1faWQiOiIwYmJhNTM1ZS0wMzQ3LTQwOWEtYTFhYS03YzExMDNjYmQ2NDIiLCJwYXRpZW50X3R5cGUiOm51bGwsInBhdGllbnRfaWQiOm51bGwsImFwcG9pbnRtZW50X2lkIjpudWxsfX0.nC9RBiTXUky2UZmpaGtzoAy0XnNGRvlLSx09SeLDhSg"
-                        target="_blank"
+                    <a href="<?php echo url('contact'); ?>"
                         class="group flex items-center justify-between bg-white text-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl hover:translate-x-2 transition-all duration-300">
                         <div class="flex items-center">
                             <div
