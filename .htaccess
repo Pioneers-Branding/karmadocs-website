@@ -32,6 +32,12 @@
     # These must stay ABOVE the internal routing rules below.
     # ------------------------------------------------------------------
 
+    # Off-topic post removed from the blog -> blog index
+    RewriteRule ^9-digital-transformation-challenges-every-company-is-facing(?:\.php)?/?$ /blog [R=301,L]
+
+    # Alias slug of the Cigna article -> its canonical URL
+    RewriteRule ^does-cigna-cover-tms-therapy-what-patients-should-know(?:\.php)?/?$ /does-cigna-cover-tms-therapy [R=301,L]
+
     # Old blog index and pagination: /blogs/, /blogs/page/2/, /blog/page/3/
     RewriteRule ^blogs?/page/([0-9]+)/?$ /blog?paged=$1 [R=301,L]
     RewriteRule ^blogs/?$ /blog [R=301,L]
@@ -172,7 +178,6 @@
     RewriteRule ^tms/$ /tms [R=301,L]
     RewriteRule ^tms-quiz/$ /tms-quiz [R=301,L]
     # --- Blog articles (66) ---
-    RewriteRule ^9-digital-transformation-challenges-every-company-is-facing/$ /9-digital-transformation-challenges-every-company-is-facing [R=301,L]
     RewriteRule ^adhd-online-doctors/$ /adhd-online-doctors [R=301,L]
     RewriteRule ^adhd-treatment-online-can-it-work/$ /adhd-treatment-online-can-it-work [R=301,L]
     RewriteRule ^benefits-of-therapy-for-anxiety-how-professional-support-can-transform-mental-health/$ /benefits-of-therapy-for-anxiety-how-professional-support-can-transform-mental-health [R=301,L]
