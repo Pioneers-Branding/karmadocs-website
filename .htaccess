@@ -35,6 +35,9 @@
     # Off-topic post removed from the blog -> blog index
     RewriteRule ^9-digital-transformation-challenges-every-company-is-facing(?:\.php)?/?$ /blog [R=301,L]
 
+    # Weaker TMS-cost article merged into the stronger one (both chased "TMS cost")
+    RewriteRule ^the-cost-of-tms-without-insurance-your-complete-guide(?:\.php)?/?$ /tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment [R=301,L]
+
     # Alias slug of the Cigna article -> its canonical URL
     RewriteRule ^does-cigna-cover-tms-therapy-what-patients-should-know(?:\.php)?/?$ /does-cigna-cover-tms-therapy [R=301,L]
 
@@ -223,7 +226,6 @@
     RewriteRule ^is-tms-therapy-legitimate-a-2026-evidence-based-guide/$ /is-tms-therapy-legitimate-a-2026-evidence-based-guide [R=301,L]
     RewriteRule ^mental-health-palm-springs-ca-karmadocs/$ /mental-health-palm-springs-ca-karmadocs [R=301,L]
     RewriteRule ^physical-symptoms-of-anxiety-most-people-dont-recognize/$ /physical-symptoms-of-anxiety-most-people-dont-recognize [R=301,L]
-    RewriteRule ^the-cost-of-tms-without-insurance-your-complete-guide/$ /the-cost-of-tms-without-insurance-your-complete-guide [R=301,L]
     RewriteRule ^the-effectiveness-of-tms-on-treatment-resistant-depression/$ /the-effectiveness-of-tms-on-treatment-resistant-depression [R=301,L]
     RewriteRule ^the-link-between-trauma-and-depression-understanding-the-connection/$ /the-link-between-trauma-and-depression-understanding-the-connection [R=301,L]
     RewriteRule ^the-pros-cons-of-tms-therapy/$ /the-pros-cons-of-tms-therapy [R=301,L]

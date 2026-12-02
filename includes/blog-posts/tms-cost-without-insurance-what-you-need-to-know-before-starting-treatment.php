@@ -27,6 +27,8 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <li><a href="#tms-cost-with-insurance-vs-without">TMS Cost With Insurance vs. Without</a></li>
 
+<li><a href="#paying-for-tms-with-insurance">Paying for TMS With Insurance at Karma Doctors</a></li>
+
 <li><a href="#chart-comparing-tms-with-other-treatments">Chart: Comparing TMS with Other Treatments</a></li>
 
 <li><a href="#realworld-example-tms-cost-in-palm-springs">Real-World Example: TMS Cost in Palm Springs</a></li>
@@ -51,19 +53,17 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <h2 class="wp-block-heading" id="understanding-what-tms-therapy-is"><strong>Understanding What TMS Therapy Is</strong></h2>
 
-<p class="wp-block-paragraph"><strong>Transcranial Magnetic Stimulation (TMS)</strong> is a non-invasive treatment that uses magnetic fields to stimulate specific areas of the brain associated with mood regulation. It’s FDA-approved and primarily used to treat:</p>
+<p class="wp-block-paragraph"><strong>Transcranial Magnetic Stimulation (TMS)</strong> is a non-invasive treatment that uses magnetic fields to stimulate specific areas of the brain associated with mood regulation. It is FDA-cleared for major depressive disorder and obsessive-compulsive disorder (OCD), and one deep TMS system is also cleared to reduce anxiety symptoms that come with depression. Clinicians sometimes use TMS off-label for other conditions, such as:</p>
 
 <ul class="wp-block-list">
-<li>Major Depressive Disorder (MDD)</li>
-
-<li>Anxiety Disorders</li>
-
-<li>OCD (Obsessive-Compulsive Disorder)</li>
-
 <li>PTSD</li>
 
-<li>Bipolar Depression</li>
+<li>Anxiety disorders</li>
+
+<li>Bipolar depression</li>
 </ul>
+
+<p class="wp-block-paragraph">Insurance usually pays only for the cleared uses, so off-label TMS is almost always paid out of pocket.</p>
 
 <p class="wp-block-paragraph">TMS is typically prescribed when medications or talk therapy alone haven’t been effective.</p>
 
@@ -164,6 +164,22 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Coverage Type</strong></td><td><strong>Average Out-of-Pocket</strong></td><td><strong>Notes</strong></td></tr><tr><td><strong>With Insurance</strong></td><td>$500–$2,000</td><td>Requires pre-authorization; coverage varies by plan.</td></tr><tr><td><strong>Without Insurance</strong></td><td>$6,000–$12,000</td><td>Patient responsible for full payment.</td></tr></tbody></table></figure>
 
 <p class="wp-block-paragraph">Even though the <em>TMS cost without insurance</em> is higher, more clinics are working to make the therapy affordable for uninsured patients through flexible plans and financing.</p>
+
+<h2 class="wp-block-heading" id="paying-for-tms-with-insurance"><strong>Paying for TMS With Insurance at Karma Doctors</strong></h2>
+
+<p class="wp-block-paragraph">TMS for depression is considered medically necessary by most major insurers, so many people pay far less than the cash price. At Karma Doctors &amp; Associates we work with plans including Anthem Blue Cross, Blue Shield, United Healthcare, Cigna, Health Net, Tricare, Evernorth and Magellan. The current list is on our <a href="/insurance-rates">insurance and rates page</a>.</p>
+
+<p class="wp-block-paragraph">What you pay depends on your plan and whether you have met your deductible for the year. Most insured patients pay roughly <strong>$10 to $70 per session</strong>. With up to 36 sessions after the first mapping visit, that adds up to about <strong>$360 to $2,500</strong> for a full course. We also offer payment plans, so the cost can be spread out.</p>
+
+<h3 class="wp-block-heading" id="who-qualifies-for-coverage"><strong>Who qualifies for coverage</strong></h3>
+
+<p class="wp-block-paragraph">Most policies approve TMS mainly for major depressive disorder. A diagnosis alone is usually not enough. Insurers commonly want to see that you tried at least two antidepressants, and some also ask for talk therapy or a trial of different medication types first. People with moderate to severe depression who have tried other treatment have the best odds.</p>
+
+<p class="wp-block-paragraph">Some things can delay or rule out TMS until they are reviewed: a history of seizures or epilepsy, metal or implanted devices that react to magnets (such as a cochlear implant or bullet fragments), active alcohol or drug use, and pregnancy or nursing. Several of these are short-term, and your psychiatrist will go through them at your evaluation.</p>
+
+<h3 class="wp-block-heading" id="if-your-claim-is-denied"><strong>If your claim is denied</strong></h3>
+
+<p class="wp-block-paragraph">A denial is not always the final word. Missing records about past medications are a common reason, and those can be fixed. Our intake team handles pre-authorization and can tell you what your plan needs. Read more in our guide to <a href="/is-tms-therapy-covered-by-insurance-complete-guide-for">whether insurance covers TMS</a>, and see plan-specific guides for <a href="/does-medicare-cover-tms-therapy">Medicare</a>, <a href="/does-aetna-cover-tms-therapy">Aetna</a>, <a href="/does-cigna-cover-tms-therapy">Cigna</a> and <a href="/does-tricare-cover-tms-therapy-everything-you-need-to-know">Tricare</a>.</p>
 
 <h2 class="wp-block-heading" id="chart-comparing-tms-with-other-treatments"><strong>Chart: Comparing TMS with Other Treatments</strong></h2>
 
