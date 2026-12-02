@@ -70,7 +70,9 @@ $is_active = function($key) use ($page_key) {
 <?php
     if ($page_key !== '404' && http_response_code() !== 404) {
         if (empty($canonical_url)) {
-            $req_path = isset($_SERVER['REQUEST_URI']) ? (string) parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) : '/';
+            $raw_uri  = isset($_SERVER['REQUEST_URI']) ? (string) $_SERVER['REQUEST_URI'] : '/';
+            $req_path = explode('#', explode('?', $raw_uri, 2)[0], 2)[0];
+            $req_path = preg_replace('#^/+#', '/', $req_path);
             $req_path = preg_replace('#/index\.php$#i', '/', $req_path);
             $req_path = preg_replace('#\.php$#i', '', $req_path);
             $req_path = '/' . trim($req_path, '/');
@@ -81,6 +83,8 @@ $is_active = function($key) use ($page_key) {
             }
         }
         echo '    <link rel="canonical" href="' . htmlspecialchars($canonical_url, ENT_QUOTES, 'UTF-8') . '">' . "\n";
+    } else {
+        echo '    <meta name="robots" content="noindex, follow">' . "\n";
     }
 ?>
 

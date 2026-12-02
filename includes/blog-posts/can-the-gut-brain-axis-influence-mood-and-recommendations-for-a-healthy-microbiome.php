@@ -36,7 +36,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<span style="font-weight: 400;">We want you to have access to good health information that’s easy to understand, so you can make the best decisions for your health. That’s why we explore ideas like </span><a href="https://karmadocs.com/post/therapists-near-me-how-to-choose-the-right-mental-health-professional"><span style="font-weight: 400;">how to choose the right mental health professional</span></a><span style="font-weight: 400;"> and </span><a href="https://karmadocs.com/post/the-top-5-new-science-backed-treatments-for-depression-in-2022"><span style="font-weight: 400;">science-backed treatments for depression</span></a><span style="font-weight: 400;">. This week, we’re exploring how your gut influences the way you feel. </span>
+<span style="font-weight: 400;">We want you to have access to good health information that’s easy to understand, so you can make the best decisions for your health. That’s why we explore ideas like </span><a href="/blog"><span style="font-weight: 400;">how to choose the right mental health professional</span></a><span style="font-weight: 400;"> and </span><a href="/blog"><span style="font-weight: 400;">science-backed treatments for depression</span></a><span style="font-weight: 400;">. This week, we’re exploring how your gut influences the way you feel. </span>
 
 &nbsp;
 
@@ -157,7 +157,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<i><span style="font-weight: 400;">Interested in learning more about foods that could help boost mood? Check out our blog on </span></i><a href="https://karmadocs.com/post/can-certain-foods-help-with-depression-four-truths-and-a-lie-about-diet-and-mood"><i><span style="font-weight: 400;">foods that help with depression</span></i></a><i><span style="font-weight: 400;">. </span></i>
+<i><span style="font-weight: 400;">Interested in learning more about foods that could help boost mood? Check out our blog on </span></i><a href="/blog"><i><span style="font-weight: 400;">foods that help with depression</span></i></a><i><span style="font-weight: 400;">. </span></i>
 <h2 id="summing-up-the-gutbrain-axis-and-mood"><span style="font-weight: 400;">Summing Up the Gut-Brain Axis and Mood</span></h2>
 <span style="font-weight: 400;">The Gut-Brain axis is a growing field of study. </span><b>If you’re like us, you’re fascinated by the way our brains create our lives. </b><span style="font-weight: 400;">Chemical signals like serotonin influence our decisions, mood, and personality. </span>
 
@@ -167,7 +167,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<span style="font-weight: 400;">But if you’re experiencing mood swings, depression, anxiety, or other mental health symptoms, taking a prebiotic or probiotic alone may not help. </span><i><span style="font-weight: 400;">Combined </span></i><a href="https://karmadocs.com/post/using-psychotherapy-to-treat-depression"><i><span style="font-weight: 400;">therapy</span></i></a><i><span style="font-weight: 400;"> and appropriate </span></i><a href="https://karmadocs.com/post/what-to-know-about-these-5-common-medications-for-anxiety"><i><span style="font-weight: 400;">medications</span></i></a><i><span style="font-weight: 400;"> are still the best treatment options for patients. </span></i>
+<span style="font-weight: 400;">But if you’re experiencing mood swings, depression, anxiety, or other mental health symptoms, taking a prebiotic or probiotic alone may not help. </span><i><span style="font-weight: 400;">Combined </span></i><a href="/blog"><i><span style="font-weight: 400;">therapy</span></i></a><i><span style="font-weight: 400;"> and appropriate </span></i><a href="/blog"><i><span style="font-weight: 400;">medications</span></i></a><i><span style="font-weight: 400;"> are still the best treatment options for patients. </span></i>
 
 &nbsp;
 

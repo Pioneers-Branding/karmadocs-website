@@ -36,7 +36,7 @@ Mental health challenges affect many military families, often impacting both the
 <h3><b>Understanding TMS</b></h3>
 Transcranial Magnetic Stimulation (TMS)<span style="font-weight: 400;"> is a non-invasive treatment that uses magnetic pulses to activate specific brain regions linked to mood control. Unlike medications that affect the whole body, TMS focuses directly on the brain areas that regulate emotions, making it a targeted and highly effective option for various mental health issues.</span>
 
-<span style="font-weight: 400;">TMS is FDA-approved for depression and has shown positive results for conditions like post-traumatic stress disorder (PTSD), <a href="https://karmadocs.com/is-anxiety-a-disability/"><strong>Anxiety</strong></a>, and sleep disturbances—all of which are commonly reported in military communities.</span>
+<span style="font-weight: 400;">TMS is FDA-approved for depression and has shown positive results for conditions like post-traumatic stress disorder (PTSD), <a href="/is-anxiety-a-disability-the-legal-and-medical-truth"><strong>Anxiety</strong></a>, and sleep disturbances—all of which are commonly reported in military communities.</span>
 <h3><b>Why TMS is Especially Beneficial for Military Families</b></h3>
 
 

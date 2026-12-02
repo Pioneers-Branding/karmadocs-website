@@ -40,7 +40,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<span style="font-weight: 400;">Dr. Born has appeared on several news channels, national radio shows, and medical lectures throughout the US and globally. When seeing patients, he uses </span><a href="https://karmadocs.com/post/use-a-science-backed-integrative-psychiatric-treatment-plan-for-better-wellness"><span style="font-weight: 400;">integrative treatments</span></a><span style="font-weight: 400;"> to help with complex chronic illnesses. He’s especially passionate about helping patients with treatment-resistant illnesses who haven’t been helped by traditional treatment methods.</span>
+<span style="font-weight: 400;">Dr. Born has appeared on several news channels, national radio shows, and medical lectures throughout the US and globally. When seeing patients, he uses </span><a href="/blog"><span style="font-weight: 400;">integrative treatments</span></a><span style="font-weight: 400;"> to help with complex chronic illnesses. He’s especially passionate about helping patients with treatment-resistant illnesses who haven’t been helped by traditional treatment methods.</span>
 
 &nbsp;
 
@@ -90,7 +90,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 </ul>
 &nbsp;
 
-<i><span style="font-weight: 400;">Interested in learning more about the ways that diet impacts your mood? Read more on our </span></i><a href="https://karmadocs.com/post/can-certain-foods-help-with-depression-four-truths-and-a-lie-about-diet-and-mood"><i><span style="font-weight: 400;">blog</span></i></a><i><span style="font-weight: 400;">. </span></i>
+<i><span style="font-weight: 400;">Interested in learning more about the ways that diet impacts your mood? Read more on our </span></i><a href="/blog"><i><span style="font-weight: 400;">blog</span></i></a><i><span style="font-weight: 400;">. </span></i>
 
 &nbsp;
 
@@ -110,7 +110,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <span style="font-weight: 400;">If you’re interested in trying diet changes for your mental health, these tips are a great way to get started. The team at KarmaDocs works to create personalized treatment plans for every patient. If you’re interested in a holistic naturopathic consult, Dr. Born can make </span><b>specific recommendations depending on your history and goals. </b>
 <h2 id="karmatms-your-holistic-mental-health-treatment-center"><span style="font-weight: 400;">KarmaTMS: Your Holistic Mental Health Treatment Center </span></h2>
-<span style="font-weight: 400;">Our patients don’t just get psychiatric care, they get a partnership in the journey to </span><a href="https://karmadocs.com/post/what-is-integrative-psychiatry-and-whether-or-not-its-right-for-you"><span style="font-weight: 400;">integrative</span></a><span style="font-weight: 400;"> wellness. Our different backgrounds let us bring fresh insight to your care. </span><b>Our interdisciplinary team includes:</b>
+<span style="font-weight: 400;">Our patients don’t just get psychiatric care, they get a partnership in the journey to </span><a href="/blog"><span style="font-weight: 400;">integrative</span></a><span style="font-weight: 400;"> wellness. Our different backgrounds let us bring fresh insight to your care. </span><b>Our interdisciplinary team includes:</b>
 
 &nbsp;
 <ul>

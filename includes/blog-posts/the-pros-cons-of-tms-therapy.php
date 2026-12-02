@@ -23,7 +23,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<span style="font-weight: 400;">TMS is FDA-approved for </span><a href="https://karmadocs.com/post/3-benefits-of-tms-therapy-if-you-have-treatment-resistant-depression"><span style="font-weight: 400;">treatment-resistant depression</span></a><span style="font-weight: 400;"> and obsessive-compulsive disorder (OCD). It works by stimulating areas of the brain to form new connections and patterns.</span><span style="font-weight: 400;"> A TMS machine channels magnetic impulses into the scalp and brain. When these impulses repeat quickly, they create a second electrical field. This is what changes nervous system tissue during TMS.</span><span style="font-weight: 400;"> This is also why you may see TMS called </span><b>rTMS </b><span style="font-weight: 400;">or Repetitive TMS. </span>
+<span style="font-weight: 400;">TMS is FDA-approved for </span><a href="/blog"><span style="font-weight: 400;">treatment-resistant depression</span></a><span style="font-weight: 400;"> and obsessive-compulsive disorder (OCD). It works by stimulating areas of the brain to form new connections and patterns.</span><span style="font-weight: 400;"> A TMS machine channels magnetic impulses into the scalp and brain. When these impulses repeat quickly, they create a second electrical field. This is what changes nervous system tissue during TMS.</span><span style="font-weight: 400;"> This is also why you may see TMS called </span><b>rTMS </b><span style="font-weight: 400;">or Repetitive TMS. </span>
 
 &nbsp;
 
@@ -61,7 +61,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<span style="font-weight: 400;">TMS has been so effective for </span><a href="https://karmadocs.com/post/am-i-depressed-or-just-sad-how-to-tell-the-difference-and-get-help"><span style="font-weight: 400;">depression</span></a><span style="font-weight: 400;"> that some experts argue that patients should have access to it sooner rather than later. If TMS can help, patients shouldn’t have to go through the suffering and cost of medications. TMS is FDA-approved only for patients who have undergone other treatments. But in the future, it may be one of the first recommendations for people with depression.</span><span style="font-weight: 400;"> </span>
+<span style="font-weight: 400;">TMS has been so effective for </span><a href="/blog"><span style="font-weight: 400;">depression</span></a><span style="font-weight: 400;"> that some experts argue that patients should have access to it sooner rather than later. If TMS can help, patients shouldn’t have to go through the suffering and cost of medications. TMS is FDA-approved only for patients who have undergone other treatments. But in the future, it may be one of the first recommendations for people with depression.</span><span style="font-weight: 400;"> </span>
 
 &nbsp;
 
@@ -82,7 +82,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <span style="font-weight: 400;">But if it works so fast, what are the risks? That brings us to another benefit of TMS. </span>
 <h4><span style="font-weight: 400;">TMS Therapy Has Few Risks and Side Effects</span></h4>
-<b>There haven’t been any serious side effects reported after TMS therapy.</b><span style="font-weight: 400;"> It has few risks for most patients.</span><span style="font-weight: 400;">,</span><span style="font-weight: 400;"> In contrast, psychiatric medications can cause a host of unpleasant </span><a href="https://karmadocs.com/post/9-signs-its-time-to-move-on-from-your-mental-health-medications"><span style="font-weight: 400;">side effects</span></a><span style="font-weight: 400;">. These include weight gain, dry mouth, and sexual problems. </span>
+<b>There haven’t been any serious side effects reported after TMS therapy.</b><span style="font-weight: 400;"> It has few risks for most patients.</span><span style="font-weight: 400;">,</span><span style="font-weight: 400;"> In contrast, psychiatric medications can cause a host of unpleasant </span><a href="/blog"><span style="font-weight: 400;">side effects</span></a><span style="font-weight: 400;">. These include weight gain, dry mouth, and sexual problems. </span>
 
 &nbsp;
 
@@ -132,7 +132,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
  	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">People with bipolar have a small risk of triggering mania and hypomania after TMS. </span></li>
  	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Hearing loss is a risk if ear protection isn’t applied correctly.</span></li>
 </ul>
-<i><span style="font-weight: 400;">Psst. . . worried about the risks of TMS? We have a whole blog about them. Check it out </span></i><a href="https://karmadocs.com/post/risks-of-tms-therapy-you-need-to-know-before-you-start-your-regimen"><i><span style="font-weight: 400;">here</span></i></a><i><span style="font-weight: 400;">. </span></i>
+<i><span style="font-weight: 400;">Psst. . . worried about the risks of TMS? We have a whole blog about them. Check it out </span></i><a href="/blog"><i><span style="font-weight: 400;">here</span></i></a><i><span style="font-weight: 400;">. </span></i>
 
 &nbsp;
 
@@ -144,7 +144,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <span style="font-weight: 400;">Some patients do report a dip in their mood after starting TMS. This may happen mid-way through your regimen and can feel like your depression is coming back. These effects are generally temporary. It’s important that you make sure your </span><a href="https://karmatms.com/providers" target="_blank" rel="noopener"><span style="font-weight: 400;">psychiatry team</span></a><span style="font-weight: 400;"> is aware of your symptoms. </span>
 <h2 id="where-can-i-get-more-information-about-tms"><span style="font-weight: 400;">Where Can I Get More Information About TMS?</span></h2>
-<span style="font-weight: 400;">Everyone’s story is unique, and you probably have </span><a href="https://karmadocs.com/post/getting-tms-therapy-in-los-angeles-answers-to-your-common-questions"><span style="font-weight: 400;">questions</span></a><span style="font-weight: 400;"> about whether TMS can work for you. We prescribe TMS alongside medications, psychotherapy, and integrative treatment strategies. Our compassionate staff members are happy to answer your questions and get you set up with a consultation so we can understand your goals. </span>
+<span style="font-weight: 400;">Everyone’s story is unique, and you probably have </span><a href="/blog"><span style="font-weight: 400;">questions</span></a><span style="font-weight: 400;"> about whether TMS can work for you. We prescribe TMS alongside medications, psychotherapy, and integrative treatment strategies. Our compassionate staff members are happy to answer your questions and get you set up with a consultation so we can understand your goals. </span>
 
 &nbsp;
 

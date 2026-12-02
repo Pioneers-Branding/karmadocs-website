@@ -145,7 +145,7 @@ Meta Description: Searching for a top-rated psychiatrist near San Jacinto, CA? K
 
     <!-- BRAND HERO: THE EVOLUTION OF CARE -->
     <section
-        style="padding: 160px 20px; background: linear-gradient(135deg, #1a0f3c 0%, var(--brand-purple) 100%), url('https://karmadocs.com/wp-content/uploads/2024/01/hero-bg-dark.jpg'); background-size: cover; background-position: center; background-blend-mode: overlay; color: white; text-align: center; position: relative; overflow: hidden; border-bottom: 6px solid var(--brand-orange);">
+        style="padding: 160px 20px; background: linear-gradient(135deg, #1a0f3c 0%, var(--brand-purple) 100%); background-size: cover; background-position: center; background-blend-mode: overlay; color: white; text-align: center; position: relative; overflow: hidden; border-bottom: 6px solid var(--brand-orange);">
         <div style="max-width: 1100px; margin: 0 auto; position: relative; z-index: 10;">
             <div class="lux-animate"
                 style="display: inline-block; background: rgba(244, 143, 18, 0.15); backdrop-filter: blur(15px); color: var(--brand-orange); padding: 12px 35px; border-radius: 100px; text-transform: uppercase; font-size: 14px; font-weight: 800; letter-spacing: 4px; margin-bottom: 40px; border: 1px solid rgba(244, 143, 18, 0.3);">

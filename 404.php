@@ -1,4 +1,5 @@
 <?php
+http_response_code(404);
 $page_key = '404';
 $page_title = 'Page Not Found | Karma Doctors & Associates';
 require_once __DIR__ . '/includes/header.php';

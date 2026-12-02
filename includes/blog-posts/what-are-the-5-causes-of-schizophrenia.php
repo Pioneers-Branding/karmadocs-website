@@ -33,7 +33,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <h2 class="wp-block-heading" id="what-is-schizophrenia"><strong>What Is Schizophrenia?</strong></h2>
 
-<p class="wp-block-paragraph"><a href="https://karmadocs.com/services/schizophrenia/" title="">Schizophrenia</a> is a chronic mental health disorder characterized by disruptions in:</p>
+<p class="wp-block-paragraph"><a href="/what-are-the-5-causes-of-schizophrenia" title="">Schizophrenia</a> is a chronic mental health disorder characterized by disruptions in:</p>
 
 <ul class="wp-block-list">
 <li>Thought processes<br></li>

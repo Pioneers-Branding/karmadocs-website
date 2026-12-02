@@ -24,4 +24,5 @@ if ($path === '/' || $path === '') {
     return true;
 }
 
-return false;
+require __DIR__ . '/404.php';
+return true;

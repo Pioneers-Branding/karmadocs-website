@@ -11,7 +11,7 @@ return '<p class="wp-block-paragraph">Every year, Mental Health Awareness Month 
 
 <p class="wp-block-paragraph">But mental health conditions are real, treatable, and incredibly common.</p>
 
-<p class="wp-block-paragraph">At <a target="_blank" rel="noreferrer noopener" href="/?utm_source=chatgpt.com">Karma Doctors &amp; Associates</a>, Mental Health Awareness Month is more than a campaign. It’s an opportunity to normalize conversations, reduce stigma, and help individuals across Palm Springs, Rancho Mirage, Palm Desert, and the greater Coachella Valley access compassionate psychiatric care and support.</p>
+<p class="wp-block-paragraph">At <a target="_blank" rel="noreferrer noopener" href="/">Karma Doctors &amp; Associates</a>, Mental Health Awareness Month is more than a campaign. It’s an opportunity to normalize conversations, reduce stigma, and help individuals across Palm Springs, Rancho Mirage, Palm Desert, and the greater Coachella Valley access compassionate psychiatric care and support.</p>
 
 <h2 class="wp-block-heading">Why Mental Health Awareness Month Matters More Than Ever</h2>
 
@@ -448,7 +448,7 @@ return '<p class="wp-block-paragraph">Every year, Mental Health Awareness Month 
 
 <p class="wp-block-paragraph">Mental Health Awareness Month is a reminder that healing begins with asking for help. Whether you are dealing with anxiety, depression, PTSD, ADHD, burnout, or emotional overwhelm, support is available.</p>
 
-<p class="wp-block-paragraph">At <a target="_blank" rel="noreferrer noopener" href="/?utm_source=chatgpt.com">Karma Doctors &amp; Associates</a>, compassionate mental health care is designed to help individuals across Coachella Valley regain balance, clarity, and hope.</p>
+<p class="wp-block-paragraph">At <a target="_blank" rel="noreferrer noopener" href="/">Karma Doctors &amp; Associates</a>, compassionate mental health care is designed to help individuals across Coachella Valley regain balance, clarity, and hope.</p>
 
 <h2 class="wp-block-heading">Schedule a Confidential Consultation Today</h2>
 

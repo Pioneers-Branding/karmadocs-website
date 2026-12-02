@@ -215,7 +215,7 @@ require_once __DIR__ . '/includes/header.php';
                                 </div>
                                 <div>
                                     <p class="text-xs text-gray-400 font-bold uppercase tracking-wider">Website URL</p>
-                                    <a href="https://karmadocs.com" target="_blank" class="text-sm font-semibold text-brand-orange hover:underline">https://karmadocs.com</a>
+                                    <a href="https://karmadocs.com/" target="_blank" class="text-sm font-semibold text-brand-orange hover:underline">https://karmadocs.com</a>
                                 </div>
                             </div>
 

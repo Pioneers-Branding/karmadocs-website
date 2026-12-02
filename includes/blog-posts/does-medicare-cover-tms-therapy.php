@@ -185,7 +185,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <h2 class="wp-block-heading">What Happens During a TMS Session?</h2>
 
-<p class="wp-block-paragraph">Many first-time patients are surprised by how simple the procedure is. If you are concerned about discomfort during treatment, learning <a href="/does-tms-therapy-hurt?utm_source=chatgpt.com">does TMS therapy hurt</a> can help you better understand what patients may experience during a session.</p>
+<p class="wp-block-paragraph">Many first-time patients are surprised by how simple the procedure is. If you are concerned about discomfort during treatment, learning <a href="/does-tms-therapy-hurt">does TMS therapy hurt</a> can help you better understand what patients may experience during a session.</p>
 
 <p class="wp-block-paragraph">A typical session includes:</p>
 

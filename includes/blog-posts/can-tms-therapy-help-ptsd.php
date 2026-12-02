@@ -9,7 +9,7 @@ return '<p class="wp-block-paragraph">Trauma can leave lasting emotional wounds 
 
 <p class="wp-block-paragraph">Can TMS therapy help PTSD?</p>
 
-<p class="wp-block-paragraph">At <a href="https://karmadocs.com?utm_source=chatgpt.com">Karma Doctors &amp; Associates</a>, patients across Palm Springs, Rancho Mirage, 29 Palms, and surrounding communities are exploring advanced mental health treatments that go beyond traditional medication approaches. One of the most promising options is Transcranial Magnetic Stimulation (TMS) therapy, a non-invasive treatment designed to target areas of the brain linked to mood regulation, emotional processing, and trauma-related symptoms.</p>
+<p class="wp-block-paragraph">At <a href="/">Karma Doctors &amp; Associates</a>, patients across Palm Springs, Rancho Mirage, 29 Palms, and surrounding communities are exploring advanced mental health treatments that go beyond traditional medication approaches. One of the most promising options is Transcranial Magnetic Stimulation (TMS) therapy, a non-invasive treatment designed to target areas of the brain linked to mood regulation, emotional processing, and trauma-related symptoms.</p>
 
 <p class="wp-block-paragraph">In this guide, we’ll explore <a href="/ptsd">how TMS for PTSD works</a>, who may benefit from it, and why many patients are turning to this innovative approach as part of their trauma recovery journey.</p>
 
@@ -307,7 +307,7 @@ return '<p class="wp-block-paragraph">Trauma can leave lasting emotional wounds 
 <li>Anxiety treatment services</li>
 </ul>
 
-<p class="wp-block-paragraph">At <a href="/medication-management.php?utm_source=chatgpt.com">Karma Doctors &amp; Associates, medication management services</a>, providers help patients determine the right balance between therapy, medication, and advanced treatments based on individual needs.</p>
+<p class="wp-block-paragraph">At <a href="/medication-management">Karma Doctors &amp; Associates, medication management services</a>, providers help patients determine the right balance between therapy, medication, and advanced treatments based on individual needs.</p>
 
 <h2 class="wp-block-heading">Risks of Untreated PTSD</h2>
 
@@ -341,7 +341,7 @@ return '<p class="wp-block-paragraph">Trauma can leave lasting emotional wounds 
 
 <p class="wp-block-paragraph">Finding compassionate, experienced mental health providers matters, especially when dealing with trauma-related conditions.</p>
 
-<p class="wp-block-paragraph"><a href="https://karmadocs.com">Karma Doctors &amp; Associates</a> provides patient-centered mental health services in Palm Springs and surrounding communities with a focus on personalized, evidence-based care.</p>
+<p class="wp-block-paragraph"><a href="/">Karma Doctors &amp; Associates</a> provides patient-centered mental health services in Palm Springs and surrounding communities with a focus on personalized, evidence-based care.</p>
 
 <p class="wp-block-paragraph">Patients choose the practice because of its:</p>
 
@@ -454,6 +454,6 @@ return '<p class="wp-block-paragraph">Trauma can leave lasting emotional wounds 
 
 <p class="wp-block-paragraph">If traditional approaches have not provided enough relief, exploring advanced mental health treatment options like TMS therapy may be worthwhile.</p>
 
-<p class="wp-block-paragraph">At <a href="https://karmadocs.com">Karma Doctors &amp; Associates</a>, compassionate providers offer personalized care for individuals struggling with trauma, anxiety, depression, and treatment-resistant mental health conditions.</p>
+<p class="wp-block-paragraph">At <a href="/">Karma Doctors &amp; Associates</a>, compassionate providers offer personalized care for individuals struggling with trauma, anxiety, depression, and treatment-resistant mental health conditions.</p>
 
 <p class="wp-block-paragraph">If you are looking for PTSD treatment or mental health services in Palm Springs and surrounding areas, scheduling a consultation could be the next step toward healing, emotional stability, and renewed quality of life.</p>';

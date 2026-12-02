@@ -58,7 +58,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <p class="wp-block-paragraph">It’s primarily used to treat:</p>
 
 <ul class="wp-block-list">
-<li><a href="https://karmadocs.com/what-is-major-depressive-disorder/">Major Depressive Disorder (MDD)</a></li>
+<li><a href="/depression">Major Depressive Disorder (MDD)</a></li>
 
 <li><a href="/anxiety">Anxiety disorders</a></li>
 

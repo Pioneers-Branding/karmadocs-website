@@ -44,7 +44,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 </ul>
 &nbsp;
 
-<span style="font-weight: 400;">We don’t just want to help patients relieve their mental illness. We want them to achieve </span><a href="https://karmadocs.com/post/use-a-science-backed-integrative-psychiatric-treatment-plan-for-better-wellness"><i><span style="font-weight: 400;">mental wellness</span></i></a><span style="font-weight: 400;">. </span>
+<span style="font-weight: 400;">We don’t just want to help patients relieve their mental illness. We want them to achieve </span><a href="/blog"><i><span style="font-weight: 400;">mental wellness</span></i></a><span style="font-weight: 400;">. </span>
 
 &nbsp;
 
@@ -65,11 +65,11 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<span style="font-weight: 400;">PTSD is a complex problem that is difficult to treat with medications and </span><a href="https://karmadocs.com/post/how-is-supportive-psychotherapy-different-from-other-techniques"><span style="font-weight: 400;">psychotherapy</span></a><span style="font-weight: 400;">. We’ve found success by combining these treatments with integrative methods – such as mindfulness training and TMS therapy. </span><b>If you or a loved one is experiencing symptoms of PTSD, it&#8217;s important to seek help from a mental health professional.</b><span style="font-weight: 400;"> </span>
+<span style="font-weight: 400;">PTSD is a complex problem that is difficult to treat with medications and </span><a href="/blog"><span style="font-weight: 400;">psychotherapy</span></a><span style="font-weight: 400;">. We’ve found success by combining these treatments with integrative methods – such as mindfulness training and TMS therapy. </span><b>If you or a loved one is experiencing symptoms of PTSD, it&#8217;s important to seek help from a mental health professional.</b><span style="font-weight: 400;"> </span>
 
 &nbsp;
 
-<i><span style="font-weight: 400;">You can read more about the </span></i><a href="https://karmadocs.com/post/how-to-spot-these-five-visible-signs-of-ptsd-proven-tips-to-help-you-heal"><i><span style="font-weight: 400;">signs of PTSD</span></i></a><i><span style="font-weight: 400;"> on our blog. </span></i>
+<i><span style="font-weight: 400;">You can read more about the </span></i><a href="/blog"><i><span style="font-weight: 400;">signs of PTSD</span></i></a><i><span style="font-weight: 400;"> on our blog. </span></i>
 
 &nbsp;
 
@@ -105,7 +105,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<i><span style="font-weight: 400;">If you’re struggling with anxiety, here’s our </span></i><a href="https://karmadocs.com/post/resolve-to-finally-get-help-for-your-anxiety-this-year"><i><span style="font-weight: 400;">guide for getting help</span></i></a><i><span style="font-weight: 400;">. </span></i>
+<i><span style="font-weight: 400;">If you’re struggling with anxiety, here’s our </span></i><a href="/blog"><i><span style="font-weight: 400;">guide for getting help</span></i></a><i><span style="font-weight: 400;">. </span></i>
 
 &nbsp;
 
@@ -160,7 +160,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<span style="font-weight: 400;">If you’re looking for professional support in this transition, getting expert help may ease the stress of this time. </span><a href="https://karmadocs.com/post/what-is-integrative-psychiatry-and-whether-or-not-its-right-for-you"><span style="font-weight: 400;">Integrative psychiatry</span></a><span style="font-weight: 400;"> isn’t just for people with diagnosed mental illness. Whether you’re looking for treatment, symptom diagnosis, or just a guiding hand, </span><a href="https://karmatms.com/" target="_blank" rel="noopener"><span style="font-weight: 400;">KarmaTMS</span></a><span style="font-weight: 400;"> is here for veterans. </span>
+<span style="font-weight: 400;">If you’re looking for professional support in this transition, getting expert help may ease the stress of this time. </span><a href="/blog"><span style="font-weight: 400;">Integrative psychiatry</span></a><span style="font-weight: 400;"> isn’t just for people with diagnosed mental illness. Whether you’re looking for treatment, symptom diagnosis, or just a guiding hand, </span><a href="https://karmatms.com/" target="_blank" rel="noopener"><span style="font-weight: 400;">KarmaTMS</span></a><span style="font-weight: 400;"> is here for veterans. </span>
 
 &nbsp;
 
@@ -168,11 +168,11 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<a href="https://karmadocs.com/post/the-science-behind-ptsd-flashbacks-and-what-to-do-if-you-have-one"><span style="font-weight: 400;">The Science Behind PTSD Flashbacks — And What to Do if You Have One</span></a>
+<a href="/blog"><span style="font-weight: 400;">The Science Behind PTSD Flashbacks — And What to Do if You Have One</span></a>
 
-<a href="https://karmadocs.com/post/who-has-the-most-risk-factors-for-ptsd-the-answers-may-surprise-you"><span style="font-weight: 400;">Who Has the Most Risk Factors for PTSD? The Answer May Surprise You</span></a>
+<a href="/blog"><span style="font-weight: 400;">Who Has the Most Risk Factors for PTSD? The Answer May Surprise You</span></a>
 
-<a href="https://karmadocs.com/post/is-generational-trauma-a-real-thing-and-how-to-know-if-it-affects-your-family"><span style="font-weight: 400;">Is Generational Trauma Real? And How to Know if it Affects Your Family</span></a>
+<a href="/blog"><span style="font-weight: 400;">Is Generational Trauma Real? And How to Know if it Affects Your Family</span></a>
 
 &nbsp;
 

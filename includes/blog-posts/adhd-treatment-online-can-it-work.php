@@ -78,7 +78,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<em><span style="font-weight: 400;">Looking for ADHD Coping Mechanisms? See our </span></em><a href="https://karmadocs.com/post/coping-with-adhd-as-an-adult-four-helpful-coping-tips"><em><span style="font-weight: 400;">blog</span></em></a><em><span style="font-weight: 400;"> with four helpful tips. </span></em>
+<em><span style="font-weight: 400;">Looking for ADHD Coping Mechanisms? See our </span></em><a href="/blog"><em><span style="font-weight: 400;">blog</span></em></a><em><span style="font-weight: 400;"> with four helpful tips. </span></em>
 
 &nbsp;
 
@@ -127,7 +127,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<em><span style="font-weight: 400;">Looking for a step-by-step guide to getting help with ADHD? Check out our guide on </span></em><a href="https://karmadocs.com/post/know-your-options-for-adhd-support-and-treatment-in-los-angeles"><em><span style="font-weight: 400;">ADHD treatment in the LA area</span></em></a><em><span style="font-weight: 400;">. </span></em>
+<em><span style="font-weight: 400;">Looking for a step-by-step guide to getting help with ADHD? Check out our guide on </span></em><a href="/blog"><em><span style="font-weight: 400;">ADHD treatment in the LA area</span></em></a><em><span style="font-weight: 400;">. </span></em>
 <h2 id="can-online-adhd-treatment-work"><span style="font-weight: 400;">Can Online ADHD Treatment Work?</span></h2>
 <strong>Yes!</strong><span style="font-weight: 400;"> According to the American Psychiatry Association, remote mental health care is </span><em><span style="font-weight: 400;">just as effective</span></em><span style="font-weight: 400;"> as in-person care.</span><span style="font-weight: 400;"> </span>
 
@@ -151,7 +151,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <span style="font-weight: 400;">Remote treatment for ADHD is effective, simple, and can help connect you with a provider faster. </span><strong>Now that you’re ready to get started, let’s talk about how integrative treatment for ADHD might look for you.</strong>
 <h2 id="remote-adhd-treatment-for-adults-heres-what-your-treatment-c"><span style="font-weight: 400;">Remote ADHD Treatment for Adults: Here’s What Your Treatment Could Look Like</span></h2>
-<span style="font-weight: 400;">We’re a full-service psychiatry practice working to help our patients live better lives, with and without </span><a href="https://karmadocs.com/post/know-your-options-for-adhd-support-and-treatment-in-los-angeles"><span style="font-weight: 400;">ADHD</span></a><span style="font-weight: 400;">. </span><strong>Check out the steps for getting ADHD treatment online with KarmaDocs:</strong>
+<span style="font-weight: 400;">We’re a full-service psychiatry practice working to help our patients live better lives, with and without </span><a href="/blog"><span style="font-weight: 400;">ADHD</span></a><span style="font-weight: 400;">. </span><strong>Check out the steps for getting ADHD treatment online with KarmaDocs:</strong>
 
 &nbsp;
 <ol>

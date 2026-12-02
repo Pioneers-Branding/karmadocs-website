@@ -17,7 +17,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">According to <a href="https://en.wikipedia.org/wiki/Major_depressive_disorder" rel="nofollow noopener" target="_blank">Wikipedia&#8217;s article on major depressive disorder</a>, depression is a serious mental illness affecting tens of millions worldwide — and is one of the leading causes of disability globally, but is highly treatable with the right approach.</p>
 
-Patients should be aware of the roles that their healthcare providers play in assisting them in achieving their intended health outcomes and goals when they seek care from them. The provision of<a href="https://karmadocs.com/conditions/"> mental health services</a> is no exception. Patients typically interact with two primary physicians when seeking treatment for a mental health issue: psychologists and psychiatrists.
+Patients should be aware of the roles that their healthcare providers play in assisting them in achieving their intended health outcomes and goals when they seek care from them. The provision of<a href="/patient-education"> mental health services</a> is no exception. Patients typically interact with two primary physicians when seeking treatment for a mental health issue: psychologists and psychiatrists.
 
 Despite being a critical component of total well-being, mental health is frequently disregarded or vilified in society. The importance of managing mental health difficulties is highlighted by the World Health Organization&#8217;s (<a href="https://www.who.int/" target="_blank" rel="noopener">WHO</a>) estimate that one in four people may have a mental health condition at some point in their lives.
 

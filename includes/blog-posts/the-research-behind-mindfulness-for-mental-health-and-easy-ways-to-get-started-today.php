@@ -64,13 +64,13 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <span style="font-weight: 400;">Let’s talk about the </span><b>research to support mindfulness treatment in each of these diagnoses. </b>
 <h4><span style="font-weight: 400;">Anxiety </span></h4>
-<span style="font-weight: 400;">In large-scale research, </span><b>mindfulness interventions have helped people with anxiety and mood disorders to reduce their symptoms.</b><span style="font-weight: 400;">2</span><span style="font-weight: 400;"> People with anxiety tend to struggle with recurrent critical and negative thoughts. Mindfulness therapy and interventions help people take a step back from these thoughts and avoid an </span><a href="https://karmadocs.com/post/resolve-to-finally-get-help-for-your-anxiety-this-year"><span style="font-weight: 400;">anxiety</span></a><span style="font-weight: 400;"> spiral. It’s even been shown to be </span><i><span style="font-weight: 400;">just as effective</span></i><span style="font-weight: 400;"> as Lexapro — the leading anti-anxiety medication.</span><span style="font-weight: 400;"> </span>
+<span style="font-weight: 400;">In large-scale research, </span><b>mindfulness interventions have helped people with anxiety and mood disorders to reduce their symptoms.</b><span style="font-weight: 400;">2</span><span style="font-weight: 400;"> People with anxiety tend to struggle with recurrent critical and negative thoughts. Mindfulness therapy and interventions help people take a step back from these thoughts and avoid an </span><a href="/blog"><span style="font-weight: 400;">anxiety</span></a><span style="font-weight: 400;"> spiral. It’s even been shown to be </span><i><span style="font-weight: 400;">just as effective</span></i><span style="font-weight: 400;"> as Lexapro — the leading anti-anxiety medication.</span><span style="font-weight: 400;"> </span>
 <h4><span style="font-weight: 400;">Depression</span></h4>
 <b>People with major depressive disorder can benefit from mindfulness in several ways. </b><span style="font-weight: 400;">Therapeutic mindfulness interventions have been proven to help prevent relapse in people with depression. In trials, people who practice mindfulness were about half as likely to have their symptoms return compared to control groups. And some research has shown that </span><i><span style="font-weight: 400;">mindfulness is about as effective as medication</span></i><span style="font-weight: 400;"> for preventing depressive symptoms.</span><span style="font-weight: 400;">2</span><span style="font-weight: 400;"> </span>
 <h4><span style="font-weight: 400;">Eating Disorders</span></h4>
 <span style="font-weight: 400;">There’s also evidence that </span><b>mindfulness could be a helpful adjunct to eating disorder (ED) treatment. </b><span style="font-weight: 400;">In trials, people with EDs were able to reduce their emotional eating and binge eating. Using mindfulness techniques also helped ease their concerns with shape and weight.</span><span style="font-weight: 400;"> People who are more mindful struggle less with body dissatisfaction and self-judgment at the root of EDs.</span><span style="font-weight: 400;"> </span>
 <h4><span style="font-weight: 400;">PTSD and Trauma </span></h4>
-<b>People with PTSD and trauma can also benefit from a mindfulness practice.</b><span style="font-weight: 400;"> Dr. Sunder has written about the incredible benefit mindfulness has for people with combat trauma, who are often underserved by conventional treatments.</span><span style="font-weight: 400;"> It’s shown to help with symptoms of trauma just as much as medications and therapy. It’s an effective option for people looking to get off of antidepressant medications.</span><span style="font-weight: 400;">2</span><span style="font-weight: 400;"> In large trials, mindfulness interventions helped reduce the symptoms of PTSD, such as </span><a href="https://karmadocs.com/post/what-does-a-ptsd-flashback-feel-like"><span style="font-weight: 400;">flashbacks</span></a><span style="font-weight: 400;">.</span><span style="font-weight: 400;"> </span>
+<b>People with PTSD and trauma can also benefit from a mindfulness practice.</b><span style="font-weight: 400;"> Dr. Sunder has written about the incredible benefit mindfulness has for people with combat trauma, who are often underserved by conventional treatments.</span><span style="font-weight: 400;"> It’s shown to help with symptoms of trauma just as much as medications and therapy. It’s an effective option for people looking to get off of antidepressant medications.</span><span style="font-weight: 400;">2</span><span style="font-weight: 400;"> In large trials, mindfulness interventions helped reduce the symptoms of PTSD, such as </span><a href="/blog"><span style="font-weight: 400;">flashbacks</span></a><span style="font-weight: 400;">.</span><span style="font-weight: 400;"> </span>
 
 &nbsp;
 
@@ -100,7 +100,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<i><span style="font-weight: 400;">Psst. . . struggling with sticking to your 2023 health goals? Check out our </span></i><a href="https://karmadocs.com/post/science-backed-strategies-to-stick-to-your-2023-mental-health-goals"><i><span style="font-weight: 400;">guide</span></i></a><i><span style="font-weight: 400;">.</span></i>
+<i><span style="font-weight: 400;">Psst. . . struggling with sticking to your 2023 health goals? Check out our </span></i><a href="/blog"><i><span style="font-weight: 400;">guide</span></i></a><i><span style="font-weight: 400;">.</span></i>
 
 &nbsp;
 
@@ -132,7 +132,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <span style="font-weight: 400;">By using a combination of </span>
 <ul>
- 	<li style="font-weight: 400;" aria-level="1"><a href="https://karmadocs.com/post/what-to-know-about-these-5-common-medications-for-anxiety"><span style="font-weight: 400;">Medications</span></a><span style="font-weight: 400;"> </span></li>
+ 	<li style="font-weight: 400;" aria-level="1"><a href="/blog"><span style="font-weight: 400;">Medications</span></a><span style="font-weight: 400;"> </span></li>
  	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Supportive psychotherapy </span></li>
  	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">TMS </span></li>
  	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Mindfulness interventions </span></li>
@@ -143,7 +143,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<span style="font-weight: 400;">If you’d like to learn more about integrative psychiatry, visit our guide on </span><a href="https://karmadocs.com/post/use-a-science-backed-integrative-psychiatric-treatment-plan-for-better-wellness"><span style="font-weight: 400;">integrative treatment plans</span></a><span style="font-weight: 400;">. </span>
+<span style="font-weight: 400;">If you’d like to learn more about integrative psychiatry, visit our guide on </span><a href="/blog"><span style="font-weight: 400;">integrative treatment plans</span></a><span style="font-weight: 400;">. </span>
 
 &nbsp;
 <h5>Resources:</h5>

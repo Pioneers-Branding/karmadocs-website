@@ -7,7 +7,7 @@ return '<p class="wp-block-paragraph">Living with obsessive thoughts and compuls
 
 <p class="wp-block-paragraph">The good news is that advanced, FDA-cleared <a href="/ocd">TMS therapy for OCD</a> is now available for patients throughout <a href="/psychiatrist-near-coachella">Coachella Valley</a>, Palm Springs, Rancho Mirage, Palm Desert, 29 Palms, and surrounding communities.</p>
 
-<p class="wp-block-paragraph">At <a target="_blank" rel="noreferrer noopener" href="/?utm_source=chatgpt.com">Karma Doctors &amp; Associates</a>, patients struggling with treatment-resistant OCD can explore personalized, non-invasive mental health treatment options designed to help reduce intrusive thoughts and compulsive behaviors.</p>
+<p class="wp-block-paragraph">At <a target="_blank" rel="noreferrer noopener" href="/">Karma Doctors &amp; Associates</a>, patients struggling with treatment-resistant OCD can explore personalized, non-invasive mental health treatment options designed to help reduce intrusive thoughts and compulsive behaviors.</p>
 
 <p class="wp-block-paragraph">This guide explains:</p>
 
@@ -93,7 +93,7 @@ return '<p class="wp-block-paragraph">Living with obsessive thoughts and compuls
 
 <p class="wp-block-paragraph">The first step is meeting with a qualified mental health provider experienced in TMS therapy for OCD.</p>
 
-<p class="wp-block-paragraph">At <a target="_blank" rel="noreferrer noopener" href="/?utm_source=chatgpt.com">Karma Doctors &amp; Associates</a>, providers evaluate:</p>
+<p class="wp-block-paragraph">At <a target="_blank" rel="noreferrer noopener" href="/">Karma Doctors &amp; Associates</a>, providers evaluate:</p>
 
 <ul class="wp-block-list">
 <li>Your OCD symptoms</li>
@@ -279,7 +279,7 @@ return '<p class="wp-block-paragraph">Living with obsessive thoughts and compuls
 
 <h2 class="wp-block-heading">Why Choose Karma Doctors &amp; Associates?</h2>
 
-<p class="wp-block-paragraph"><a target="_blank" rel="noreferrer noopener" href="/?utm_source=chatgpt.com">Karma Doctors &amp; Associates</a> provides evidence-based psychiatric care for individuals struggling with OCD and other mental health conditions.</p>
+<p class="wp-block-paragraph"><a target="_blank" rel="noreferrer noopener" href="/">Karma Doctors &amp; Associates</a> provides evidence-based psychiatric care for individuals struggling with OCD and other mental health conditions.</p>
 
 <p class="wp-block-paragraph">Patients choose the clinic for:</p>
 
@@ -303,7 +303,7 @@ return '<p class="wp-block-paragraph">Living with obsessive thoughts and compuls
 
 <h2 class="wp-block-heading">Learn Whether TMS for OCD Is Right for You</h2>
 
-<p class="wp-block-paragraph">Contact <a target="_blank" rel="noreferrer noopener" href="/?utm_source=chatgpt.com">Karma Doctors &amp; Associates</a> today to:</p>
+<p class="wp-block-paragraph">Contact <a target="_blank" rel="noreferrer noopener" href="/">Karma Doctors &amp; Associates</a> today to:</p>
 
 <ul class="wp-block-list">
 <li>Schedule a psychiatric consultation</li>
@@ -370,4 +370,4 @@ return '<p class="wp-block-paragraph">Living with obsessive thoughts and compuls
 
 <p class="wp-block-paragraph">For individuals seeking advanced OCD treatment in Coachella Valley, Deep TMS therapy offers a promising, non-invasive option backed by clinical research and FDA clearance.</p>
 
-<p class="wp-block-paragraph">With personalized care and evidence-based treatment, <a target="_blank" rel="noreferrer noopener" href="/?utm_source=chatgpt.com">Karma Doctors &amp; Associates</a> helps patients explore new paths toward symptom relief, improved mental wellness, and a better quality of life.</p>';
+<p class="wp-block-paragraph">With personalized care and evidence-based treatment, <a target="_blank" rel="noreferrer noopener" href="/">Karma Doctors &amp; Associates</a> helps patients explore new paths toward symptom relief, improved mental wellness, and a better quality of life.</p>';
