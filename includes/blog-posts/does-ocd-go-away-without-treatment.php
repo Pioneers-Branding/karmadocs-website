@@ -21,7 +21,7 @@ return '<div class="wp-block-group table-of-contents-block has-border-color has-
 </ul>
 </div></div>
 
-<h1 class="wp-block-heading">Does OCD Go Away Without Treatment? {Expert Guide}</h1>
+<h2 class="wp-block-heading">Does OCD Go Away Without Treatment? {Expert Guide}</h2>
 
 <p class="wp-block-paragraph">Obsessive-Compulsive Disorder (OCD) can be a challenging mental health condition to live with, but <a href="/patient-education/">understanding OCD</a> is the first step towards managing it. Many individuals struggling with OCD wonder, &#8220;<a href="/does-ocd-go-away-without-treatment">Can OCD go away</a>?&#8221; While there isn&#8217;t a guaranteed cure for OCD, <strong>effective treatment options are available to help manage symptoms and improve quality of life</strong>. This article explores the nature of OCD, its symptoms, and the possibilities for long-term management.</p>
 

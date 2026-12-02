@@ -17,7 +17,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">According to <a href="https://en.wikipedia.org/wiki/Anxiety" rel="nofollow noopener" target="_blank">Wikipedia&#8217;s article on anxiety</a>, it is one of the most prevalent mental health challenges — affecting people of all ages and backgrounds, and often presenting with physical symptoms that can be mistaken for other conditions.</p>
 
-<h1><strong>How TMS Helps Military Members &amp; Dependents?</strong></h1>
+<h2><strong>How TMS Helps Military Members &amp; Dependents?</strong></h2>
 Mental health challenges affect many military families, often impacting both the service member and their loved ones. The pressures of military life, exposure to trauma, frequent relocations, and long separations can cause emotional distress that doesn’t always respond well to traditional treatment methods. Transcranial Magnetic Stimulation (TMS) is now emerging as a life-changing therapy, offering hope and healing without the need for medication or invasive procedures.
 
 <span style="font-weight: 400;">This article explores how </span>TMS therapy<span style="font-weight: 400;"> is transforming mental health care for military personnel and their dependents, the process involved, its unique advantages, and how clinics like </span><a href="/"><b>Karma Doctors &amp; Associates</b></a><span style="font-weight: 400;"> are making </span><a href="/tms"><b>TMS Therapy in Palm Springs</b></a><span style="font-weight: 400;"> accessible for military families.</span>

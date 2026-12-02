@@ -1,7 +1,7 @@
 <?php
 $page_key = 'location';
-$page_title = "Expert Psychiatrist Near Cathedral City, CA | Karma Doctors & Associates";
-$meta_desc = "Searching for a top-rated psychiatrist near Cathedral City, CA? Karma Doctors & Associates offers advanced mental health care, including TMS therapy and medication management. Visit us for compassionate, integrative psychiatric care in the Coachella Valley.";
+$page_title = "Psychiatrist Near Cathedral City, CA | Karma Doctors";
+$meta_desc = "Looking for a psychiatrist near Cathedral City, CA? Karma Doctors offers TMS therapy, medication management, and personalized mental health care.";
 require_once __DIR__ . '/../includes/header.php';
 ?>
 <main id="main" class="site-main" role="main">

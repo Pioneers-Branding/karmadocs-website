@@ -17,7 +17,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">According to <a href="https://en.wikipedia.org/wiki/Depression_(mood)" rel="nofollow noopener" target="_blank">Wikipedia&#8217;s article on depression</a>, the condition significantly impacts daily functioning and wellbeing — and involves complex interactions between biological, psychological, and social factors.</p>
 
-<h1>Does Insurance Cover Depression treatment?</h1>
+<h2>Does Insurance Cover Depression treatment?</h2>
 
 <span style="font-weight: 400;">Worried about how much depression care will cost? You’re not alone.</span>
 

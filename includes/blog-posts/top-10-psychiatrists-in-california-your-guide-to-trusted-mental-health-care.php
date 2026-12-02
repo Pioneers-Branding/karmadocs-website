@@ -16,7 +16,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 </div></div>
 
-<h1 class="wp-block-heading">Top 10 Psychiatrists in California: Your Guide to Trusted Mental Health Care</h1>
+<h2 class="wp-block-heading">Top 10 Psychiatrists in California: Your Guide to Trusted Mental Health Care</h2>
 
 <p class="wp-block-paragraph">Finding the right psychiatrist is a life changing decision. When people search for the <a target="_blank" rel="noreferrer noopener" href="https://karmadocs.com/tag/best-psychiatrist-california/">Top 10 Psychiatrists in California</a>, they are usually looking for experience, trust, and real results. California has one of the strongest mental health ecosystems in the United States, offering access to highly skilled <a target="_blank" rel="noreferrer noopener" href="https://karmadocs.com/mental-health-role-of-psychiatrists/">psychiatry specialists</a> who treat everything from anxiety and depression to complex psychiatric conditions.</p>
 

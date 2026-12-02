@@ -47,7 +47,7 @@ return '<p class="wp-block-paragraph">Every year, Mental Health Awareness Month 
 
 <p class="wp-block-paragraph">For many individuals, simply hearing “you are not alone” can be life-changing.</p>
 
-<h1 class="wp-block-heading">What Does Mental Health Really Affect?</h1>
+<h2 class="wp-block-heading">What Does Mental Health Really Affect?</h2>
 
 <p class="wp-block-paragraph">Mental health impacts nearly every area of life, including:</p>
 

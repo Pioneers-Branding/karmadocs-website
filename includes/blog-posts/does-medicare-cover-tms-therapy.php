@@ -9,7 +9,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">TMS therapy is a non-invasive treatment that uses gentle magnetic pulses to stimulate areas of the brain involved in mood regulation. Unlike medications, TMS does not require anesthesia and patients can usually return to their normal daily activities immediately after each session. Because of its proven effectiveness, Medicare has recognized TMS as a covered treatment for qualifying patients.</p>
 
-<h1 class="wp-block-heading">What Is TMS Therapy?</h1>
+<h2 class="wp-block-heading">What Is TMS Therapy?</h2>
 
 <p class="wp-block-paragraph"><a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation" target="_blank" rel="noopener">Transcranial Magnetic Stimulation</a> (TMS) is an <a href="https://www.fda.gov/medical-devices" target="_blank" rel="noopener">FDA-cleared treatment</a> that uses magnetic fields to stimulate nerve cells in specific parts of the brain associated with depression.</p>
 
@@ -29,7 +29,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">TMS is commonly recommended for individuals whose depression has not improved after trying antidepressant medications or psychotherapy. It has also shown benefits for certain patients with OCD and other mental health conditions depending on clinical evaluation.</p>
 
-<h1 class="wp-block-heading">Who Qualifies for Medicare Coverage for TMS Therapy?</h1>
+<h2 class="wp-block-heading">Who Qualifies for Medicare Coverage for TMS Therapy?</h2>
 
 <p class="wp-block-paragraph">While the answer to does Medicare cover <a href="/what-are-tms-treatments">TMS therapy</a> is generally yes, not everyone automatically qualifies.</p>
 
@@ -53,7 +53,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">Your psychiatrist will review your medical history and determine whether TMS therapy is the right option before submitting documentation for Medicare approval.</p>
 
-<h1 class="wp-block-heading">Which Part of Medicare Covers TMS Therapy?</h1>
+<h2 class="wp-block-heading">Which Part of Medicare Covers TMS Therapy?</h2>
 
 <p class="wp-block-paragraph">Most TMS treatments are covered under <a href="https://www.medicare.gov/coverage" target="_blank" rel="noopener">Medicare Part B</a>.</p>
 
@@ -75,7 +75,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">Because insurance policies can differ, it may also help to understand <a href="/is-tms-therapy-covered-by-insurance-complete-guide-for">whether insurance covers TMS therapy</a> and what factors can affect coverage, authorization, and out-of-pocket costs.</p>
 
-<h1 class="wp-block-heading">What Conditions Does Medicare Cover TMS Therapy For?</h1>
+<h2 class="wp-block-heading">What Conditions Does Medicare Cover TMS Therapy For?</h2>
 
 <p class="wp-block-paragraph">The primary condition covered by Medicare is:</p>
 
@@ -103,7 +103,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">Coverage for other conditions, such as OCD, may depend on current Medicare policies, FDA indications, and your healthcare provider&#8217;s documentation.</p>
 
-<h1 class="wp-block-heading">Does Medicare Cover All TMS Sessions?</h1>
+<h2 class="wp-block-heading">Does Medicare Cover All TMS Sessions?</h2>
 
 <p class="wp-block-paragraph">Most patients receive a complete course of treatment rather than just a few sessions.</p>
 
@@ -121,7 +121,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">Medicare reviews medical necessity throughout treatment. Your provider documents your progress to ensure continued coverage when appropriate.</p>
 
-<h1 class="wp-block-heading">How Much Does TMS Therapy Cost with Medicare?</h1>
+<h2 class="wp-block-heading">How Much Does TMS Therapy Cost with Medicare?</h2>
 
 <p class="wp-block-paragraph">Without insurance, a full course of TMS therapy can cost several thousand dollars. If you are considering treatment without insurance coverage, understanding the <a href="/the-cost-of-tms-without-insurance-your-complete-guide">cost of TMS without insurance</a> can help you plan for potential out-of-pocket expenses.</p>
 
@@ -139,7 +139,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">Before beginning treatment, many clinics verify your insurance benefits so you understand your expected costs.</p>
 
-<h1 class="wp-block-heading">What Is the Medicare Approval Process?</h1>
+<h2 class="wp-block-heading">What Is the Medicare Approval Process?</h2>
 
 <p class="wp-block-paragraph">Understanding the approval process can make treatment less stressful.</p>
 
@@ -161,7 +161,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">Many experienced TMS providers assist patients with insurance paperwork throughout this process.</p>
 
-<h1 class="wp-block-heading">Why Is TMS Therapy Becoming More Popular?</h1>
+<h2 class="wp-block-heading">Why Is TMS Therapy Becoming More Popular?</h2>
 
 <p class="wp-block-paragraph">TMS therapy has gained popularity because it offers several advantages compared to traditional treatments.</p>
 
@@ -183,7 +183,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">Many patients appreciate being able to return to work or normal daily activities immediately after each session.</p>
 
-<h1 class="wp-block-heading">What Happens During a TMS Session?</h1>
+<h2 class="wp-block-heading">What Happens During a TMS Session?</h2>
 
 <p class="wp-block-paragraph">Many first-time patients are surprised by how simple the procedure is. If you are concerned about discomfort during treatment, learning <a href="/does-tms-therapy-hurt?utm_source=chatgpt.com">does TMS therapy hurt</a> can help you better understand what patients may experience during a session.</p>
 
@@ -203,7 +203,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">No sedation or hospitalization is required.</p>
 
-<h1 class="wp-block-heading">Can Medicare Deny TMS Therapy?</h1>
+<h2 class="wp-block-heading">Can Medicare Deny TMS Therapy?</h2>
 
 <p class="wp-block-paragraph">Although <strong>does Medicare cover TMS therapy</strong> is often answered with yes, there are situations where coverage may be denied.</p>
 
@@ -223,7 +223,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">If coverage is denied, your provider may submit additional documentation or help you through the appeals process.</p>
 
-<h1 class="wp-block-heading">How to Improve Your Chances of Medicare Approval</h1>
+<h2 class="wp-block-heading">How to Improve Your Chances of Medicare Approval</h2>
 
 <p class="wp-block-paragraph">You can help support the approval process by:</p>
 
@@ -241,7 +241,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">Accurate documentation often makes the insurance process smoother.</p>
 
-<h1 class="wp-block-heading">Choosing the Right TMS Provider</h1>
+<h2 class="wp-block-heading">Choosing the Right TMS Provider</h2>
 
 <p class="wp-block-paragraph">Not every clinic has the same level of experience with Medicare approvals.</p>
 
@@ -263,7 +263,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <p class="wp-block-paragraph">Karma Docs provides personalized psychiatric care and advanced treatment options, including FDA-cleared TMS therapy, while helping eligible patients navigate insurance verification and treatment planning.</p>
 
-<h1 class="wp-block-heading">Final Thoughts</h1>
+<h2 class="wp-block-heading">Final Thoughts</h2>
 
 <p class="wp-block-paragraph">So, <strong>does Medicare cover TMS therapy?</strong> In many cases, <strong>yes</strong>. Medicare Part B often covers TMS therapy for patients with treatment-resistant depression when medical necessity requirements are met. Coverage depends on your diagnosis, treatment history, and documentation from a qualified provider.</p>
 

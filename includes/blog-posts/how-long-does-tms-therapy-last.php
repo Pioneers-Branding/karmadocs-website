@@ -17,8 +17,8 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">According to <a href="https://en.wikipedia.org/wiki/Psychiatry" rel="nofollow noopener" target="_blank">Wikipedia&#8217;s article on psychiatry</a>, psychiatrists are uniquely positioned among mental health professionals to integrate biological, psychological, and social perspectives in the treatment of mental disorders.</p>
 
-<h1><span style="font-weight: 400;"><strong>How Long Does TMS Therapy Last?</strong>
-</span></h1>
+<h2><span style="font-weight: 400;"><strong>How Long Does TMS Therapy Last?</strong>
+</span></h2>
 In the evolving world of mental health treatment, Transcranial Magnetic Stimulation (TMS) has emerged as a breakthrough therapy, especially for individuals who haven’t found relief from traditional medications. If you’re considering this modern solution, one burning question is likely on your mind: how long does TMS therapy last?
 
 <span style="font-weight: 400;">Whether you&#8217;re looking for </span><a href="/tms"><strong><i>TMS Therapy in Palm Springs</i></strong></a><span style="font-weight: 400;"> or simply exploring options beyond antidepressants, this guide will give you a detailed, easy-to-understand overview of how long TMS takes, how long the results last, and how to make the most of your treatment.</span>

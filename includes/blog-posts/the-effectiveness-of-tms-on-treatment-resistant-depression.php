@@ -28,7 +28,7 @@ Written by: Saumya Sawant
 &nbsp;
 
 <span style="font-weight: 400;">Recently, a novel type of treatment known as Transcranial Magnetic Stimulation (or TMS) has been found to help those with depression that is resistant to other forms of treatment or medication. TMS is a type of non-invasive therapy that utilizes magnetic fields to deliver a short electrical pulse to the brain. Besides being a relatively painless procedure with little to no side effects, it is also reported as being highly effective in treating the symptoms of Major Depressive Disorder. According to Future Psych Solutions, current success rates for TMS stand as high as 80%, and in some patients, even one round of treatment is enough to send them into full remission. </span>
-<h1><b>Understanding Treatment Resistant Depression</b></h1>
+<h2><b>Understanding Treatment Resistant Depression</b></h2>
 <span style="font-weight: 400;">Major Depressive Disorder, or clinical depression, presents itself as a series of symptoms which include, but are not limited to: </span>
 
 &nbsp;
@@ -57,7 +57,7 @@ Written by: Saumya Sawant
 &nbsp;
 
 <span style="font-weight: 400;">If an individual is diagnosed with Treatment Resistant Depression, a healthcare professional may suggest increasing the dosage of medication or seeking the services of a psychologist for talk therapy. They may also refer the patient to TMS treatment. </span>
-<h1><b>How TMS Works On Treatment Resistant Depression </b></h1>
+<h2><b>How TMS Works On Treatment Resistant Depression </b></h2>
 <span style="font-weight: 400;">The human brain is a fascinating organ. Weighing roughly 3 pounds and responsible for all major life functions within the body, the brain is run on a series of electrical impulses that can fire impulses as fast as 275 mph. </span>
 
 &nbsp;
@@ -69,11 +69,11 @@ Written by: Saumya Sawant
 <span style="font-weight: 400;">TMS uses a magnetic field to deliver a short electrical pulse to the brain for the stimulation of neurons. In particular, TMS targets areas of the brain responsible for emotions, moods, or decision-making, such as the left dorsolateral prefrontal cortex. Studies done on patients with depression found this area to have decreased brain activity, accounting for the low mood symptoms often seen in those who are diagnosed.     </span>
 
 &nbsp;
-<h1><b>TMS Success Rate</b></h1>
+<h2><b>TMS Success Rate</b></h2>
 <span style="font-weight: 400;">TMS boasts an incredibly high success rate, especially when compared to other forms of treatment such as SSRIs, whose effectiveness goes down dramatically when it fails to alleviate symptoms such as those seen in patients with treatment resistant depression. As mentioned earlier, TMS success rates can be as high as 80%, and often work immediately, with patients reporting immediate positive results after their first session. However, for the best results, it is recommended that TMS treatment lasts more than six weeks. </span>
 
 &nbsp;
 
 <span style="font-weight: 400;">In one study analyzing the structural changes to the brain as a result of TMS, gray volume matter increased post-TMS treatment as compared to pre-TMS treatment, with participants of the study also showing less severe depression symptoms at the conclusion of the experiment. Since a decrease in gray matter within the brain is also associated with memory loss, inability to effectively reason or make decisions, among other things, the findings of this study seem to indicate that TMS treated more than just the mood aspect of depression in patients who had received the treatment. </span>
-<h1><b>Is TMS Right For You? </b></h1>
+<h2><b>Is TMS Right For You? </b></h2>
 <span style="font-weight: 400;">If you, or another individual you know, is suffering from treatment resistant depression, consult your doctor to see if TMS is right for you.</span>';

@@ -18,7 +18,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 </div></div>
 
-<h1 class="wp-block-heading">What are the Treatments for PTSD?</h1>
+<h2 class="wp-block-heading">What are the Treatments for PTSD?</h2>
 
 <p class="wp-block-paragraph">Post-Traumatic Stress Disorder (PTSD) is a mental health condition that develops after experiencing or witnessing a traumatic event such as violence, abuse, war, accidents, natural disasters, or life-threatening situations. People with PTSD often struggle with flashbacks, nightmares, anxiety, fear, or emotional numbness long after the event has passed.</p>
 

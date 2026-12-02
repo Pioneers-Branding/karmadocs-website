@@ -18,7 +18,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 </div></div>
 
-<h1 class="wp-block-heading">Does Psychiatric Treatment Work? Evidence, Success Rates &amp; Real Results</h1>
+<h2 class="wp-block-heading">Does Psychiatric Treatment Work? Evidence, Success Rates &amp; Real Results</h2>
 
 <p class="wp-block-paragraph">Exploring the effectiveness of psychiatric interventions in treating mental health conditions is crucial for understanding the role of psychiatry in modern healthcare. This article delves into the various aspects of mental health treatment, examining the efficacy of different therapeutic approaches and their impact on individuals&#8217; mental well-being.</p>
 

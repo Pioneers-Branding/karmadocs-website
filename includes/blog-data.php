@@ -96,6 +96,7 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/can-tms-cause-memory-loss-brain-health.webp',
             'excerpt' => 'Can TMS cause memory loss? Learn what research says about TMS, memory, cognitive effects, and what to expect during treatment at KarmaDocs.',
+            'meta_title' => 'Can TMS Cause Memory Loss? What Research Shows | KarmaDocs',
         ],
         [
             'id' => 2280,
@@ -107,6 +108,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/does-aetna-cover-tms-therapy-insurance-coverage.webp',
             'excerpt' => 'Does Aetna cover TMS therapy? Yes, Aetna covers Transcranial Magnetic Stimulation (TMS) for depression and OCD when medical necessity guidelines are met. Learn Aetna coverage criteria, prior authorization steps, and out-of-pocket costs.',
+            'meta_title' => 'Does Aetna Cover TMS Therapy? 2026 Coverage & Approval Guide',
+            'meta_desc' => 'Yes, Aetna insurance covers TMS therapy (Transcranial Magnetic Stimulation) for adult patients diagnosed with Major Depressive Disorder (MDD) who have not...',
         ],
         [
             'id' => 2273,
@@ -118,6 +121,8 @@ function get_blog_index() {
             'category' => 'Anxiety',
             'image' => '/assets/blog/chatgpt-image-aug-14-2026-05-36-55-pm.webp',
             'excerpt' => 'Can anxiety cause hearing loss? Anxiety can affect the way you experience and process sounds, but it does not usually cause permanent hearing loss by itself. People experiencing anxiety may notice ringing in the...',
+            'meta_title' => 'Can Anxiety Cause Hearing Loss? Understanding the Connection',
+            'meta_desc' => 'Can anxiety cause hearing loss? Anxiety can affect the way you experience and process sounds, but it does not usually cause permanent hearing loss by itself.',
         ],
         [
             'id' => 2265,
@@ -129,6 +134,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/tms-clinician-placing-coil-1-scaled.webp',
             'excerpt' => 'If you or a loved one has been struggling with depression that hasn’t improved after trying medications or therapy, you may be wondering, does Medicare cover TMS therapy? The good news is that Medicare does provide...',
+            'meta_title' => 'Does Medicare Cover TMS Therapy? What to Know | KarmaDocs',
+            'meta_desc' => 'If you or a loved one has been struggling with depression that hasn’t improved after trying medications or therapy, you may be wondering, does Medicare...',
         ],
         [
             'id' => 2247,
@@ -140,6 +147,7 @@ function get_blog_index() {
             'category' => 'Uncategorized',
             'image' => '/assets/blog/chatgpt-image-jul-14-2026-03-28-20-pm.webp',
             'excerpt' => 'If you’ve been considering TMS therapy in Palm Springs for depression, anxiety, OCD, or PTSD, chances are you’ve asked one important question: “Does TMS therapy hurt?” It’s one of the most common concerns people have...',
+            'meta_desc' => 'If you’ve been considering TMS therapy in Palm Springs for depression, anxiety, OCD, or PTSD, chances are you’ve asked one important question: “Does...',
         ],
         [
             'id' => 2243,
@@ -151,6 +159,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/e733c38b-9c51-4c42-a57d-55ae9e7f807e.webp',
             'excerpt' => 'If you’re considering Transcranial Magnetic Stimulation (TMS) for depression, anxiety, OCD, or PTSD, you’ve probably already asked your search engine some version of this question: how many sessions until I actually...',
+            'meta_title' => 'How Many TMS Sessions Do You Need for Results?',
+            'meta_desc' => 'If you’re considering Transcranial Magnetic Stimulation (TMS) for depression, anxiety, OCD, or PTSD, you’ve probably already asked your search engine...',
         ],
         [
             'id' => 2233,
@@ -162,6 +172,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/chatgpt-image-jul-3-2026-01-35-33-pm.webp',
             'excerpt' => 'If you’ve been searching for “TMS therapy near me Medicaid“, you’re likely looking for an effective depression treatment that’s both accessible and affordable. For many individuals living with depression, anxiety, or...',
+            'meta_title' => 'TMS Therapy Near Me Accepting Medicaid in Palm Springs',
+            'meta_desc' => 'If you’ve been searching for “TMS therapy near me Medicaid“, you’re likely looking for an effective depression treatment that’s both accessible...',
         ],
         [
             'id' => 2226,
@@ -173,6 +185,7 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/chatgpt-image-jun-13-2026-08-09-59-pm.webp',
             'excerpt' => 'For many people living with mental health conditions, finding the right treatment can feel like a long and frustrating journey. While medication and therapy help countless individuals manage their symptoms, others...',
+            'meta_desc' => 'For many people living with mental health conditions, finding the right treatment can feel like a long and frustrating journey.',
         ],
         [
             'id' => 2210,
@@ -184,6 +197,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/mental-halth-awareness.webp',
             'excerpt' => 'Every year, Mental Health Awareness Month serves as an important reminder: mental health is just as important as physical health. Yet many people across Coachella Valley, Palm Springs, Rancho Mirage, Palm Desert,...',
+            'meta_title' => 'Why Mental Health Awareness Month Matters More Than Ever in 2026',
+            'meta_desc' => 'Every year, Mental Health Awareness Month serves as an important reminder: mental health is just as important as physical health.',
         ],
         [
             'id' => 2207,
@@ -195,6 +210,8 @@ function get_blog_index() {
             'category' => 'OCD',
             'image' => '/assets/blog/gemini-generated-image-wvui6wwvui6wwvui-photoroom.webp',
             'excerpt' => 'Living with obsessive thoughts and compulsive behaviors can feel emotionally exhausting. For many people with OCD, daily routines become controlled by anxiety, repetitive rituals, and intrusive thoughts that are...',
+            'meta_title' => 'How to Get TMS for OCD in Coachella Valley',
+            'meta_desc' => 'Living with obsessive thoughts and compulsive behaviors can feel emotionally exhausting.',
         ],
         [
             'id' => 2199,
@@ -206,6 +223,8 @@ function get_blog_index() {
             'category' => 'PTSD',
             'image' => '/assets/blog/ptsd.webp',
             'excerpt' => 'Trauma can leave lasting emotional wounds that affect every part of life, relationships, sleep, work performance, mood, and even physical health. For many people living with post-traumatic stress disorder (PTSD),...',
+            'meta_title' => 'Can TMS Therapy Help PTSD? What Trauma Survivors Need to Know',
+            'meta_desc' => 'Trauma can leave lasting emotional wounds that affect every part of life, relationships, sleep, work performance, mood, and even physical health.',
         ],
         [
             'id' => 2195,
@@ -217,6 +236,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/gemini-generated-image-h0sn4fh0sn4fh0sn.webp',
             'excerpt' => 'Transcranial Magnetic Stimulation (TMS) has become a leading non-medication treatment for depression, anxiety, and other mental health conditions. As interest grows, so do practical questions from patients—one of the...',
+            'meta_title' => 'Does TMS Make You Tired? The Truth Most Clinics Won’t Tell You',
+            'meta_desc' => 'Transcranial Magnetic Stimulation (TMS) has become a leading non-medication treatment for depression, anxiety, and other mental health conditions.',
         ],
         [
             'id' => 2178,
@@ -228,6 +249,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/gemini-generated-image-iqux5ziqux5ziqux.webp',
             'excerpt' => 'If you are a military member, veteran, or dependent and have been wondering does Tricare cover TMS therapy, you are asking exactly the right question. Transcranial Magnetic Stimulation (TMS) is an FDA-approved,...',
+            'meta_title' => 'Does Tricare Cover TMS Therapy? Everything You Need to Know',
+            'meta_desc' => 'If you are a military member, veteran, or dependent and have been wondering does Tricare cover TMS therapy, you are asking exactly the right question.',
         ],
         [
             'id' => 2174,
@@ -239,6 +262,7 @@ function get_blog_index() {
             'category' => 'ADHD',
             'image' => '/assets/blog/fb2df8ac-1cef-483b-8c2d-8aa9c6e7e173.webp',
             'excerpt' => 'If you or someone you love has been diagnosed with ADHD, you may be wondering: is ADHD a disability? The short answer is yes, ADHD (Attention-Deficit/Hyperactivity Disorder) can qualify as a disability under federal...',
+            'meta_desc' => 'If you or someone you love has been diagnosed with ADHD, you may be wondering: is ADHD a disability?',
         ],
         [
             'id' => 2156,
@@ -250,6 +274,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/gemini-generated-image-xelnw8xelnw8xeln.webp',
             'excerpt' => 'Mental health treatment has evolved rapidly—but many patients still struggle to find relief through medications or therapy alone. That’s where Transcranial Magnetic Stimulation (TMS) comes in. TMS treatments are a...',
+            'meta_title' => 'What Are TMS Treatments? Complete Patient Guide',
+            'meta_desc' => 'Mental health treatment has evolved rapidly—but many patients still struggle to find relief through medications or therapy alone.',
         ],
         [
             'id' => 2176,
@@ -261,6 +287,8 @@ function get_blog_index() {
             'category' => 'Anxiety',
             'image' => '/assets/blog/d354ce85-b10d-441b-bc95-b8e4d108af80.webp',
             'excerpt' => 'Feeling overwhelmed, on edge, or unable to breathe deeply? If you’ve been searching for how to calm anxiety, you are not alone. Anxiety is one of the most common mental health challenges in America, affecting...',
+            'meta_title' => 'How to Calm Anxiety: Proven Tips That Actually Work | KarmaDocs',
+            'meta_desc' => 'Feeling overwhelmed, on edge, or unable to breathe deeply? If you’ve been searching for how to calm anxiety, you are not alone.',
         ],
         [
             'id' => 1005,
@@ -272,6 +300,8 @@ function get_blog_index() {
             'category' => 'Bipolar Disorder',
             'image' => '/assets/blog/gemini-generated-image-cebjuecebjuecebj.webp',
             'excerpt' => 'Wondering if your mood swings might be bipolar disorder? Learn the clear clinical differences between normal mood variability and bipolar disorder — including duration, triggers, functional impact, and specific symptoms.',
+            'meta_title' => 'Bipolar Disorder vs Mood Swings: What’s the Difference?',
+            'meta_desc' => '“Everyone has mood swings — does that mean everyone has bipolar disorder?” This is one of the most common questions patients bring to psychiatric...',
         ],
         [
             'id' => 1004,
@@ -283,6 +313,8 @@ function get_blog_index() {
             'category' => 'Bipolar Disorder',
             'image' => '/assets/blog/gemini-generated-image-30fjml30fjml30fj.webp',
             'excerpt' => 'Wondering if you might have bipolar disorder? Discover the early warning signs — from decreased sleep need and impulsivity to grandiosity and rapid mood shifts — and when to seek a professional evaluation.',
+            'meta_title' => 'How Do I Know If I Have Bipolar Disorder? Early Warning Signs',
+            'meta_desc' => 'Bipolar disorder is one of the most misunderstood and under-recognized mental health conditions — often dismissed as “just mood swings” or confused...',
         ],
         [
             'id' => 1003,
@@ -294,6 +326,8 @@ function get_blog_index() {
             'category' => 'Anxiety',
             'image' => '/assets/blog/gemini-generated-image-iyb6qtiyb6qtiyb6.webp',
             'excerpt' => 'Anxiety doesn’t just affect the mind — it produces real, disruptive physical symptoms that are often misdiagnosed. Learn the 12 most overlooked physical signs of anxiety and what to do about them.',
+            'meta_title' => 'Physical Symptoms of Anxiety Most People Don’t Recognize',
+            'meta_desc' => 'When people think about anxiety, they tend to picture racing thoughts, worrying, or panic attacks.',
         ],
         [
             'id' => 1002,
@@ -305,6 +339,8 @@ function get_blog_index() {
             'category' => 'Depression',
             'image' => '/assets/blog/gemini-generated-image-w74nhfw74nhfw74n-photoroom.webp',
             'excerpt' => 'Tried multiple antidepressants with no relief? Learn what treatment-resistant depression is, why medication stops working, and the advanced evidence-based options — from TMS to ketamine — that can help.',
+            'meta_title' => 'Treatment-Resistant Depression: When Medication Stops Working',
+            'meta_desc' => 'You’ve tried antidepressant after antidepressant. You’ve given each medication the recommended six to eight weeks.',
         ],
         [
             'id' => 1001,
@@ -316,6 +352,8 @@ function get_blog_index() {
             'category' => 'ADHD',
             'image' => '/assets/blog/gemini-generated-image-4l6sei4l6sei4l6s.webp',
             'excerpt' => 'Wondering how psychiatrists diagnose ADHD in adults? Discover the step-by-step evaluation process, DSM-5 criteria, standardized tests, and what to expect — from initial interview to treatment plan.',
+            'meta_title' => 'How Do Psychiatrists Diagnose ADHD in Adults? | KarmaDocs',
+            'meta_desc' => 'If you’ve been struggling with focus, organization, or impulsivity as an adult, you may be wondering whether ADHD is to blame.',
         ],
         [
             'id' => 377,
@@ -327,6 +365,7 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/mental-healthhhh.webp',
             'excerpt' => '📋 Table of Contents Mental Health Palm Springs Ca | KarmaDocs At KarmaDocs, we understand that your mental health is the cornerstone of a fulfilling life. Whether you’re seeking emotional clarity, overcoming trauma,...',
+            'meta_desc' => 'At KarmaDocs, we understand that your mental health is the cornerstone of a fulfilling life.',
         ],
         [
             'id' => 376,
@@ -338,6 +377,8 @@ function get_blog_index() {
             'category' => 'Anxiety',
             'image' => '/assets/blog/anxiety-11zon.webp',
             'excerpt' => '📋 Table of Contents Benefits of Therapy for Anxiety: How Professional Support Can Transform Mental Health Anxiety can also manifest in unexpected physical ways. Read our guide on physical symptoms of anxiety most...',
+            'meta_title' => 'Benefits of Therapy for Anxiety | Karma Doctors',
+            'meta_desc' => 'Anxiety can also manifest in unexpected physical ways. Read our guide on physical symptoms of anxiety most people don’t recognize.',
         ],
         [
             'id' => 375,
@@ -349,6 +390,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/freepik-calm-psychiatrist-office-modern-tidy-desk-comforta-4.webp',
             'excerpt' => '📋 Table of Contents Understanding psychiatrist costs helps you plan for care. Learn more about finding the best psychiatrist in California for your needs. If you’re exploring TMS Therapy, read about TMS cost without...',
+            'meta_title' => 'How Much Does a Psychiatrist Cost? Complete Guide',
+            'meta_desc' => 'Understanding psychiatrist costs helps you plan for care. Learn more about finding the best psychiatrist in California for your needs.',
         ],
         [
             'id' => 385,
@@ -360,6 +403,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/images-7.webp',
             'excerpt' => '📋 Table of Contents Does OCD Go Away Without Treatment? {Expert Guide} Obsessive-Compulsive Disorder (OCD) can be a challenging mental health condition to live with, but understanding OCD is the first step towards...',
+            'meta_title' => 'Does OCD Go Away Without Treatment? {Expert Guide} | KarmaDocs',
+            'meta_desc' => 'Obsessive-Compulsive Disorder (OCD) can be a challenging mental health condition to live with, but understanding OCD is the first step towards managing it.',
         ],
         [
             'id' => 379,
@@ -371,6 +416,8 @@ function get_blog_index() {
             'category' => 'ADHD',
             'image' => '/assets/blog/personality-disorders.webp',
             'excerpt' => '📋 Table of Contents ADHD Online Doctors: The Smart Way to Get Expert ADHD Care from Home Getting help for ADHD shouldn’t be complicated — and now, it isn’t.If you’re searching for ADHD online doctors, you can now...',
+            'meta_title' => 'ADHD Online Doctors: Expert ADHD Care From Home',
+            'meta_desc' => 'Getting help for ADHD shouldn’t be complicated — and now, it isn’t.If you’re searching for ADHD online doctors, you can now access professional...',
         ],
         [
             'id' => 378,
@@ -382,6 +429,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/908e689a-58db-422e-bb2a-ce934f252a05.webp',
             'excerpt' => '📋 Table of Contents Best Psychiatrist California: How to Find Expert Mental Health Care If you’re searching for the best psychiatrist California has to offer, you need a doctor who combines professional expertise,...',
+            'meta_title' => 'Best Psychiatrist in California: How to Find Care',
+            'meta_desc' => 'If you’re searching for the best psychiatrist California has to offer, you need a doctor who combines professional expertise, compassion, and a...',
         ],
         [
             'id' => 381,
@@ -392,7 +441,9 @@ function get_blog_index() {
             'date_iso' => '2025-12-17',
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/freepik-calm-psychiatrist-office-modern-tidy-desk-comforta-4.webp',
-            'excerpt' => '',
+            'excerpt' => 'Is TMS therapy covered by insurance? Yes—most major plans cover TMS for depression and OCD. Learn eligibility criteria, approval steps, and costs.',
+            'meta_title' => 'Is TMS Therapy Covered by Insurance? Complete Guide',
+            'meta_desc' => 'Is TMS therapy covered by insurance? Yes—most major plans cover TMS for depression and OCD. Learn eligibility criteria, approval steps, and costs.',
         ],
         [
             'id' => 380,
@@ -404,6 +455,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/tms-side-effects.webp',
             'excerpt' => '📋 Table of Contents If you’re exploring Transcranial Magnetic Stimulation (TMS) therapy, one of the first questions that comes to mind is, “How much does it cost?”The TMS cost without insurance can vary depending on...',
+            'meta_title' => 'TMS Cost Without Insurance: What to Know First',
+            'meta_desc' => 'If you’re exploring Transcranial Magnetic Stimulation (TMS) therapy, one of the first questions that comes to mind is, “How much does it cost?”The...',
         ],
         [
             'id' => 384,
@@ -415,6 +468,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/freepik-therapy-session-in-a-warm-office-natural-light-pla-4.webp',
             'excerpt' => '📋 Table of Contents Does Psychiatric Treatment Work? Evidence, Success Rates & Real Results Exploring the effectiveness of psychiatric interventions in treating mental health conditions is crucial for understanding...',
+            'meta_title' => 'Does Psychiatric Treatment Work? Evidence & Results',
+            'meta_desc' => 'Exploring the effectiveness of psychiatric interventions in treating mental health conditions is crucial for understanding the role of psychiatry in...',
         ],
         [
             'id' => 383,
@@ -426,6 +481,8 @@ function get_blog_index() {
             'category' => 'ADHD',
             'image' => '/assets/blog/relationship-issues.webp',
             'excerpt' => 'Does ADHD get worse without treatment is one of the most important questions asked by individuals, parents, and adults who suspect they may be living with attention deficit hyperactivity disorder. ADHD is not simply...',
+            'meta_title' => 'Does ADHD Get Worse Without Treatment Long Term Effects',
+            'meta_desc' => 'Does ADHD get worse without treatment is one of the most important questions asked by individuals, parents, and adults who suspect they may be living with...',
         ],
         [
             'id' => 346,
@@ -437,6 +494,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/pexels-kelvin-valerio-810775-1-scaled-1.webp',
             'excerpt' => '📋 Table of Contents Digital transformation challenges affect organizations in all sectors. For healthcare organizations, managing mental health services digitally is crucial — learn about ADHD online doctor services...',
+            'meta_title' => '9 Digital Transformation Challenges Every Company Is Facing',
+            'meta_desc' => 'Digital transformation challenges affect organizations in all sectors.',
         ],
         [
             'id' => 347,
@@ -448,6 +507,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/pexels-foodie-factor-566566-2-scaled-1.webp',
             'excerpt' => '📋 Table of Contents Good nutrition plays a vital role in mental wellness. Learn how our Palm Springs mental health team takes a holistic approach to treatment, and read about the gut-brain connection and its...',
+            'meta_title' => 'Nutrition for Mental Wellness & Welcoming Dr. Todd Born',
+            'meta_desc' => 'How to Better Your Nutrition for Mental Wellness, and Welcoming Dr. Todd Born, ND, CNS Learn about symptoms, options, and evidence-based care at Karma Doctors',
         ],
         [
             'id' => 349,
@@ -459,6 +520,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/unhappy-disabled-young-man-military-veteran-attend-2023-11-2.webp',
             'excerpt' => '📋 Table of Contents Veterans face unique mental health challenges that benefit from specialized care. Learn about the comprehensive mental health services available at KarmaDocs and how psychiatric treatment can make...',
+            'meta_title' => 'Mental Health Challenges Veterans Face & How to Help',
+            'meta_desc' => 'Veterans face unique mental health challenges that benefit from specialized care.',
         ],
         [
             'id' => 348,
@@ -470,6 +533,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/family-and-friends.webp',
             'excerpt' => '📋 Table of Contents The connection between gut health and mental wellbeing is growing in scientific recognition. Read our related article on how to better your nutrition for mental wellness. Our Palm Springs mental...',
+            'meta_title' => 'Can the Gut-Brain Axis Influence Mood? Wellness Guide',
+            'meta_desc' => 'The connection between gut health and mental wellbeing is growing in scientific recognition.',
         ],
         [
             'id' => 351,
@@ -481,6 +546,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/freepik-therapy-session-in-a-warm-office-natural-light-pla-4.webp',
             'excerpt' => '📋 Table of Contents Mindfulness is a powerful complement to professional treatment. Explore how therapy for anxiety works alongside mindfulness, and discover how the gut-brain connection supports holistic mental...',
+            'meta_title' => 'Mindfulness for Mental Health: Research & Tips',
+            'meta_desc' => 'Mindfulness is a powerful complement to professional treatment.',
         ],
         [
             'id' => 350,
@@ -492,6 +559,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/tms-appollo-machine.webp',
             'excerpt' => '📋 Table of Contents You’ve tried other treatments, and done your research on TMS therapy. Now you’re thinking about the bottom line: how much is TMS going to cost you? TMS is FDA-approved for depression,...',
+            'meta_title' => 'How Much Does TMS Cost Without Insurance: Your Complete Guide',
+            'meta_desc' => 'You’ve tried other treatments, and done your research on TMS therapy. Now you’re thinking about the bottom line: how much is TMS going to cost you?',
         ],
         [
             'id' => 353,
@@ -503,6 +572,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/1-1.webp',
             'excerpt' => '📋 Table of Contents Explore related mental health topics: learn about our mental health services in Palm Springs, CA and read about the evidence behind psychiatric treatment. According to Wikipedia’s overview of...',
+            'meta_title' => 'TMS for Addiction & the 4th Wave of the Opioid Crisis',
+            'meta_desc' => 'You’ve probably heard of the opioid epidemic, but do you know what scientists mean by “the fourth wave”?',
         ],
         [
             'id' => 352,
@@ -514,6 +585,8 @@ function get_blog_index() {
             'category' => 'Depression',
             'image' => '/assets/blog/depression.webp',
             'excerpt' => '📋 Table of Contents TMS therapy offers hope for conditions beyond depression. For patients with treatment-resistant conditions, read about TMS insurance coverage and explore our guide on treatment-resistant...',
+            'meta_title' => 'Understanding Your Options for Atypical Depression Treatment',
+            'meta_desc' => 'Understanding Your Options for Atypical Depression Treatment Learn about symptoms, options, and evidence-based care at Karma Doctors & Associates in Palm Spri',
         ],
         [
             'id' => 355,
@@ -525,6 +598,7 @@ function get_blog_index() {
             'category' => 'ADHD',
             'image' => '/assets/blog/slider-humb-2.webp',
             'excerpt' => '📋 Table of Contents Explore related topics on mental health care: learn about comprehensive mental health services in Palm Springs and understand the evidence behind psychiatric treatment. According to Wikipedia’s...',
+            'meta_desc' => 'If you’re starting your treatment journey for Attention Deficit-Hyperactivity Disorder, congratulations!',
         ],
         [
             'id' => 354,
@@ -536,6 +610,7 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/theta-burst.webp',
             'excerpt' => '📋 Table of Contents Related reading: learn more about ADHD online doctors and how telehealth has made expert care more accessible. Also discover how psychiatrists diagnose ADHD in adults. According to Wikipedia’s...',
+            'meta_desc' => 'Also discover how psychiatrists diagnose ADHD in adults. Transcranial Magnetic Stimulation is an innovative non-invasive treatment.',
         ],
         [
             'id' => 357,
@@ -547,6 +622,8 @@ function get_blog_index() {
             'category' => 'Depression',
             'image' => '/assets/blog/pexels-karolina-grabowska-4471315-1-scaled-1.webp',
             'excerpt' => '📋 Table of Contents Learn about related mental health topics: explore mental health services in Palm Springs and understand the benefits of anxiety therapy. According to Wikipedia’s article on depression, it is one...',
+            'meta_title' => 'The Link Between Trauma and Depression Explained',
+            'meta_desc' => 'The Link Between Trauma and Depression: Understanding the Connection Learn about symptoms, options, and evidence-based care at Karma Doctors & Associates in P',
         ],
         [
             'id' => 356,
@@ -558,6 +635,7 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/family-and-friends.webp',
             'excerpt' => '📋 Table of Contents Anxiety disorders are highly treatable. Explore the benefits of anxiety therapy and learn about the physical symptoms of anxiety that many people don’t recognize. According to Wikipedia’s article...',
+            'meta_desc' => 'Helping a Loved One With a Mood Disorder Learn about symptoms, options, and evidence-based care at Karma Doctors & Associates in Palm Springs.',
         ],
         [
             'id' => 359,
@@ -569,6 +647,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/freepik-therapy-session-in-a-warm-office-natural-light-pla-4.webp',
             'excerpt' => '📋 Table of Contents Related topics: explore mental health services in Palm Springs and learn about how psychiatric treatment works. According to Wikipedia’s article on major depressive disorder, depression is a...',
+            'meta_title' => 'Understanding Your Mental Health: The Vital Role of Psychiatrists',
+            'meta_desc' => 'Patients should be aware of the roles that their healthcare providers play in assisting them in achieving their intended health outcomes and goals when...',
         ],
         [
             'id' => 358,
@@ -580,6 +660,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/tms-helping-veterans-address-mental-health-challenges.webp',
             'excerpt' => '📋 Table of Contents Explore related topics: discover bipolar disorder vs mood swings and learn the early warning signs of bipolar disorder. According to Wikipedia’s article on bipolar disorder, it is characterized by...',
+            'meta_title' => 'The Effectiveness of TMS on Treatment Resistant Depression',
+            'meta_desc' => 'Written by: Saumya Sawant Approximately 21 million adults in the United States suffer from depression each year, and this number is said to only rise in...',
         ],
         [
             'id' => 360,
@@ -591,6 +673,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/racial-trauma.webp',
             'excerpt' => '📋 Table of Contents Learn more about mental health treatment options: explore TMS therapy insurance coverage and understand the cost of TMS without insurance. According to Wikipedia’s article on TMS, transcranial...',
+            'meta_title' => 'Culturally Responsive Psychiatry & Diversity in Care',
+            'meta_desc' => 'Learn more about mental health treatment options: explore TMS therapy insurance coverage and understand the cost of TMS without insurance.',
         ],
         [
             'id' => 386,
@@ -602,6 +686,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/top-psychiatrists-in-california-guide.webp',
             'excerpt' => '📋 Table of Contents Top 10 Psychiatrists in California: Your Guide to Trusted Mental Health Care Finding the right psychiatrist is a life changing decision. When people search for the Top 10 Psychiatrists in...',
+            'meta_title' => 'Top Psychiatrists in California: Finding Trusted Care',
+            'meta_desc' => 'Top 10 Psychiatrists in California: Your Guide to Trusted Mental Health Care Learn about symptoms, options, and evidence-based care at Karma Doctors & Associa',
         ],
         [
             'id' => 393,
@@ -613,6 +699,7 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/karma-services-2.webp',
             'excerpt' => '📋 Table of Contents Post-Traumatic Stress Disorder (PTSD) is a mental health condition that can significantly impact daily life. A common and important question many people ask is: Is PTSD considered a disability?...',
+            'meta_desc' => 'Post-Traumatic Stress Disorder (PTSD) is a mental health condition that can significantly impact daily life.',
         ],
         [
             'id' => 388,
@@ -624,6 +711,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/screen-shot-2023-02-27-at-6-48-35-pm.webp',
             'excerpt' => '📋 Table of Contents Mental health treatments have evolved rapidly over the last decade, and one therapy that continues to raise questions is Transcranial Magnetic Stimulation (TMS). If you or someone you love has...',
+            'meta_title' => 'Is TMS Therapy Legitimate? A 2026 Evidence-Based Guide',
+            'meta_desc' => 'Mental health treatments have evolved rapidly over the last decade, and one therapy that continues to raise questions is Transcranial Magnetic Stimulation...',
         ],
         [
             'id' => 389,
@@ -635,6 +724,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/services-5.webp',
             'excerpt' => '📋 Table of Contents Search forums, Reddit threads, or patient reviews about Transcranial Magnetic Stimulation (TMS), and you may eventually come across alarming statements like: Learn more about mental health...',
+            'meta_title' => 'Why Some Patients Question TMS: A Psychiatrist’s View',
+            'meta_desc' => 'Learn more about mental health conditions: explore bipolar disorder vs mood swings and discover our comprehensive mental health services in Palm Springs, CA.',
         ],
         [
             'id' => 392,
@@ -646,6 +737,7 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/stressed-man-sitting-with-hands-head-107420-96348.webp',
             'excerpt' => '📋 Table of Contents Schizophrenia is a complex mental health condition that affects how a person thinks, feels, and perceives reality. Despite decades of research, there is no single, definitive cause. Instead,...',
+            'meta_desc' => 'Schizophrenia is a complex mental health condition that affects how a person thinks, feels, and perceives reality.',
         ],
         [
             'id' => 387,
@@ -657,6 +749,7 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/deep-tms-photoroom.webp',
             'excerpt' => 'Transcranial Magnetic Stimulation (TMS) therapy has become an important treatment option for people who have not found enough relief from traditional approaches for depression and related mental health conditions....',
+            'meta_desc' => 'Transcranial Magnetic Stimulation (TMS) therapy has become an important treatment option for people who have not found enough relief from traditional...',
         ],
         [
             'id' => 390,
@@ -668,6 +761,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/p2863.webp',
             'excerpt' => '📋 Table of Contents Transcranial Magnetic Stimulation (TMS) is a non-invasive treatment that has gained widespread attention for its effectiveness in managing various mental health conditions. As more people explore...',
+            'meta_title' => 'What Are the Side Effects of TMS? Things You Must Know',
+            'meta_desc' => 'Transcranial Magnetic Stimulation (TMS) is a non-invasive treatment that has gained widespread attention for its effectiveness in managing various mental...',
         ],
         [
             'id' => 391,
@@ -679,6 +774,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/tms-side-effects.webp',
             'excerpt' => '📋 Table of Contents As mental health care continues to evolve, treatments are becoming more targeted, evidence-based, and patient-friendly. One of the most advanced non-invasive treatment options available today is...',
+            'meta_title' => 'What Is Deep TMS Therapy? Process, Benefits & Treatment Overview',
+            'meta_desc' => 'As mental health care continues to evolve, treatments are becoming more targeted, evidence-based, and patient-friendly.',
         ],
         [
             'id' => 367,
@@ -690,6 +787,7 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/services-1.webp',
             'excerpt' => '📋 Table of Contents For expert psychiatric evaluation in California, visit our Palm Springs mental health center. Learn how to find the best psychiatrist in California for your unique needs. According to Wikipedia’s...',
+            'meta_desc' => 'Learn how to find the best psychiatrist in California for your unique needs.',
         ],
         [
             'id' => 366,
@@ -701,6 +799,8 @@ function get_blog_index() {
             'category' => 'Anxiety',
             'image' => '/assets/blog/anxiety-11zon.webp',
             'excerpt' => '📋 Table of Contents Related topics: understand the benefits of therapy for anxiety and explore our comprehensive mental health services in Palm Springs. According to Wikipedia’s article on mental health, preventive...',
+            'meta_title' => 'Is Anxiety a Disability? {The Legal and Medical Truth}',
+            'meta_desc' => 'Understanding anxiety and how it affects individuals with learning disabilities and autism is essential for providing compassionate and effective support.',
         ],
         [
             'id' => 369,
@@ -712,6 +812,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/tms-helping-veterans-address-mental-health-challenges.webp',
             'excerpt' => '📋 Table of Contents Veterans commonly experience a number of challenges after leaving active military service, and the transition back to civilian life is not always a smooth one. Many veterans return home with...',
+            'meta_title' => 'How TMS Is Helping Veterans Address Mental Health Challenges',
+            'meta_desc' => 'Veterans commonly experience a number of challenges after leaving active military service, and the transition back to civilian life is not always a smooth...',
         ],
         [
             'id' => 368,
@@ -723,6 +825,7 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/benefits-of-tms-for-military-personnel.webp',
             'excerpt' => '📋 Table of Contents Explore related topics: learn about our mental health services in Palm Springs and understand the physical symptoms of anxiety. According to Wikipedia’s article on anxiety, it is one of the most...',
+            'meta_desc' => 'Mental health challenges affect many military families, often impacting both the service member and their loved ones.',
         ],
         [
             'id' => 371,
@@ -734,6 +837,7 @@ function get_blog_index() {
             'category' => 'Anxiety',
             'image' => '/assets/blog/visual-selection-2025-10-16t123102-377.webp',
             'excerpt' => '📋 Table of Contents Feeling anxious is a part of life — we all worry about exams, jobs, or relationships sometimes. But when anxiety becomes constant, overwhelming, or affects daily life, it may be a sign of an...',
+            'meta_desc' => 'Feeling anxious is a part of life — we all worry about exams, jobs, or relationships sometimes.',
         ],
         [
             'id' => 370,
@@ -745,6 +849,8 @@ function get_blog_index() {
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/untitled-design-2023-02-10t171153-768.webp',
             'excerpt' => '📋 Table of Contents Military members must endure significant physical, emotional, and psychological stress in an infinite number of scenarios, from combat operations to readjusting to civilian lifestyles. Explore...',
+            'meta_title' => 'Benefits of TMS Therapy for Military Personnel',
+            'meta_desc' => 'Military members must endure significant physical, emotional, and psychological stress in an infinite number of scenarios, from combat operations to...',
         ],
         [
             'id' => 373,
@@ -756,6 +862,7 @@ function get_blog_index() {
             'category' => 'ADHD',
             'image' => '/assets/blog/visual-selection-2025-10-16t122515-675.webp',
             'excerpt' => '📋 Table of Contents How Does ADHD Treatment Work? Attention-Deficit/Hyperactivity Disorder (ADHD) is a common neurodevelopmental condition that affects both children and adults. It impacts focus, impulse control, and...',
+            'meta_desc' => 'Attention-Deficit/Hyperactivity Disorder (ADHD) is a common neurodevelopmental condition that affects both children and adults.',
         ],
         [
             'id' => 372,
@@ -767,6 +874,7 @@ function get_blog_index() {
             'category' => 'Depression',
             'image' => '/assets/blog/depression.webp',
             'excerpt' => '📋 Table of Contents Depression is one of the most common mental health conditions that affects how people think, feel, and function in daily life. With proper therapy, medication, and lifestyle changes, many people...',
+            'meta_desc' => 'Depression is one of the most common mental health conditions that affects how people think, feel, and function in daily life.',
         ],
         [
             'id' => 382,
@@ -778,6 +886,8 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/unhappy-disabled-young-man-military-veteran-attend-2023-11-2.webp',
             'excerpt' => '📋 Table of Contents How Effective Are PTSD Treatments for Veterans? Evidence-Based Results For many former service members, life after the military comes with invisible wounds that are just as real as physical...',
+            'meta_title' => 'How Effective Are PTSD Treatments for Veterans?',
+            'meta_desc' => 'For many former service members, life after the military comes with invisible wounds that are just as real as physical injuries.',
         ],
         [
             'id' => 374,
@@ -789,6 +899,7 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/adobestock-motortion-ptsd-jpeg.webp',
             'excerpt' => '📋 Table of Contents What are the Treatments for PTSD? Post-Traumatic Stress Disorder (PTSD) is a mental health condition that develops after experiencing or witnessing a traumatic event such as violence, abuse, war,...',
+            'meta_desc' => 'Post-Traumatic Stress Disorder (PTSD) is a mental health condition that develops after experiencing or witnessing a traumatic event such as violence...',
         ],
         [
             'id' => 362,
@@ -800,6 +911,8 @@ function get_blog_index() {
             'category' => 'ADHD',
             'image' => '/assets/blog/why-img.webp',
             'excerpt' => '📋 Table of Contents Related resources: learn about our mental health services in Palm Springs and explore the benefits of therapy for anxiety. According to Wikipedia’s article on anxiety disorders, these conditions...',
+            'meta_title' => 'Unraveling the Link – ADHD and Depression Comorbidity',
+            'meta_desc' => 'Depression and Attention Deficit Hyperactivity Disorder are two different mental health conditions that have gained increased attention in recent years.',
         ],
         [
             'id' => 361,
@@ -811,6 +924,7 @@ function get_blog_index() {
             'category' => 'Mental Health',
             'image' => '/assets/blog/family-and-friends.webp',
             'excerpt' => '📋 Table of Contents Related topics: learn about how psychiatrists diagnose ADHD in adults and explore ADHD online doctor options for convenient access to care. According to Wikipedia’s article on ADHD, the disorder...',
+            'meta_desc' => 'In the journey of mental health recovery, having a support network can be the difference between enduring the struggles alone and finding solace in the...',
         ],
         [
             'id' => 365,
@@ -821,7 +935,8 @@ function get_blog_index() {
             'date_iso' => '2024-04-23',
             'category' => 'Depression',
             'image' => '/assets/blog/28425944-7439878.webp',
-            'excerpt' => '',
+            'excerpt' => 'Worried about how much depression care will cost? A lot of people want to get help, but stop short because they’re unsure if insurance will cover it.',
+            'meta_desc' => 'Worried about how much depression care will cost? A lot of people want to get help, but stop short because they’re unsure if insurance will cover it.',
         ],
         [
             'id' => 364,
@@ -833,6 +948,8 @@ function get_blog_index() {
             'category' => 'Depression',
             'image' => '/assets/blog/pexels-engin-akyurt-1458826-scaled-1.webp',
             'excerpt' => '📋 Table of Contents Related topics: explore our mental health services in Palm Springs and learn about finding the best psychiatrist in California. According to Wikipedia’s article on major depressive disorder,...',
+            'meta_title' => 'Weighed Down by Depression? How to Feel Better',
+            'meta_desc' => 'Depression isn’t just “feeling sad.” It’s heavier. It’s like waking up with an invisible weight strapped to your chest every single morning.',
         ],
     ];
     return $index;

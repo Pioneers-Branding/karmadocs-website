@@ -19,7 +19,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p style="text-align: left;"><span style="font-weight: 400;">In the journey of mental health recovery, having a support network can be the difference between enduring the struggles alone and finding solace in the company of loved ones. While therapy and medication play crucial roles, the significance of family, </span><b> </b><a href="https://karmadocs.com/mental-health-role-of-psychiatrists/"><b>community and mental wellness</b></a> <span style="font-weight: 400;">cannot be overstated. In this blog, we delve into the profound impact of familial and social circles on mental wellness, exploring how these relationships contribute to one&#8217;s recovery journey.</span></p>
 
-<h1 style="text-align: left;"><strong>Understanding Mental Health Recovery:</strong></h1>
+<h2 style="text-align: left;"><strong>Understanding Mental Health Recovery:</strong></h2>
 <p style="text-align: left;"><span style="font-weight: 400;">Mental health recovery is not a linear process; it&#8217;s a complex and individualized journey characterized by ups and downs. Learning to manage new symptoms, setback coping and aiming to achieve overall well &#8211; being. When it comes to recovery, multiple aspects such as social, psychological and behavioral parts are considered.</span></p>
 <p style="text-align: left;"><span style="font-weight: 400;">It&#8217;s about reclaiming one&#8217;s sense of self and rebuilding a fulfilling life despite mental health challenges.</span></p>
 

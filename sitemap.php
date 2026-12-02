@@ -1,0 +1,74 @@
+<?php
+/**
+ * Dynamic XML Sitemap served at /sitemap.xml
+ */
+require_once __DIR__ . '/includes/blog-data.php';
+
+header('Content-Type: application/xml; charset=UTF-8');
+
+$base = 'https://karmadocs.com';
+
+$static_pages = [
+    ['path' => '/', 'changefreq' => 'weekly', 'priority' => '1.0'],
+    ['path' => '/tms', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/medication-management', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/depression', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/anxiety', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/ptsd', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/adhd', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/bipolar', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/ocd', 'changefreq' => 'monthly', 'priority' => '0.9'],
+    ['path' => '/about', 'changefreq' => 'monthly', 'priority' => '0.8'],
+    ['path' => '/contact', 'changefreq' => 'monthly', 'priority' => '0.8'],
+    ['path' => '/insurance-rates', 'changefreq' => 'monthly', 'priority' => '0.8'],
+    ['path' => '/patient-education', 'changefreq' => 'monthly', 'priority' => '0.8'],
+    ['path' => '/areas-we-serve', 'changefreq' => 'monthly', 'priority' => '0.8'],
+    ['path' => '/research-publications', 'changefreq' => 'monthly', 'priority' => '0.8'],
+    ['path' => '/blog', 'changefreq' => 'weekly', 'priority' => '0.8'],
+    ['path' => '/tms-quiz', 'changefreq' => 'monthly', 'priority' => '0.7'],
+    ['path' => '/client-forms', 'changefreq' => 'monthly', 'priority' => '0.6'],
+    ['path' => '/privacy-policy', 'changefreq' => 'yearly', 'priority' => '0.3'],
+    ['path' => '/terms-conditions', 'changefreq' => 'yearly', 'priority' => '0.3'],
+];
+
+$area_files = glob(__DIR__ . '/areas-we-serve/location-psychiatrist-near-*.php');
+sort($area_files);
+
+$posts = get_all_blog_posts();
+
+echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
+echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+
+foreach ($static_pages as $page) {
+    $loc = htmlspecialchars($base . $page['path'], ENT_XML1, 'UTF-8');
+    echo "  <url>\n";
+    echo "    <loc>{$loc}</loc>\n";
+    echo "    <changefreq>{$page['changefreq']}</changefreq>\n";
+    echo "    <priority>{$page['priority']}</priority>\n";
+    echo "  </url>\n";
+}
+
+foreach ($area_files as $file) {
+    $slug = str_replace(['location-', '.php'], '', basename($file));
+    $loc = htmlspecialchars($base . '/' . $slug, ENT_XML1, 'UTF-8');
+    echo "  <url>\n";
+    echo "    <loc>{$loc}</loc>\n";
+    echo "    <changefreq>monthly</changefreq>\n";
+    echo "    <priority>0.7</priority>\n";
+    echo "  </url>\n";
+}
+
+foreach ($posts as $post) {
+    $loc = htmlspecialchars($base . '/' . $post['slug'], ENT_XML1, 'UTF-8');
+    $lastmod = !empty($post['date_iso']) ? $post['date_iso'] : '';
+    echo "  <url>\n";
+    echo "    <loc>{$loc}</loc>\n";
+    if ($lastmod !== '') {
+        echo "    <lastmod>" . htmlspecialchars($lastmod, ENT_XML1, 'UTF-8') . "</lastmod>\n";
+    }
+    echo "    <changefreq>monthly</changefreq>\n";
+    echo "    <priority>0.7</priority>\n";
+    echo "  </url>\n";
+}
+
+echo "</urlset>\n";

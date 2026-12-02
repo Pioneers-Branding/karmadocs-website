@@ -22,7 +22,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 </div></div>
 
-<h1 class="wp-block-heading"><strong>ADHD Online Doctors: The Smart Way to Get Expert ADHD Care from Home</strong></h1>
+<h2 class="wp-block-heading"><strong>ADHD Online Doctors: The Smart Way to Get Expert ADHD Care from Home</strong></h2>
 
 <p class="wp-block-paragraph"><strong>Getting help for ADHD shouldn’t be complicated — and now, it isn’t.</strong><strong><br></strong>If you’re searching for <em>ADHD online doctors</em>, you can now access professional diagnosis, treatment, and medication management all from the comfort of your home. With today’s secure telepsychiatry platforms, patients no longer have to wait months for appointments or drive long distances for care.</p>
 

@@ -19,7 +19,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 </div></div>
 
-<h1 class="wp-block-heading">Benefits of Therapy for Anxiety: How Professional Support Can Transform Mental Health</h1>
+<h2 class="wp-block-heading">Benefits of Therapy for Anxiety: How Professional Support Can Transform Mental Health</h2>
 
 <p class="wp-block-paragraph"></p>
 

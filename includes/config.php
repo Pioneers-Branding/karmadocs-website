@@ -46,7 +46,7 @@ function get_page_title($page_key = '', $custom_title = '') {
     }
 
     $titles = [
-        'home' => 'Karma Doctors & Associates | Psychiatry & TMS Therapy in Palm Springs',
+        'home' => 'Karma Doctors & Associates | Psychiatry & TMS Palm Springs',
         'patient-education' => 'Mental Health Resources & Support | Patient Education Library',
         'about' => 'About Karma Doctors | Expert Psychiatrists in Palm Springs, CA',
         'team' => 'Meet Our Expert Psychiatrists in California | Karma Doctors Team',
@@ -56,7 +56,7 @@ function get_page_title($page_key = '', $custom_title = '') {
         'ptsd' => 'PTSD Treatment in Palm Springs, CA | Trauma-Informed Care',
         'adhd' => 'ADHD Treatment in Palm Springs | Adult & Child Psychiatry',
         'bipolar' => 'Bipolar Disorder Treatment in Palm Springs, CA',
-        'ocd' => 'OCD Treatment in Palm Springs | Obsessive Compulsive Disorder Help',
+        'ocd' => 'OCD Treatment in Palm Springs | Evidence-Based OCD Care',
         'medication-management' => 'Psychiatric Medication Management in Palm Springs, CA',
         'tms' => 'TMS Therapy in Palm Springs, CA | Drug-Free Depression Treatment',
         'privacy-policy' => 'Privacy Policy | Karma Doctors & Associates',
@@ -67,7 +67,9 @@ function get_page_title($page_key = '', $custom_title = '') {
         'blog' => 'Mental Health Blog & Insights | Karma Doctors & Associates',
         'thank-you' => 'Thank You | Karma Doctors & Associates',
         'tms-quiz' => 'TMS Therapy Quiz | Karma Doctors & Associates',
-        'client-forms' => 'Patient & Client Forms | Karma Doctors & Associates'
+        'client-forms' => 'Patient & Client Forms | Karma Doctors & Associates',
+        'karma-psychiatric-and-medicine-management' => 'Psychiatric & Medication Management | Karma Doctors',
+        '404' => 'Page Not Found | Karma Doctors & Associates'
     ];
 
     return isset($titles[$page_key]) ? $titles[$page_key] : 'Karma Doctors & Associates | Psychiatry & TMS Therapy';
@@ -82,18 +84,28 @@ function get_meta_description($page_key = '', $custom_desc = '') {
     }
 
     $descriptions = [
+        'home' => 'Karma Doctors & Associates provides double board-certified psychiatry and FDA-cleared TMS therapy in Palm Springs, Rancho Mirage, and Twentynine Palms, CA.',
         'patient-education' => 'Explore trusted mental health resources, support groups, and expert information on depression, anxiety, PTSD, ADHD, and more. Learn and take control today.',
-        'about' => 'Learn about Karma Doctors, a trusted psychiatry practice in Palm Springs specializing in depression, anxiety, ADHD & TMS therapy. Compassionate, personalized care.',
+        'about' => 'Learn about Karma Doctors, a Palm Springs psychiatry practice specializing in depression, anxiety, ADHD, and TMS therapy with personalized care.',
         'team' => 'Meet our experienced psychiatry team providing compassionate, evidence-based mental health care across California. Personalized treatment you can trust.',
         'contact' => 'Contact Karma Doctors to book psychiatry, therapy, or TMS treatment in Palm Springs, Rancho Mirage & Twentynine Palms. Start your mental wellness journey today.',
-        'anxiety' => 'Struggling with anxiety? Get expert diagnosis and personalized treatment in Palm Springs. Therapy, medication & TMS options available. Start feeling better today.',
-        'depression' => 'Advanced depression treatment in Palm Springs, including FDA-approved TMS therapy. Get relief with personalized psychiatric care. Book a Board-Certified Psychiatric Evaluation today.',
+        'anxiety' => 'Struggling with anxiety? Get expert diagnosis and personalized treatment in Palm Springs with therapy, medication, and TMS options available.',
+        'depression' => 'Advanced depression treatment in Palm Springs, including FDA-approved TMS therapy and personalized psychiatric care. Book an evaluation today.',
         'ptsd' => 'Find relief from PTSD with compassionate, trauma-informed psychiatric care. Proven treatments for lasting recovery in Palm Springs. Get help today.',
         'adhd' => 'Comprehensive ADHD diagnosis and treatment for children and adults. Improve focus, productivity, and daily life with expert care in Palm Springs.',
         'bipolar' => 'Stabilize mood and regain control with expert bipolar disorder treatment. Personalized medication and therapy plans in Palm Springs. Book today.',
         'ocd' => 'Effective OCD treatment with evidence-based therapy and medication management. Reduce intrusive thoughts and regain control. Start treatment today.',
         'medication-management' => 'Safe, personalized psychiatric medication management for depression, anxiety, ADHD & more. Ongoing monitoring for better outcomes. Book today.',
         'tms' => 'FDA-approved TMS therapy for treatment-resistant depression. Non-invasive, medication-free solution available in Palm Springs. Verify insurance today.',
+        'insurance-rates' => 'View accepted mental health insurance plans, TMS coverage verification, and transparent self-pay rates at Karma Doctors & Associates in Southern California.',
+        'areas-we-serve' => 'Explore the Southern California cities and Coachella Valley communities served by Karma Doctors & Associates for psychiatry and TMS therapy.',
+        'research-publications' => 'Read clinical research, peer-reviewed publications, and neuroscience updates on TMS therapy and interventional psychiatry from Karma Doctors.',
+        'blog' => 'Expert articles on TMS therapy, depression, anxiety, ADHD, PTSD, and mental health from the psychiatric team at Karma Doctors & Associates.',
+        'thank-you' => 'Thank you for contacting Karma Doctors & Associates. Our Palm Springs psychiatric intake team will reach out shortly to confirm your appointment.',
+        'tms-quiz' => 'Take our quick, confidential TMS therapy assessment quiz to see if Transcranial Magnetic Stimulation may be right for your depression or OCD.',
+        'client-forms' => 'Access new patient intake forms, consent documents, and HIPAA paperwork for your visit with Karma Doctors & Associates in Palm Springs, CA.',
+        'karma-psychiatric-and-medicine-management' => 'Personalized psychiatric care including TMS therapy, medication management, and talk therapy for depression, anxiety, OCD, PTSD, and ADHD.',
+        '404' => 'The requested page could not be found. Explore psychiatry, TMS therapy, and mental health care services at Karma Doctors & Associates.',
         'privacy-policy' => 'Read the Privacy Policy of Karma Doctors & Associates. Understand how we collect, protect, and safeguard your personal information and clinical data.',
         'terms-conditions' => 'Read the Terms & Conditions of Karma Doctors & Associates. Understand the terms, protocols, and SMS guidelines governing our clinic services.'
     ];

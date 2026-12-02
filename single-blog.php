@@ -40,6 +40,7 @@ $related = get_related_blog_posts($post['slug'], 3);
 $page_key = 'single-blog';
 $page_title = !empty($post['meta_title']) ? $post['meta_title'] : $post['title'] . ' | Karma Doctors Blog';
 $meta_desc = !empty($post['meta_desc']) ? $post['meta_desc'] : $post['excerpt'];
+$canonical_url = 'https://karmadocs.com/' . $post['slug'];
 
 require_once __DIR__ . '/includes/header.php';
 ?>

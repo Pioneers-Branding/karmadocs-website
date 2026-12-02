@@ -23,7 +23,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 </div></div>
 
-<h1 class="wp-block-heading">How Effective Are PTSD Treatments for Veterans? Evidence-Based Results</h1>
+<h2 class="wp-block-heading">How Effective Are PTSD Treatments for Veterans? Evidence-Based Results</h2>
 
 <p class="wp-block-paragraph">For many former service members, life after the military comes with invisible wounds that are just as real as physical injuries. Veterans seeking <strong><a href="/ptsd" title="">PTSD treatment in Palm Springs</a></strong> often arrive with the same question on their minds: <em>do these treatments really work, and is recovery possible after everything I have been through?</em> Post-traumatic stress disorder can follow veterans for years, affecting sleep, relationships, careers, and overall quality of life. Understanding how effective modern PTSD treatments are for veterans is often the first step toward hope and healing.</p>
 

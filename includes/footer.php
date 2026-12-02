@@ -7,8 +7,8 @@ require_once __DIR__ . '/config.php';
     <div class="absolute inset-0 bg-gradient-to-br from-brand-purple/10 via-transparent to-brand-orange/5"></div>
 
     <!-- Subtle Logo Watermark -->
-    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] opacity-[0.06] pointer-events-none">
-        <img src="<?php echo url('assets/cloudinary/Logo-2_bchwgb.webp'); ?>" alt="" class="w-full h-full object-contain">
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] opacity-[0.06] pointer-events-none" aria-hidden="true">
+        <img src="<?php echo url('assets/cloudinary/Logo-2_bchwgb.webp'); ?>" alt="Karma Doctors & Associates logo watermark" class="w-full h-full object-contain">
     </div>
 
     <!-- Decorative Top Border -->

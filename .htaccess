@@ -5,6 +5,22 @@
     RewriteBase /
 
     # ------------------------------------------------------------------
+    # Force HTTPS and non-www canonical host (https://karmadocs.com).
+    # Scoped to karmadocs.com / www.karmadocs.com so local dev hosts
+    # remain unaffected.
+    # ------------------------------------------------------------------
+    RewriteCond %{HTTP_HOST} ^(?:www\.)?karmadocs\.com$ [NC]
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
+    RewriteRule ^(.*)$ https://karmadocs.com/$1 [R=301,L]
+
+    RewriteCond %{HTTP_HOST} ^www\.karmadocs\.com$ [NC]
+    RewriteRule ^(.*)$ https://karmadocs.com/$1 [R=301,L]
+
+    # Dynamic XML sitemap
+    RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+    # ------------------------------------------------------------------
     # Legacy WordPress URLs -> 301 to the new canonical URL.
     # The old site published everything with a trailing slash and Google
     # still has those indexed, so each old shape is redirected exactly once.
@@ -68,6 +84,11 @@
 
     # Strip a naked /index
     RewriteRule ^index/?$ / [R=301,L]
+
+    # Strip .php extension from direct inbound URLs (e.g. /medication-management.php -> /medication-management)
+    RewriteCond %{THE_REQUEST} \s/+([^\s?]+?)\.php[\s?] [NC]
+    RewriteCond %1 !^(?:index|404|single-blog|sitemap)$ [NC]
+    RewriteRule ^ /%1 [R=301,L]
 
     # ==================================================================
     # Trailing slash -> no trailing slash, listed URL by URL.

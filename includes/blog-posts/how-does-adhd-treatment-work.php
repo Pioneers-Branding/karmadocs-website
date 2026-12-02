@@ -15,7 +15,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 </div></div>
 
-<h1 class="wp-block-heading"><strong>How Does ADHD Treatment Work?</strong></h1>
+<h2 class="wp-block-heading"><strong>How Does ADHD Treatment Work?</strong></h2>
 
 <p class="wp-block-paragraph">Attention-Deficit/Hyperactivity Disorder (ADHD) is a common neurodevelopmental condition that affects both children and adults. It impacts focus, impulse control, and overall behavior. People with ADHD may find it hard to pay attention, stay organized, or complete tasks on time. However, with the right treatment, these challenges can be managed effectively. Understanding <strong><a href="/how-does-adhd-treatment-work" title="">how ADHD treatment works</a></strong> can help individuals and families take the right steps toward better focus, control, and quality of life.</p>
 

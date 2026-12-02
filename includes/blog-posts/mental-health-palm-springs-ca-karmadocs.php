@@ -21,7 +21,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 </div></div>
 
-<h1 class="wp-block-heading">Mental Health Palm Springs Ca | KarmaDocs</h1>
+<h2 class="wp-block-heading">Mental Health Palm Springs Ca | KarmaDocs</h2>
 
 <p class="wp-block-paragraph">At <strong>KarmaDocs</strong>, we understand that your mental health is the cornerstone of a fulfilling life. Whether you’re seeking emotional clarity, overcoming trauma, or working toward personal growth, our expert clinicians provide specialized <strong>mental health Palm Springs</strong> care designed around you.</p>
 

@@ -67,6 +67,22 @@ $is_active = function($key) use ($page_key) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo htmlspecialchars($page_title, ENT_QUOTES, 'UTF-8'); ?></title>
     <meta name="description" content="<?php echo htmlspecialchars($meta_desc, ENT_QUOTES, 'UTF-8'); ?>">
+<?php
+    if ($page_key !== '404' && http_response_code() !== 404) {
+        if (empty($canonical_url)) {
+            $req_path = isset($_SERVER['REQUEST_URI']) ? (string) parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) : '/';
+            $req_path = preg_replace('#/index\.php$#i', '/', $req_path);
+            $req_path = preg_replace('#\.php$#i', '', $req_path);
+            $req_path = '/' . trim($req_path, '/');
+            if ($req_path === '/' || $page_key === 'home') {
+                $canonical_url = 'https://karmadocs.com/';
+            } else {
+                $canonical_url = 'https://karmadocs.com' . $req_path;
+            }
+        }
+        echo '    <link rel="canonical" href="' . htmlspecialchars($canonical_url, ENT_QUOTES, 'UTF-8') . '">' . "\n";
+    }
+?>
 
     <!-- Favicon: KDA monogram taken from the purple Karma Doctors logo -->
     <link rel="icon" href="<?php echo url('favicon.ico'); ?>" sizes="any">

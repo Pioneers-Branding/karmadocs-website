@@ -64,7 +64,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
       background-color: #6a1b9a !important;
     }
   </style></p>
-<h1>What are the Best Treatments for Anxiety?</h1>
+<h2>What are the Best Treatments for Anxiety?</h2>
 <p>So, what are the best treatments for anxiety? The best treatments for anxiety depend on the severity of symptoms, your medical history &amp; personal preferences.</p>
 <a href="/contact" target="_blank" rel="noopener"> Book Your Appointment Today </a>
 

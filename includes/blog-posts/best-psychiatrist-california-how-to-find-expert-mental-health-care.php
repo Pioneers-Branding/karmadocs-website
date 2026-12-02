@@ -23,7 +23,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 </div></div>
 
-<h1 class="wp-block-heading"><strong>Best Psychiatrist California: How to Find Expert Mental Health Care</strong></h1>
+<h2 class="wp-block-heading"><strong>Best Psychiatrist California: How to Find Expert Mental Health Care</strong></h2>
 
 <p class="wp-block-paragraph">If you’re searching for the <em>best psychiatrist California</em> has to offer, you need a doctor who combines professional expertise, compassion, and a personalized approach. Mental health treatment is not one-size-fits-all — the best psychiatrists in California tailor care to your individual needs, lifestyle, and goals.</p>
 

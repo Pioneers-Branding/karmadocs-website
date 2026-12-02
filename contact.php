@@ -274,7 +274,7 @@ $gallery_images = array(
 
     <!-- Stage -->
     <figure class="relative z-10 h-full flex flex-col items-center justify-center px-14 md:px-24 py-16 pointer-events-none">
-        <img id="lb-image" src="" alt=""
+        <img id="lb-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Karma Doctors clinic gallery preview"
             class="max-w-full max-h-[78vh] object-contain rounded-lg shadow-2xl opacity-0 transition-opacity duration-300">
         <figcaption id="lb-caption"
             class="mt-5 text-center text-white font-sans font-medium text-base md:text-lg tracking-wide"></figcaption>
