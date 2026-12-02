@@ -422,7 +422,7 @@ require_once __DIR__ . '/includes/header.php';
                     </div>
                     <div class="p-6">
                         <p class="text-gray-600 text-sm leading-relaxed line-clamp-4">
-                            Bethany has been providing direct services to individuals for almost 30+ years. She has
+                            Bethany has been providing direct services to individuals for many years. She has
                             experience with Client-Centered Therapy, Systems Theories, Trauma-Focused Therapy, and
                             Cognitive-Behavior Therapy. She prides on being an advocate and tailoring unique services to
                             each person she supports.
@@ -435,7 +435,7 @@ require_once __DIR__ . '/includes/header.php';
                                 class="px-3 py-1 bg-brand-purple/5 text-brand-purple text-xs font-semibold rounded-full">Trauma-Focused</span>
                         </div>
                         <div class="mt-4 hidden" id="bio-bethany-minick">
-                            <p>Bethany has been providing direct services to individuals for almost 20 years. She
+                            <p>Bethany has been providing direct services to individuals for many years. She
                                 graduated from SDSU in 2011 and National University in 2015. She has supported
                                 individuals who experience developmental, intellectual, emotional disabilities and
                                 medical fragility. She also has experience supporting disadvantaged youth, families and

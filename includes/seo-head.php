@@ -95,6 +95,7 @@ $kd_graph = [
         'image'      => $kd_site . '/assets/cloudinary/4990c7a6-07b7-48c2-9a5f-cd188d2ad944.webp',
         'medicalSpecialty' => $kd_specialty,
         'url'        => $kd_site . '/about',
+        'alumniOf'   => ['@type' => 'EducationalOrganization', 'name' => 'Mayo Clinic'],
         'worksFor'   => ['@id' => $kd_site . '/#organization'],
         'sameAs'     => ['https://www.healthgrades.com/physician/dr-rajagopal-keerthy-sunder-yhxfj'],
     ],
