@@ -7,7 +7,7 @@ module.exports = {
   content: [
     '../../*.php',
     '../../includes/**/*.php',
-    '../../areas-we-serve/**/*.php',
+    '../../locations/**/*.php',
     '../../template-parts/**/*.php',
     '../../script.js',
   ],

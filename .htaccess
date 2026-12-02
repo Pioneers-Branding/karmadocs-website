@@ -109,18 +109,18 @@
     RewriteRule ^([a-z0-9\-]+)/(?:comments/)?feed/?$ /$1 [R=301,L]
     RewriteCond %{DOCUMENT_ROOT}/$1.php -f
     RewriteRule ^([a-z0-9\-]+)/(?:comments/)?feed/?$ /$1 [R=301,L]
-    RewriteCond %{DOCUMENT_ROOT}/areas-we-serve/location-$1.php -f
+    RewriteCond %{DOCUMENT_ROOT}/locations/location-$1.php -f
     RewriteRule ^([a-z0-9\-]+)/(?:comments/)?feed/?$ /$1 [R=301,L]
     RewriteRule ^(?:comments/)?feed/?$ /blog [R=301,L]
 
     # Broken /<valid-slug>/resolve-local-redacted-path URLs -> canonical parent page
     RewriteCond %{DOCUMENT_ROOT}/includes/blog-posts/$1.php -f [OR]
     RewriteCond %{DOCUMENT_ROOT}/$1.php -f [OR]
-    RewriteCond %{DOCUMENT_ROOT}/areas-we-serve/location-$1.php -f
+    RewriteCond %{DOCUMENT_ROOT}/locations/location-$1.php -f
     RewriteRule ^([a-z0-9\-]+)/resolve-local-redacted-path/?$ /$1 [R=301,L]
 
     # Removed/unmigrated /psychiatrist-near-<city> pages -> single-hop 301 to /areas-we-serve
-    RewriteCond %{DOCUMENT_ROOT}/areas-we-serve/location-psychiatrist-near-$1.php !-f
+    RewriteCond %{DOCUMENT_ROOT}/locations/location-psychiatrist-near-$1.php !-f
     RewriteRule ^psychiatrist-near-([a-z0-9\-]+)/?$ /areas-we-serve [R=301,L]
 
     # ------------------------------------------------------------------
@@ -128,11 +128,13 @@
     # above, so those still resolve in a single hop.
     # ------------------------------------------------------------------
 
-    # Direct hits to /areas-we-serve/index.php or location-*.php -> canonical URL
-    RewriteCond %{THE_REQUEST} \s/+areas-we-serve/index\.php[\s?] [NC]
-    RewriteRule ^ /areas-we-serve [R=301,L]
-    RewriteCond %{THE_REQUEST} \s/+areas-we-serve/location-psychiatrist-near-([a-z0-9\-]+)\.php[\s?] [NC]
-    RewriteRule ^ /psychiatrist-near-%1 [R=301,L]
+    # Location pages live in locations/ (the folder used to be areas-we-serve/,
+    # which clashed with the /areas-we-serve page on OpenLiteSpeed and caused a
+    # redirect loop). Old and direct file URLs 301 once to the canonical URL.
+    RewriteRule ^areas-we-serve/(?:index\.php)?$ /areas-we-serve [R=301,L]
+    RewriteRule ^(?:areas-we-serve|locations)/location-(psychiatrist-near-[a-z0-9\-]+?)(?:\.php)?/?$ /$1 [R=301,L]
+    RewriteCond %{THE_REQUEST} \s/+locations(?:/|[\s?])
+    RewriteRule ^ - [R=404,L]
 
     # Strip index.php out of any inbound URL: /index.php -> /
     RewriteCond %{THE_REQUEST} \s/+(.*?)index\.php[\s?] [NC]
@@ -279,22 +281,7 @@
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteRule ^(.*)/$ /$1 [R=301,L]
 
-    # /areas-we-serve is a real page, but a directory of the same name exists, so the
-    # rule above skips it. Strip the slash here so this URL matches the rest of the site.
-    RewriteRule ^areas-we-serve/$ /areas-we-serve [R=301,L]
 
-
-    # Route /psychiatrist-near-slug to areas-we-serve/location-psychiatrist-near-slug.php (only when file exists)
-    RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteCond %{DOCUMENT_ROOT}/areas-we-serve/location-psychiatrist-near-$1.php -f
-    RewriteRule ^psychiatrist-near-([a-z0-9\-]+)/?$ areas-we-serve/location-psychiatrist-near-$1.php [L,QSA]
-
-    # /areas-we-serve must reach areas-we-serve.php.
-    # The generic extensionless rule below is gated on !-d, and a directory named
-    # areas-we-serve/ exists (it holds the location pages), so that rule skips this
-    # URL. Handle it explicitly, before the generic rule.
-    RewriteRule ^areas-we-serve/?$ areas-we-serve.php [L,QSA]
 
     # Route extensionless URL to PHP file if file exists (e.g. /about -> about.php).
     # Restricted to safe slug characters so malformed URLs like /*qg never touch filesystem checks.
@@ -311,11 +298,6 @@
 
     # Route directory requests to index.php
     DirectoryIndex index.php
-
-    # Apache would otherwise 301 /areas-we-serve to /areas-we-serve/ because the
-    # directory exists, re-adding the slash we just removed. The rewrite rules above
-    # answer both forms, so this automatic redirect is not needed.
-    DirectorySlash Off
 </IfModule>
 
 # Never serve a directory listing

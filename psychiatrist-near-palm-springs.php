@@ -4,6 +4,6 @@
  *
  * Area pages live at the site root so the plain extensionless rule serves
  * them, with no dependency on a rewrite rule. The page itself still lives in
- * areas-we-serve/ and resolves its own includes relative to that folder.
+ * locations/ and resolves its own includes relative to that folder.
  */
-require __DIR__ . '/areas-we-serve/location-psychiatrist-near-palm-springs.php';
+require __DIR__ . '/locations/location-psychiatrist-near-palm-springs.php';
