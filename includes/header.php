@@ -131,7 +131,7 @@ $is_active = function($key) use ($page_key) {
                 <div class="flex items-center space-x-4 mb-2 sm:mb-0">
                     <span><i class="fas fa-phone-alt mr-2 text-brand-orange"></i> +1 (951) 297 8375</span>
                     <span class="hidden sm:inline"><i class="fas fa-fax mr-2 text-brand-orange"></i> Fax: +1 (951) 602 8264</span>
-                    <span class="hidden sm:inline"><i class="fas fa-envelope mr-2 text-brand-orange"></i> contact@karmadocs.com</span>
+                    <span class="hidden sm:inline"><i class="fas fa-envelope mr-2 text-brand-orange"></i> <!--email_off-->contact@karmadocs.com<!--/email_off--></span>
                 </div>
                 <div class="w-fit">
                     <span>Mon - Fri: 9:00 AM - 5:00 PM</span>
