@@ -101,7 +101,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <h2 class="wp-block-heading" id="criteria-for-insurance-coverage"><strong>Criteria for Insurance Coverage</strong></h2>
 
-<p class="wp-block-paragraph">Most insurers require proof that the patient has not achieved adequate results from traditional treatments, especially when evaluating eligibility and the <strong><a href="/the-cost-of-tms-without-insurance-your-complete-guide">cost of TMS therapy without insurance</a></strong>.<br></p>
+<p class="wp-block-paragraph">Most insurers require proof that the patient has not achieved adequate results from traditional treatments, especially when evaluating eligibility and the <strong><a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">cost of TMS therapy without insurance</a></strong>.<br></p>
 
 <p class="wp-block-paragraph"><strong>Common eligibility requirements include:</strong></p>
 

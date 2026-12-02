@@ -124,7 +124,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <li><strong>Out-of-Pocket Cap:</strong> Once your Out-of-Pocket Maximum is met, Aetna pays <strong>100% of remaining sessions</strong> for the year.</li>
 </ul>
 
-<p class="wp-block-paragraph">Without insurance, TMS costs range between $6,000 and $12,000. Read our guides on <a href="/the-cost-of-tms-without-insurance-your-complete-guide">the cost of TMS without insurance</a> and <a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">what to know before self-paying</a>.</p>
+<p class="wp-block-paragraph">Without insurance, TMS costs range between $6,000 and $12,000. Read our guides on <a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">the cost of TMS without insurance</a> and <a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">what to know before self-paying</a>.</p>
 
 <h2 class="wp-block-heading" id="what-if-aetna-denies-tms-coverage">What If Aetna Denies Your TMS Coverage Request?</h2>
 

@@ -114,7 +114,7 @@ require_once __DIR__ . '/includes/header.php';
                                 </div>
                                 <div>
                                     <h4 class="font-bold text-xs uppercase tracking-wider text-gray-400 mb-1">Help & Support</h4>
-                                    <p class="text-xs text-gray-600 leading-relaxed">Reply <strong class="text-brand-purple font-semibold">HELP</strong> for text assistance, or email us at <a href="mailto:contact@karmadocs.com" class="text-brand-orange hover:underline font-medium">contact@karmadocs.com</a>.</p>
+                                    <p class="text-xs text-gray-600 leading-relaxed">Reply <strong class="text-brand-purple font-semibold">HELP</strong> for text assistance, or email us at <!--email_off--><a href="mailto:contact@karmadocs.com" class="text-brand-orange hover:underline font-medium">contact@karmadocs.com</a><!--/email_off-->.</p>
                                 </div>
                             </div>
 
@@ -225,7 +225,7 @@ require_once __DIR__ . '/includes/header.php';
                                 </div>
                                 <div>
                                     <p class="text-xs text-gray-400 font-bold uppercase tracking-wider">Support Email</p>
-                                    <a href="mailto:contact@karmadocs.com" class="text-sm font-semibold text-brand-purple hover:underline">contact@karmadocs.com</a>
+                                    <!--email_off--><a href="mailto:contact@karmadocs.com" class="text-sm font-semibold text-brand-purple hover:underline">contact@karmadocs.com</a><!--/email_off-->
                                 </div>
                             </div>
 

@@ -82,7 +82,7 @@ require_once __DIR__ . '/includes/header.php';
                     <span class="text-sm font-bold text-white">+1 (951) 297-8375</span>
                 </a>
                 <!-- Email -->
-                <a href="mailto:contact@karmadocs.com"
+                <!--email_off--><a href="mailto:contact@karmadocs.com"
                     class="flex flex-col items-center gap-2 p-4 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 transition-all group">
                     <span
                         class="w-10 h-10 rounded-full bg-brand-orange/20 flex items-center justify-center group-hover:bg-brand-orange/40 transition-all">
@@ -90,7 +90,7 @@ require_once __DIR__ . '/includes/header.php';
                     </span>
                     <span class="text-xs text-white/50 uppercase tracking-wider font-semibold">Email Us</span>
                     <span class="text-sm font-bold text-white">contact@karmadocs.com</span>
-                </a>
+                </a><!--/email_off-->
                 <!-- Hours -->
                 <div class="flex flex-col items-center gap-2 p-4 rounded-2xl bg-white/5 border border-white/10">
                     <span class="w-10 h-10 rounded-full bg-brand-orange/20 flex items-center justify-center">

@@ -113,12 +113,12 @@ require_once __DIR__ . '/config.php';
                             <span>Fax: +1 (951) 602-8264</span>
                         </div>
 
-                        <a href="mailto:contact@karmadocs.com" class="flex items-center gap-3 text-sm text-gray-400 hover:text-white transition-colors group">
+                        <!--email_off--><a href="mailto:contact@karmadocs.com" class="flex items-center gap-3 text-sm text-gray-400 hover:text-white transition-colors group">
                             <div class="w-8 h-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-brand-purple group-hover:bg-brand-purple group-hover:text-white transition-colors flex-shrink-0">
                                 <i class="fas fa-envelope"></i>
                             </div>
                             <span>contact@karmadocs.com</span>
-                        </a>
+                        </a><!--/email_off-->
                     </div>
                 </div>
 

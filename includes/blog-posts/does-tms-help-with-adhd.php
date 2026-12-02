@@ -195,7 +195,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <li>For standalone ADHD, patients can utilize private-pay financing, HSA, or FSA options.</li>
 </ul>
 
-<p class="wp-block-paragraph">Review our insurance guides, including <a href="/does-aetna-cover-tms-therapy">does Aetna cover TMS</a>, <a href="/does-medicare-cover-tms-therapy">does Medicare cover TMS therapy</a>, and <a href="/the-cost-of-tms-without-insurance-your-complete-guide">the cost of TMS without insurance</a>.</p>
+<p class="wp-block-paragraph">Review our insurance guides, including <a href="/does-aetna-cover-tms-therapy">does Aetna cover TMS</a>, <a href="/does-medicare-cover-tms-therapy">does Medicare cover TMS therapy</a>, and <a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">the cost of TMS without insurance</a>.</p>
 
 <h2 class="wp-block-heading" id="who-is-a-good-candidate">Who Is an Ideal Candidate for ADHD TMS Therapy?</h2>
 

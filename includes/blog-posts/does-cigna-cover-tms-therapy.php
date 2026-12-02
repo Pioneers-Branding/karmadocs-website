@@ -140,7 +140,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <li><strong>Out-of-Pocket Cap:</strong> Once reached, Cigna covers <strong>100% of remaining sessions</strong> for the calendar year.</li>
 </ul>
 
-<p class="wp-block-paragraph">Without insurance, TMS costs $6,000 to $12,000. In-network coverage reduces this substantially. Read our guides on <a href="/the-cost-of-tms-without-insurance-your-complete-guide">TMS cost without insurance</a> and <a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">what to know before self-paying</a>.</p>
+<p class="wp-block-paragraph">Without insurance, TMS costs $6,000 to $12,000. In-network coverage reduces this substantially. Read our guides on <a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">TMS cost without insurance</a> and <a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">what to know before self-paying</a>.</p>
 
 <h2 class="wp-block-heading" id="what-if-cigna-denies-coverage">What If Cigna Denies Your Coverage Request?</h2>
 

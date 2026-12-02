@@ -123,7 +123,7 @@ return '<p class="wp-block-paragraph">If you or a loved one has been struggling 
 
 <h2 class="wp-block-heading">How Much Does TMS Therapy Cost with Medicare?</h2>
 
-<p class="wp-block-paragraph">Without insurance, a full course of TMS therapy can cost several thousand dollars. If you are considering treatment without insurance coverage, understanding the <a href="/the-cost-of-tms-without-insurance-your-complete-guide">cost of TMS without insurance</a> can help you plan for potential out-of-pocket expenses.</p>
+<p class="wp-block-paragraph">Without insurance, a full course of TMS therapy can cost several thousand dollars. If you are considering treatment without insurance coverage, understanding the <a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">cost of TMS without insurance</a> can help you plan for potential out-of-pocket expenses.</p>
 
 <p class="wp-block-paragraph">If Medicare approves your treatment:</p>
 

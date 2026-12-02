@@ -324,9 +324,9 @@ $is_active = function($key) use ($page_key) {
                     <a href="tel:+19512978375" class="flex items-center justify-center w-full bg-gray-50 hover:bg-gray-100 border border-gray-200 text-brand-purple py-4 rounded-xl font-bold transition-colors mb-2">
                         <i class="fas fa-phone-alt mr-2"></i> +1 (951) 297 8375
                     </a>
-                    <a href="mailto:contact@karmadocs.com" class="flex items-center justify-center w-full text-gray-500 hover:text-brand-purple py-2 font-medium text-xs transition-colors lowercase">
+                    <!--email_off--><a href="mailto:contact@karmadocs.com" class="flex items-center justify-center w-full text-gray-500 hover:text-brand-purple py-2 font-medium text-xs transition-colors lowercase">
                         <i class="fas fa-envelope mr-2"></i> contact@karmadocs.com
-                    </a>
+                    </a><!--/email_off-->
                 </div>
             </div>
         </div>

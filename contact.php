@@ -90,8 +90,8 @@ require_once __DIR__ . '/includes/header.php';
                     </div>
                     <div>
                         <p class="text-xs text-gray-400 uppercase tracking-wider font-semibold mb-1">Email</p>
-                        <a href="mailto:contact@karmadocs.com"
-                            class="text-lg font-medium hover:text-brand-orange transition-colors">contact@karmadocs.com</a>
+                        <!--email_off--><a href="mailto:contact@karmadocs.com"
+                            class="text-lg font-medium hover:text-brand-orange transition-colors">contact@karmadocs.com</a><!--/email_off-->
                     </div>
                 </div>
                 <!-- Item 4: Headquarters -->
