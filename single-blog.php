@@ -41,6 +41,24 @@ $page_key = 'single-blog';
 $page_title = !empty($post['meta_title']) ? $post['meta_title'] : $post['title'] . ' | Karma Doctors Blog';
 $meta_desc = !empty($post['meta_desc']) ? $post['meta_desc'] : $post['excerpt'];
 $canonical_url = 'https://karmadocs.com/' . $post['slug'];
+$og_type = 'article';
+$og_image = $post['image'];
+$breadcrumb_parent = ['Blog', '/blog'];
+$breadcrumb_name = $post['title'];
+$faqs = !empty($post['faqs']) ? $post['faqs'] : [];
+$page_schema = [[
+    '@type'            => 'BlogPosting',
+    '@id'              => $canonical_url . '#article',
+    'headline'         => $post['title'],
+    'description'      => $meta_desc,
+    'image'            => 'https://karmadocs.com' . $post['image'],
+    'datePublished'    => $post['date_iso'],
+    'dateModified'     => !empty($post['modified_iso']) ? $post['modified_iso'] : $post['date_iso'],
+    'author'           => ['@id' => 'https://karmadocs.com/#organization'],
+    'publisher'        => ['@id' => 'https://karmadocs.com/#organization'],
+    'mainEntityOfPage' => ['@id' => $canonical_url . '#webpage'],
+    'inLanguage'       => 'en-US',
+]];
 
 require_once __DIR__ . '/includes/header.php';
 ?>
@@ -103,6 +121,7 @@ require_once __DIR__ . '/includes/header.php';
                 </div>
             <?php endif; ?>
         </div>
+        <?php if (!empty($faqs)) { include __DIR__ . '/template-parts/faq-list.php'; } ?>
 
         <!-- Related Articles -->
         <?php if (!empty($related)): ?>

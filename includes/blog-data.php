@@ -16,6 +16,33 @@ function get_blog_index() {
     }
     $index = [
         [
+            'id'              => 2320,
+            'slug'            => 'tms-denied-by-insurance-what-to-do',
+            'title'           => 'TMS Denied by Insurance? What to Do Next',
+            'meta_title'      => 'TMS Denied by Insurance? How to Appeal | Karma Doctors',
+            'author'          => 'Karma Doctors Team',
+            'date'            => 'December 3, 2026',
+            'date_iso'        => '2026-12-03',
+            'category'        => 'TMS Therapy',
+            'related_heading' => 'TMS & Insurance Coverage',
+            'related_slugs'   => [
+                'is-tms-therapy-covered-by-insurance-complete-guide-for',
+                'tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment',
+                'does-medicare-cover-tms-therapy',
+            ],
+            'image'           => '/assets/blog/freepik-calm-psychiatrist-office-modern-tidy-desk-comforta-4.webp',
+            'image_alt'       => 'Quiet psychiatry office desk where TMS insurance paperwork is reviewed',
+            'excerpt'         => 'Insurance denied your TMS therapy? Learn the common reasons, what to do in the first few days, how appeals and peer-to-peer reviews work, and your other options.',
+            'meta_desc'       => 'TMS denied by insurance? Learn why plans deny TMS, how to appeal, what records help, and your options if the answer stays no. Call us at (951) 297-8375.',
+            'faqs'            => [
+                ['q' => 'How long do I have to appeal a TMS denial?', 'a' => 'It depends on your plan. The deadline is printed in the denial letter, and for many plans it is weeks to months. Write it down the day the letter arrives.'],
+                ['q' => 'What is a peer-to-peer review?', 'a' => 'It is a phone call between your psychiatrist and the insurance company\'s medical reviewer. Your doctor explains your history and why TMS is needed. Many plans offer it after a denial, and it can resolve the case quickly.'],
+                ['q' => 'Can I start TMS while my appeal is pending?', 'a' => 'You can if you choose to pay privately, but the plan may not reimburse you if the appeal fails. Talk with our team about costs before you start.'],
+                ['q' => 'Does insurance cover TMS for anxiety or PTSD?', 'a' => 'Rarely. Plans usually cover TMS only for major depressive disorder and sometimes OCD, the FDA-cleared uses. Other uses are off-label and are usually paid out of pocket.'],
+                ['q' => 'Will Karma Doctors help with my appeal?', 'a' => 'Yes. Our intake team handles pre-authorization, helps gather missing records and explains your options if your plan says no. Call (951) 297-8375.'],
+            ],
+        ],
+        [
             'id'              => 2318,
             'slug'            => 'how-to-deal-with-anxiety-when-it-affects-daily-life',
             'title'           => 'How to Deal With Anxiety When It Affects Daily Life',
