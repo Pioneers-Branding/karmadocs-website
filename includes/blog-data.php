@@ -15,6 +15,7 @@ function get_blog_index() {
         return $index;
     }
     $index = [
+        // BLOG-SCHEDULER:CARDS
         [
             'id'              => 2320,
             'slug'            => 'tms-denied-by-insurance-what-to-do',

@@ -25,6 +25,12 @@
     RewriteRule ^wp-(?:login\.php|admin|content|includes)(?:/|$) - [G,L]
     RewriteRule ^cdn-cgi(?:/|$) - [G,L]
 
+    # Not public: build tooling, include files, dev router, dotfiles, backups.
+    RewriteRule ^(?:tools|includes|template-parts)(?:/|$) - [F,L]
+    RewriteRule ^(?:router\.php|package(?:-lock)?\.json|\.gitignore)$ - [F,L]
+    RewriteRule (?:^|/)\.(?!well-known) - [F,L]
+    RewriteRule \.(?:bak|orig|sql|log|mjs)$ - [F,L]
+
     # ------------------------------------------------------------------
     # Legacy WordPress URLs -> 301 to the new canonical URL.
     # The old site published everything with a trailing slash and Google
