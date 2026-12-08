@@ -100,20 +100,14 @@ require_once __DIR__ . '/includes/header.php';
                         alt="Blue Shield of California" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
                     <img width="139" height="78" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/cigna.webp"
                         alt="Cigna" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img width="128" height="128" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/unitedhealthcare.png"
-                        alt="United Healthcare" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
                     <img width="167" height="96" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/medicare.webp"
                         alt="Medicare" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img width="152" height="152" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/optum.webp"
-                        alt="Optum" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
                     <img width="1513" height="756" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/tricare.webp"
                         alt="Tricare" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
                     <img width="800" height="300" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/triwest.png"
                         alt="TriWest" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
                     <img width="128" height="128" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/iehp.webp"
                         alt="IEHP" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
-                    <img width="458" height="218" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/health-net.png"
-                        alt="Health Net" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
                     <img width="128" height="128" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/evernorth.png"
                         alt="Evernorth" class="w-auto h-10 md:h-12 object-contain hover:scale-110 transition-transform">
                     <img width="418" height="142" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/megallan-health-logo.png"

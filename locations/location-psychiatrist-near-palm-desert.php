@@ -271,7 +271,7 @@ $ov_faqs = [
     ['q' => 'Is there a Karma Doctors office in Palm Desert?', 'a' => 'Our nearest office to Palm Desert is in Rancho Mirage at 35400 Bob Hope Dr., Suite 206-A, Rancho Mirage, CA 92270. We also have offices in Palm Springs and Twentynine Palms, and we offer telehealth across California.'],
     ['q' => 'Can I get TMS near Palm Desert?', 'a' => 'Yes. TMS therapy is offered at our Rancho Mirage office, which is the closest to Palm Desert, and at our Palm Springs and Twentynine Palms offices. Start with the <a href="/tms-quiz">TMS quiz</a> or call us to book an evaluation.'],
     ['q' => 'Can Palm Desert patients be seen by telehealth?', 'a' => 'Yes. Many medication follow-ups and therapy sessions can be done by secure video. Some medications, such as stimulants, have extra rules and may need an in-person visit first. See <a href="/telehealth-psychiatry">telehealth psychiatry</a>.'],
-    ['q' => 'What insurance do you accept?', 'a' => 'We accept many plans, including Aetna, Anthem, Blue Shield of California, Cigna, Health Net, IEHP, Medicare, Optum, United Healthcare, Desert Oasis Healthcare, Tricare and TriWest. The full list is on our <a href="/insurance-rates">insurance and rates page</a>.']
+    ['q' => 'What insurance do you accept?', 'a' => 'We accept many plans, including Aetna, Anthem, Blue Shield of California, Cigna, IEHP, Medicare, Desert Oasis Healthcare, Tricare and TriWest. The full list is on our <a href="/insurance-rates">insurance and rates page</a>.']
 ];
 include __DIR__ . '/../template-parts/office-visit.php';
 ?>

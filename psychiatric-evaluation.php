@@ -77,7 +77,7 @@ require_once __DIR__ . '/includes/header.php';
                 </ul>
                 <p>Our new patient forms are on the <a href="<?php echo url('client-forms'); ?>" class="text-brand-purple font-semibold underline">client forms page</a>. You can complete them before your appointment to save time, or fill them out at the first visit.</p>
                 <h3 class="font-sans text-xl font-bold text-gray-900 pt-2">Check your insurance first</h3>
-                <p>We accept many plans, including Aetna, Anthem, Blue Shield of California, Cigna, Health Net, IEHP, Magellan, Medicare, Optum, United Healthcare, Tricare and TriWest. Before your visit, call your plan and ask whether you have mental health benefits, whether you have met your deductible, whether there is a yearly session limit and whether you need a referral from your primary care doctor.</p>
+                <p>We accept many plans, including Aetna, Anthem, Blue Shield of California, Cigna, IEHP, Magellan, Medicare, Desert Oasis Healthcare, Tricare and TriWest. Before your visit, call your plan and ask whether you have mental health benefits, whether you have met your deductible, whether there is a yearly session limit and whether you need a referral from your primary care doctor.</p>
                 <p>The full list is on our <a href="<?php echo url('insurance-rates'); ?>" class="text-brand-purple font-semibold underline">insurance and rates page</a>. If you plan to pay privately, call us for current rates. Please give at least 24 hours' notice if you need to cancel.</p>
             </div>
         </div>

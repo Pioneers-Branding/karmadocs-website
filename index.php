@@ -367,10 +367,6 @@ require_once __DIR__ . '/includes/header.php';
                     alt="Desert Oasis Healthcare" class="w-auto h-full object-contain scale-110 mix-blend-multiply">
             </div>
             <div class="h-10 w-auto flex items-center justify-center">
-                <img width="458" height="218" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/health-net.png"
-                    alt="Health Net" class="w-auto h-full object-contain">
-            </div>
-            <div class="h-10 w-auto flex items-center justify-center">
                 <img width="128" height="128" loading="lazy" decoding="async" src="<?php echo url(''); ?>/assets/insurances/iehp.webp"
                     alt="IEHP" class="w-auto h-full object-contain">
             </div>
