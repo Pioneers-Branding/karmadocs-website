@@ -57,7 +57,7 @@ require_once __DIR__ . '/includes/header.php';
     <div class="grid md:grid-cols-2">
         <!-- Image Side -->
         <div class="max-h-[500px] md:h-auto relative overflow-hidden group">
-            <img loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1754294437684-7898b3701ac7.webp'); ?>"
+            <img width="1200" height="800" loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1754294437684-7898b3701ac7.webp'); ?>"
                 alt="Integrative Psychiatry"
                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
             <div class="absolute inset-0 bg-brand-purple/20 group-hover:bg-transparent transition-colors duration-500">

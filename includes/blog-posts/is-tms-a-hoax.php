@@ -240,6 +240,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
   "@graph": [
     {
       "@type": "BlogPosting",
+      "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://karmadocs.com/about"},
       "@id": "https://karmadocs.com/is-tms-a-hoax#article",
       "headline": "Is TMS a Hoax? The Truth Behind TMS Therapy & Results",
       "description": "Is TMS a hoax or legitimate science? Explore FDA clinical trials, real success rates, sham-controlled studies, and expert psychiatric insights at KarmaDocs.",

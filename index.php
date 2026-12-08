@@ -1,5 +1,14 @@
 <?php
 $page_key = 'home';
+// Visible FAQ on this page, emitted as FAQPage schema by includes/seo-head.php
+$faqs = [
+    ['q' => 'What does a psychiatrist do?', 'a' => 'A psychiatrist is a medical doctor who evaluates, diagnoses, and treats mental health conditions such as depression, anxiety, and mood disorders. Many people seek a psychiatrist when symptoms affect daily life, work, or relationships.'],
+    ['q' => 'When should I see a psychiatrist in Palm Springs, CA?', 'a' => 'You may consider seeing a psychiatrist in Palm Springs, CA if emotional or behavioral symptoms last several weeks, worsen over time, or interfere with sleep, focus, or everyday functioning.'],
+    ['q' => 'How does a psychiatrist diagnose mental health conditions?', 'a' => 'A psychiatric diagnosis is based on a clinical interview, medical history, and symptom evaluation. The goal is to understand patterns, severity, and contributing factors before determining next steps.'],
+    ['q' => 'What is the difference between a psychiatrist and a therapist?', 'a' => 'Psychiatrists are medical doctors who can diagnose mental health conditions, while therapists focus on talk-based counseling. Many people benefit from working with both as part of ongoing care.'],
+    ['q' => 'Are psychiatrists in California available for ongoing care?', 'a' => 'Yes, psychiatrists in California provide ongoing mental health care, including evaluations and follow-up support. Availability may vary by location, including the Palm Springs area.'],
+    ['q' => 'Is psychiatric care covered by insurance in California?', 'a' => 'Many insurance plans in California include coverage for psychiatric care, though benefits vary. It’s best to confirm coverage details before scheduling an appointment.'],
+];
 require_once __DIR__ . '/includes/header.php';
 ?>
 
@@ -612,7 +621,7 @@ require_once __DIR__ . '/includes/header.php';
                 <a href="<?php echo url('anxiety'); ?>"
                     class="relative group block overflow-hidden rounded-2xl h-64 cursor-pointer" data-aos="fade-up"
                     data-aos-delay="100">
-                    <img loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1493836512294-502baa1986e2.webp'); ?>"
+                    <img width="1600" height="1044" loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1493836512294-502baa1986e2.webp'); ?>"
                         alt="Anxiety"
                         class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
@@ -863,7 +872,7 @@ require_once __DIR__ . '/includes/header.php';
     <!-- Background decorative elements -->
     <div class="absolute top-0 right-0 w-1/2 h-full bg-brand-purple/20 skew-x-12 transform origin-top-right"></div>
     <div class="absolute inset-0 z-0 opacity-40">
-        <img loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1641139074977-dd526ad71433.webp'); ?>"
+        <img width="1600" height="1067" loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1641139074977-dd526ad71433.webp'); ?>"
             alt="Clinic Background" class="w-full h-full object-cover">
     </div>
 
@@ -904,7 +913,7 @@ require_once __DIR__ . '/includes/header.php';
             <div class="w-full lg:w-1/2">
                 <div
                     class="relative bg-black rounded-2xl shadow-2xl overflow-hidden aspect-video border-4 border-gray-800">
-                    <iframe src="https://www.youtube-nocookie.com/embed/5gzxAF5TZoE?rel=0" class="inset-0 w-full h-full" loading="lazy" title="Karma Doctors TMS Therapy"
+                    <iframe src="https://www.youtube-nocookie.com/embed/x1vsEuf4gec?rel=0" class="inset-0 w-full h-full" loading="lazy" title="What Is TMS Therapy? How TMS Works for Depression"
                         frameborder="0"
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                         allowfullscreen style="height:400px"></iframe>

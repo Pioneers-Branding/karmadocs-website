@@ -127,7 +127,7 @@ require_once __DIR__ . '/includes/header.php';
                         <!-- Card 1 -->
                         <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-brand-purple/30 transition-all group cursor-default text-center"
                             data-aos="fade-up" data-aos-delay="100">
-                            <img loading="lazy" decoding="async" src="<?php echo url('assets/award_badge.webp'); ?>" alt="Award Badge" class="h-20 w-auto mb-4 mx-auto transition-transform group-hover:scale-105">
+                            <img width="400" height="372" loading="lazy" decoding="async" src="<?php echo url('assets/award_badge.webp'); ?>" alt="Award Badge" class="h-20 w-auto mb-4 mx-auto transition-transform group-hover:scale-105">
                             <h4 class="font-bold text-gray-900 mb-2">Science & Innovation</h4>
                             <p class="text-sm text-gray-500">Pioneering advancements in TMS technology and personalized
                                 psychiatric treatment protocols.</p>
@@ -135,7 +135,7 @@ require_once __DIR__ . '/includes/header.php';
                         <!-- Card 2 -->
                         <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-brand-purple/30 transition-all group cursor-default text-center"
                             data-aos="fade-up" data-aos-delay="200">
-                            <img loading="lazy" decoding="async" src="<?php echo url('assets/award_badge.webp'); ?>" alt="Award Badge"
+                            <img width="400" height="372" loading="lazy" decoding="async" src="<?php echo url('assets/award_badge.webp'); ?>" alt="Award Badge"
                                 class="h-20 w-auto mb-4 mx-auto block transition-transform group-hover:scale-105">
                             <h4 class="font-bold text-gray-900 mb-2">Arts & Culture</h4>
                             <p class="text-sm text-gray-500">Supporting mental health awareness through partnerships
@@ -144,7 +144,7 @@ require_once __DIR__ . '/includes/header.php';
                         <!-- Card 3 -->
                         <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-brand-purple/30 transition-all group cursor-default text-center"
                             data-aos="fade-up" data-aos-delay="300">
-                            <img loading="lazy" decoding="async" src="<?php echo url('assets/award_badge.webp'); ?>" alt="Award Badge"
+                            <img width="400" height="372" loading="lazy" decoding="async" src="<?php echo url('assets/award_badge.webp'); ?>" alt="Award Badge"
                                 class="h-20 w-auto mb-4 mx-auto block transition-transform group-hover:scale-105">
                             <h4 class="font-bold text-gray-900 mb-2">Policy & Advocacy</h4>
                             <p class="text-sm text-gray-500">Active leadership in global summits to shape the future of
@@ -934,7 +934,7 @@ require_once __DIR__ . '/includes/header.php';
 
                     <!-- Main Feature: Ukraine Mission (Large Card) -->
                     <div class="md:col-span-8 relative group rounded-3xl overflow-hidden bg-gray-800">
-                        <img loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1576091160399-112ba8d25d1d.webp'); ?>"
+                        <img width="1600" height="1067" loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1576091160399-112ba8d25d1d.webp'); ?>"
                             alt="Ukraine Mission"
                             class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-60 group-hover:opacity-40">
                         <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/40 to-transparent">
@@ -1029,10 +1029,10 @@ require_once __DIR__ . '/includes/header.php';
                             </div>
                             <!-- Image Grid -->
                             <div class="md:w-1/2 grid grid-cols-2 gap-4">
-                                <img loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1488521787991-ed7bbaae773c.webp'); ?>"
+                                <img width="1600" height="1067" loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1488521787991-ed7bbaae773c.webp'); ?>"
                                     alt="Neuroscience research"
                                     class="rounded-2xl w-full h-40 object-cover opacity-80 mix-blend-overlay hover:opacity-100 transition-opacity">
-                                <img loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1594708767771-a7502209ff51.webp'); ?>"
+                                <img width="1600" height="1067" loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1594708767771-a7502209ff51.webp'); ?>"
                                     alt="Brain study"
                                     class="rounded-2xl w-full h-40 object-cover opacity-80 mix-blend-overlay hover:opacity-100 transition-opacity translate-y-8">
                             </div>

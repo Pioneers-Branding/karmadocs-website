@@ -1,5 +1,14 @@
 <?php
 $page_key = 'anxiety';
+// Visible FAQ on this page, emitted as FAQPage schema by includes/seo-head.php
+$faqs = [
+    ['q' => 'What conditions are commonly treated at an anxiety treatment center?', 'a' => 'Anxiety treatment centers typically treat Generalized Anxiety Disorder (GAD), Social Anxiety Disorder, Panic Disorder, specific phobias, and anxiety related to PTSD or OCD. Comprehensive centers also address co-occurring conditions like depression.'],
+    ['q' => 'What anxiety treatment options are available in Palm Springs?', 'a' => 'In Palm Springs, we offer a range of options including psychotherapy (CBT, ACT), medication management, and advanced non-invasive therapies like TMS (Transcranial Magnetic Stimulation) for treatment-resistant anxiety.'],
+    ['q' => 'How long does anxiety therapy usually take?', 'a' => 'The duration varies by individual and severity. Some patients see improvement in 8-12 weeks of focused therapy, while others may benefit from longer-term support. TMS therapy typically involves a 6-week course.'],
+    ['q' => 'Are there anxiety treatment centers in California for ongoing care?', 'a' => 'Yes, many centers in California, including Karma Doctors & Associates, provide long-term management plans. This ensures sustained recovery through regular check-ins, medication monitoring, and maintenance therapy sessions.'],
+    ['q' => 'How do I choose the best anxiety treatment center in California?', 'a' => 'Look for a center that offers evidence-based treatments, has board-certified psychiatrists, provides personalized care plans, and offers a multidisciplinary approach (therapy + medical + holistic). Checking patient reviews and success rates is also recommended.'],
+    ['q' => 'When should someone seek professional anxiety treatment?', 'a' => 'You should seek professional help if anxiety interferes with your daily life, work, or relationships, causes physical symptoms (insomnia, racing heart), or if you find yourself avoiding situations due to fear. Early intervention often leads to better outcomes.'],
+];
 require_once __DIR__ . '/includes/header.php';
 ?>
 
@@ -7,7 +16,7 @@ require_once __DIR__ . '/includes/header.php';
     <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
         <!-- Background Image with Overlay -->
         <div class="absolute inset-0 z-0">
-            <img src="<?php echo url('assets/img/ext/photo-1493836512294-502baa1986e2.webp'); ?>"
+            <img width="1600" height="1044" src="<?php echo url('assets/img/ext/photo-1493836512294-502baa1986e2.webp'); ?>"
                 alt="Calm nature background" class="w-full h-full object-cover">
             <div
                 class="absolute inset-0 bg-gradient-to-r from-brand-purple/95 via-brand-purple/80 to-brand-purple/60 mix-blend-multiply">
@@ -78,7 +87,7 @@ require_once __DIR__ . '/includes/header.php';
                     <div
                         class="absolute -inset-4 bg-gradient-to-br from-brand-orange/20 to-brand-purple/20 rounded-3xl blur-xl overflow-hidden">
                     </div>
-                    <img src="<?php echo url('assets/img/ext/photo-1677285996629-78442508281a.webp'); ?>"
+                    <img width="1600" height="1280" src="<?php echo url('assets/img/ext/photo-1677285996629-78442508281a.webp'); ?>"
                         alt="Doctor consulting patient"
                         class="relative rounded-2xl shadow-2xl border-4 border-white w-full object-cover h-[500px] z-10 transform transition-transform hover:scale-[1.01] duration-500">
 
@@ -393,7 +402,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="group bg-white rounded-[2.5rem] p-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-full flex flex-col"
                     data-aos="fade-up">
                     <div class="relative h-48 overflow-hidden rounded-[2rem] mb-4">
-                        <img src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="Therapy"
+                        <img width="1600" height="1067" loading="lazy" src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="Therapy"
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
                         <div
@@ -421,7 +430,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="group bg-white rounded-[2.5rem] p-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-full flex flex-col"
                     data-aos="fade-up" data-aos-delay="100">
                     <div class="relative h-48 overflow-hidden rounded-[2rem] mb-4">
-                        <img src="<?php echo url('assets/img/ext/photo-1585435557343-3b092031a831.webp'); ?>"
+                        <img width="800" height="533" loading="lazy" src="<?php echo url('assets/img/ext/photo-1585435557343-3b092031a831.webp'); ?>"
                             alt="Medication"
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>

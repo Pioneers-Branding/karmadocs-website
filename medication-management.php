@@ -1,5 +1,13 @@
 <?php
 $page_key = 'medication-management';
+// Visible FAQ on this page, emitted as FAQPage schema by includes/seo-head.php
+$faqs = [
+    ['q' => 'How often do I need to see the doctor?', 'a' => 'Initially, follow-up appointments may be more frequent (e.g., every 2-4 weeks) to monitor your response to new medications. Once you are stable and feeling good, appointments are typically scheduled every 3 months for simple refills and check-ins.'],
+    ['q' => 'Will I have to rely on medication forever?', 'a' => 'Not necessarily. For many patients, medication serves as a temporary bridge to stability, allowing them to engage in therapy and build coping skills. For others with chronic chemical imbalances, long-term maintenance may be the best path to a high quality of life. We discuss your long-term goals regularly and support safe tapering when appropriate.'],
+    ['q' => 'What if I experience side effects?', 'a' => 'Side effects are a valid concern. We prioritize medications with the cleanest side-effect profiles. If you experience discomfort, we don\'t just tell you to "toughen up"—we listen. We can adjust the dose, switch medications, or change the timing. Your comfort is essential for treatment success.'],
+    ['q' => 'Do you treat children and adolescents?', 'a' => 'Yes, we provide specialized medication management services for adolescents and adults. Treating younger brains requires extra care and conservatism, which our specialists are trained to provide.'],
+    ['q' => 'How is this different from getting meds from my GP?', 'a' => 'While Primary Care Physicians are vital for general health, they often have limited training in psychopharmacology. As specialists, we deal with these medications every day. We understand the nuances of dosing, interactions, and the subtle differences between drugs that can make a huge difference in how you feel.'],
+];
 require_once __DIR__ . '/includes/header.php';
 ?>
 
@@ -7,7 +15,7 @@ require_once __DIR__ . '/includes/header.php';
     <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
         <!-- Background Image with Overlay -->
         <div class="absolute inset-0 z-0">
-            <img src="<?php echo url('assets/img/ext/photo-1576091160399-112ba8d25d1d.webp'); ?>"
+            <img width="1600" height="1067" src="<?php echo url('assets/img/ext/photo-1576091160399-112ba8d25d1d.webp'); ?>"
                 alt="Medication Management" class="w-full h-full object-cover">
             <div
                 class="absolute inset-0 bg-gradient-to-r from-brand-purple/95 via-brand-purple/80 to-brand-purple/60 mix-blend-multiply">
@@ -100,10 +108,10 @@ require_once __DIR__ . '/includes/header.php';
 
                         <div class="mt-8 flex items-center gap-4">
                             <div class="flex -space-x-4">
-                                <img class="w-10 h-10 rounded-full border-2 border-white"
+                                <img width="256" height="256" class="w-10 h-10 rounded-full border-2 border-white"
                                     src="<?php echo url('assets/img/ext/avatar-dr-s.webp'); ?>"
                                     alt="Doctor">
-                                <img class="w-10 h-10 rounded-full border-2 border-white"
+                                <img width="256" height="256" loading="lazy" class="w-10 h-10 rounded-full border-2 border-white"
                                     src="<?php echo url('assets/img/ext/avatar-dr-m.webp'); ?>"
                                     alt="Doctor">
                                 <span
@@ -273,7 +281,7 @@ require_once __DIR__ . '/includes/header.php';
                         </div>
                     </div>
                     <div class="relative h-[400px] rounded-2xl overflow-hidden group">
-                        <img src="<?php echo url('assets/img/ext/photo-1682352689072-7b2c0b8580c2.webp'); ?>"
+                        <img width="1600" height="1074" loading="lazy" src="<?php echo url('assets/img/ext/photo-1682352689072-7b2c0b8580c2.webp'); ?>"
                             alt="Doctor with Patient"
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
                         <div class="absolute inset-0 bg-gradient-to-t from-brand-purple/60 to-transparent"></div>

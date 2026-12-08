@@ -1,5 +1,13 @@
 <?php
 $page_key = 'bipolar';
+// Visible FAQ on this page, emitted as FAQPage schema by includes/seo-head.php
+$faqs = [
+    ['q' => 'What are the signs that I might need bipolar disorder treatment?', 'a' => 'If you experience extreme mood swings ranging from emotional highs (mania or hypomania) to depressive lows that affect your sleep, energy, and judgment, professional evaluation is recommended. Early intervention in Palm Springs can help manage symptoms effectively.'],
+    ['q' => 'How is Bipolar Disorder treated at Karma Doctors in Palm Springs?', 'a' => 'We use a comprehensive approach combining mood-stabilizing medication with psychotherapy (such as CBT). Our Palm Springs clinic focuses on stabilizing mood swings while providing tools for long-term emotional regulation.'],
+    ['q' => 'What is the difference between Bipolar I and Bipolar II?', 'a' => 'Bipolar I involves severe manic episodes that may require immediate care, often accompanied by depression. Bipolar II is characterized by depressive episodes and hypomania (less severe elevation), which can be subtler but still disruptive.'],
+    ['q' => 'Can I lead a normal life with Bipolar Disorder?', 'a' => 'Yes. With consistent treatment and support, many individuals with Bipolar Disorder lead fulfilling, productive lives. Our treatment plans are designed to help you maintain stability while preserving your personality and creativity.'],
+    ['q' => 'Do you offer medication management for Bipolar Disorder in California?', 'a' => 'Yes, we provide expert medication management across California, including Palm Springs. We carefully monitor medications like lithium or mood stabilizers to ensure effectiveness and minimize side effects.'],
+];
 require_once __DIR__ . '/includes/header.php';
 ?>
 
@@ -7,7 +15,7 @@ require_once __DIR__ . '/includes/header.php';
     <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
         <!-- Background Image with Overlay -->
         <div class="absolute inset-0 z-0">
-            <img src="<?php echo url('assets/img/ext/photo-1474418397713-7ede21d49118.webp'); ?>"
+            <img width="1600" height="1088" src="<?php echo url('assets/img/ext/photo-1474418397713-7ede21d49118.webp'); ?>"
                 alt="Stacked stones balancing" class="w-full h-full object-cover">
             <div
                 class="absolute inset-0 bg-gradient-to-r from-brand-purple/95 via-brand-purple/80 to-brand-purple/60 mix-blend-multiply">
@@ -58,7 +66,7 @@ require_once __DIR__ . '/includes/header.php';
                     <div
                         class="absolute -inset-4 bg-gradient-to-br from-brand-orange/20 to-brand-purple/20 rounded-3xl blur-xl overflow-hidden">
                     </div>
-                    <img src="<?php echo url('assets/img/ext/photo-1620399353279-73133c96690d.webp'); ?>"
+                    <img width="1600" height="1067" src="<?php echo url('assets/img/ext/photo-1620399353279-73133c96690d.webp'); ?>"
                         alt="Peaceful mindset"
                         class="relative rounded-2xl shadow-2xl border-4 border-white w-full object-cover h-[500px] z-10 transform transition-transform hover:scale-[1.01] duration-500">
                 </div>
@@ -369,7 +377,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="group bg-white rounded-[2.5rem] p-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-full flex flex-col"
                     data-aos="fade-up">
                     <div class="relative h-48 overflow-hidden rounded-[2rem] mb-4">
-                        <img src="<?php echo url('assets/img/ext/photo-1585435557343-3b092031a831.webp'); ?>"
+                        <img width="800" height="533" loading="lazy" src="<?php echo url('assets/img/ext/photo-1585435557343-3b092031a831.webp'); ?>"
                             alt="Medication"
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
@@ -398,7 +406,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="group bg-white rounded-[2.5rem] p-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-full flex flex-col"
                     data-aos="fade-up" data-aos-delay="100">
                     <div class="relative h-48 overflow-hidden rounded-[2rem] mb-4">
-                        <img src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="Therapy"
+                        <img width="1600" height="1067" loading="lazy" src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="Therapy"
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
                         <div

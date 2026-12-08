@@ -1,5 +1,13 @@
 <?php
 $page_key = 'ocd';
+// Visible FAQ on this page, emitted as FAQPage schema by includes/seo-head.php
+$faqs = [
+    ['q' => 'What is ERP therapy and how does it help OCD?', 'a' => 'Exposure and Response Prevention (ERP) is the gold standard for treating OCD. It involves gradually exposing you to your triggers (obsessions) while guiding you to resist the urge to perform your usual rituals (response prevention). Over time, this reduces the anxiety associated with the thoughts.'],
+    ['q' => 'Does Karma Doctors offer TMS therapy for refractory OCD?', 'a' => 'Yes. We are one of the few clinics in the Palm Springs area specializing in TMS (Transcranial Magnetic Stimulation) for treatment-resistant OCD. It is an FDA-approved, non-invasive option specifically designed to help when traditional medications have not provided sufficient relief.'],
+    ['q' => 'Can medication help manage my OCD symptoms?', 'a' => 'Absolutely. SSRIs (Selective Serotonin Reuptake Inhibitors) are often prescribed to help regulate serotonin levels, which can significantly lower the intensity of obsessions. Our psychiatrists work closely with you to find the right medication and dosage to support your therapy.'],
+    ['q' => 'Is my need for perfectionism actually OCD?', 'a' => 'Not necessarily, but it can be. If your need for order, symmetry, or exactness is driven by intense anxiety or fear that something "bad" will happen if things aren\'t perfect, it may be a sign of OCD. A professional assessment at our clinic can clarify your diagnosis.'],
+    ['q' => 'Why choose Karma Doctors for OCD treatment in Palm Springs?', 'a' => 'We offer a uniquely comprehensive approach that combines expert psychiatric medication management with specialized ERP therapy and advanced TMS technology under one roof. Our compassionate team understands the complexity of OCD and provides a supportive environment for your recovery.'],
+];
 require_once __DIR__ . '/includes/header.php';
 ?>
 
@@ -7,7 +15,7 @@ require_once __DIR__ . '/includes/header.php';
     <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
         <!-- Background Image with Overlay -->
         <div class="absolute inset-0 z-0">
-            <img decoding="async" src="<?php echo url('assets/img/ext/photo-1499209974431-9dddcece7f88.webp'); ?>"
+            <img width="1600" height="1067" decoding="async" src="<?php echo url('assets/img/ext/photo-1499209974431-9dddcece7f88.webp'); ?>"
                 alt="Breaking free concept" class="w-full h-full object-cover">
             <div
                 class="absolute inset-0 bg-gradient-to-r from-brand-purple/95 via-brand-purple/80 to-brand-purple/60 mix-blend-multiply">
@@ -57,7 +65,7 @@ require_once __DIR__ . '/includes/header.php';
                     <div
                         class="absolute -inset-4 bg-gradient-to-br from-brand-orange/20 to-brand-purple/20 rounded-3xl blur-xl overflow-hidden">
                     </div>
-                    <img loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1620302356064-ca340fe17718.webp'); ?>"
+                    <img width="1600" height="1067" loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1620302356064-ca340fe17718.webp'); ?>"
                         alt="Mindful focus"
                         class="relative rounded-2xl shadow-2xl border-4 border-white w-full object-cover h-[500px] z-10 transform transition-transform hover:scale-[1.01] duration-500">
                 </div>
@@ -368,7 +376,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="group bg-white rounded-[2.5rem] p-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-full flex flex-col"
                     data-aos="fade-up">
                     <div class="relative h-48 overflow-hidden rounded-[2rem] mb-4">
-                        <img loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="ERP"
+                        <img width="1600" height="1067" loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="ERP"
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
                         <div

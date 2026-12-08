@@ -1,5 +1,13 @@
 <?php
 $page_key = 'ptsd';
+// Visible FAQ on this page, emitted as FAQPage schema by includes/seo-head.php
+$faqs = [
+    ['q' => 'What is the difference between PTSD and normal stress after a trauma?', 'a' => 'It is normal to feel shaken or anxious after a traumatic event. However, if symptoms like flashbacks, nightmares, and severe anxiety persist for more than a month and interfere with your daily life, it may be PTSD requiring professional support.'],
+    ['q' => 'Can PTSD be treated years after the traumatic event occurred?', 'a' => 'Absolutely. Many people live with untreated PTSD for decades before seeking help. Our treatments in Palm Springs are effective regardless of how much time has passed since the original trauma. It is never too late to heal.'],
+    ['q' => 'What is Complex PTSD (C-PTSD) and do you treat it?', 'a' => 'Yes. C-PTSD typically results from prolonged trauma (like childhood abuse or long-term domestic violence) rather than a single event. It often involves difficulties with emotional regulation and relationships. We tailor our approach to address these complex needs.'],
+    ['q' => 'How does TMS therapy help with PTSD symptoms?', 'a' => 'TMS (Transcranial Magnetic Stimulation) is a non-invasive treatment that targets areas of the brain that regulate mood and fear responses. It can help reduce the hyperarousal and anxiety associated with PTSD, especially when medications haven\'t provided full relief.'],
+    ['q' => 'Is medication necessary for treating PTSD?', 'a' => 'Not always, but it can be a helpful tool. Medication can help stabilize severe anxiety, depression, or sleep issues, making it easier to engage in therapy. We will discuss all options with you to create a plan you are comfortable with.'],
+];
 require_once __DIR__ . '/includes/header.php';
 ?>
 
@@ -7,7 +15,7 @@ require_once __DIR__ . '/includes/header.php';
     <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
         <!-- Background Image with Overlay -->
         <div class="absolute inset-0 z-0">
-            <img src="<?php echo url('assets/img/ext/photo-1574876999742-a8be3a43f151.webp'); ?>"
+            <img width="1600" height="1067" src="<?php echo url('assets/img/ext/photo-1574876999742-a8be3a43f151.webp'); ?>"
                 alt="Calm water ripple" class="w-full h-full object-cover">
             <div
                 class="absolute inset-0 bg-gradient-to-b from-brand-purple/20 via-brand-purple/40 to-brand-purple/60 mix-blend-multiply">
@@ -59,7 +67,7 @@ require_once __DIR__ . '/includes/header.php';
                     <div
                         class="absolute -inset-4 bg-gradient-to-br from-brand-orange/20 to-brand-purple/20 rounded-3xl blur-xl overflow-hidden">
                     </div>
-                    <img src="<?php echo url('assets/img/ext/photo-1579208570378-8c970854bc23.webp'); ?>"
+                    <img width="1600" height="1007" src="<?php echo url('assets/img/ext/photo-1579208570378-8c970854bc23.webp'); ?>"
                         alt="Supportive Hands"
                         class="relative rounded-2xl shadow-2xl border-4 border-white w-full object-cover h-[500px] z-10 transform transition-transform hover:scale-[1.01] duration-500">
                 </div>
@@ -372,7 +380,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="group bg-white rounded-[2.5rem] p-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-full flex flex-col"
                     data-aos="fade-up">
                     <div class="relative h-48 overflow-hidden rounded-[2rem] mb-4">
-                        <img src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="Therapy"
+                        <img width="1600" height="1067" loading="lazy" src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="Therapy"
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
                         <div
@@ -400,7 +408,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="group bg-white rounded-[2.5rem] p-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-full flex flex-col"
                     data-aos="fade-up" data-aos-delay="100">
                     <div class="relative h-48 overflow-hidden rounded-[2rem] mb-4">
-                        <img src="<?php echo url('assets/img/ext/photo-1585435557343-3b092031a831.webp'); ?>"
+                        <img width="800" height="533" loading="lazy" src="<?php echo url('assets/img/ext/photo-1585435557343-3b092031a831.webp'); ?>"
                             alt="Medication"
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>

@@ -19,6 +19,15 @@ require_once __DIR__ . '/includes/config.php';
 
     <?php
 $page_key = 'karma-psychiatric-and-medicine-management';
+// Visible FAQ on this page, emitted as FAQPage schema by includes/seo-head.php
+$faqs = [
+    ['q' => 'What services does KarmaDocs offer?', 'a' => 'KarmaDocs provides a full spectrum of psychiatric care including TMS therapy, medication management, and individual talk therapy. We treat depression, anxiety disorders, PTSD, OCD, women\'s mood disorders, stress & adjustment disorders, and ADHD with evidence-based, personalized treatment plans.'],
+    ['q' => 'Does insurance cover your services?', 'a' => 'Yes. We work with most major insurance providers including Medicare, IEHP, Tricare, Blue Cross Blue Shield, Aetna, and Cigna. Our team handles all benefit verification and pre-authorization for TMS, medication management, and therapy services.'],
+    ['q' => 'What can I expect from my first visit?', 'a' => 'Your first visit is a comprehensive psychiatric evaluation. Our clinician will review your medical history, current symptoms, and treatment goals to create a personalized care plan — whether that involves therapy, medication, TMS, or a combination.'],
+    ['q' => 'How does medication management work?', 'a' => 'Our board-certified providers prescribe and monitor psychiatric medications as part of a broader treatment plan. We focus on finding the right medication and dosage with minimal side effects, checking in regularly to ensure your care stays aligned with your goals.'],
+    ['q' => 'When should I seek psychiatric care?', 'a' => 'You don\'t have to wait until things feel unmanageable. If you\'re struggling with persistent sadness, anxiety, racing thoughts, difficulty sleeping, trauma symptoms, or any mental health concern — we\'re here to help. Early intervention leads to better outcomes.'],
+    ['q' => 'What conditions do you treat?', 'a' => 'KarmaDocs treats depression, anxiety disorders, PTSD, OCD, women\'s mood disorders, stress & adjustment disorders, and ADHD. We believe every individual\'s experience is unique and tailor every treatment plan accordingly.'],
+];
 require_once __DIR__ . '/includes/header.php';
 ?>
 

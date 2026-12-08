@@ -39,7 +39,7 @@ function blog_page_url($page, $cat) {
     $q = [];
     if ($cat !== '')  { $q['cat'] = $cat; }
     if ($page > 1)    { $q['paged'] = $page; }
-    return url('blog' . ($q ? '?' . http_build_query($q) : ''));
+    return htmlspecialchars(url('blog' . ($q ? '?' . http_build_query($q) : '')), ENT_QUOTES, 'UTF-8');
 }
 
 require_once __DIR__ . '/includes/header.php';

@@ -1,5 +1,14 @@
 <?php
 $page_key = 'adhd';
+// Visible FAQ on this page, emitted as FAQPage schema by includes/seo-head.php
+$faqs = [
+    ['q' => 'What is adult ADHD and how does it affect daily life?', 'a' => 'Adult ADHD is a neurodevelopmental condition that can affect attention, organization, impulse control, and time management. Symptoms may impact work performance, relationships, and daily responsibilities, even in highly capable adults.'],
+    ['q' => 'How is adult ADHD diagnosed?', 'a' => 'Diagnosis typically involves a detailed clinical evaluation, review of symptom history, and assessment of how symptoms affect daily functioning. A comprehensive approach helps distinguish ADHD from other conditions with overlapping symptoms.'],
+    ['q' => 'What adult ADHD treatment options are available in Palm Springs?', 'a' => 'Adult ADHD treatment in Palm Springs may include medication management, behavioral strategies, and structured follow-up care. Treatment plans are individualized based on symptom patterns, lifestyle needs, and personal goals.'],
+    ['q' => 'Are there ADHD treatment centers in California for adults?', 'a' => 'Yes, ADHD treatment centers in California provide adult-focused care, including evaluation and ongoing treatment. ADHD treatment in California may vary by location and provider, but most centers follow evidence-based clinical guidelines.'],
+    ['q' => 'How long does adult ADHD treatment usually last?', 'a' => 'Treatment duration varies. Some adults benefit from short-term support, while others require ongoing care to manage symptoms consistently over time, particularly during life or career transitions.'],
+    ['q' => 'How do I choose ADHD treatment providers in California?', 'a' => 'When choosing ADHD treatment providers in California, it’s helpful to look for experience with adult ADHD, a thorough diagnostic process, and an approach that emphasizes personalized, evidence-based care.'],
+];
 require_once __DIR__ . '/includes/header.php';
 ?>
 
@@ -7,7 +16,7 @@ require_once __DIR__ . '/includes/header.php';
     <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
         <!-- Background Image with Overlay -->
         <div class="absolute inset-0 z-0">
-            <img src="<?php echo url('assets/img/ext/photo-1517245386807-bb43f82c33c4.webp'); ?>"
+            <img width="1600" height="1067" src="<?php echo url('assets/img/ext/photo-1517245386807-bb43f82c33c4.webp'); ?>"
                 alt="Focused person working" class="w-full h-full object-cover">
             <div
                 class="absolute inset-0 bg-gradient-to-r from-brand-purple/95 via-brand-purple/80 to-brand-purple/60 mix-blend-multiply">
@@ -59,7 +68,7 @@ require_once __DIR__ . '/includes/header.php';
                     <div
                         class="absolute -inset-4 bg-gradient-to-br from-brand-orange/20 to-brand-purple/20 rounded-3xl blur-xl overflow-hidden">
                     </div>
-                    <img src="<?php echo url('assets/img/ext/photo-1541199249251-f713e6145474.webp'); ?>"
+                    <img width="1600" height="1200" src="<?php echo url('assets/img/ext/photo-1541199249251-f713e6145474.webp'); ?>"
                         alt="Productive environment"
                         class="relative rounded-2xl shadow-2xl border-4 border-white w-full object-cover h-[500px] z-10 transform transition-transform hover:scale-[1.01] duration-500">
                 </div>
@@ -369,7 +378,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="group bg-white rounded-[2.5rem] p-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-full flex flex-col"
                     data-aos="fade-up">
                     <div class="relative h-48 overflow-hidden rounded-[2rem] mb-4">
-                        <img src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="Therapy"
+                        <img width="1600" height="1067" loading="lazy" src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="Therapy"
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
                         <div
@@ -397,7 +406,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div class="group bg-white rounded-[2.5rem] p-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-full flex flex-col"
                     data-aos="fade-up" data-aos-delay="100">
                     <div class="relative h-48 overflow-hidden rounded-[2rem] mb-4">
-                        <img src="<?php echo url('assets/img/ext/photo-1585435557343-3b092031a831.webp'); ?>"
+                        <img width="800" height="533" loading="lazy" src="<?php echo url('assets/img/ext/photo-1585435557343-3b092031a831.webp'); ?>"
                             alt="Medication"
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                         <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>

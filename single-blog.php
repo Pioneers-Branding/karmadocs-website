@@ -37,6 +37,60 @@ if ($post === null) {
 
 $related = get_related_blog_posts($post['slug'], 3);
 
+/**
+ * Q&A pairs from an FAQ written inside the article body (Rank Math FAQ block,
+ * or a "Frequently Asked Questions" heading followed by question headings or
+ * <p><strong>Question?</strong><br>Answer</p>). Text is taken as shown on the page.
+ */
+function kd_content_faqs($html) {
+    if (stripos($html, 'rank-math-question') === false && !preg_match('/<h[2-4][^>]*>[^<]*(Frequently Asked|FAQ)/i', $html)) {
+        return [];
+    }
+    $prev = libxml_use_internal_errors(true);
+    $doc = new DOMDocument();
+    $doc->loadHTML('<?xml encoding="utf-8"?><div>' . $html . '</div>');
+    libxml_clear_errors();
+    libxml_use_internal_errors($prev);
+    $xp = new DOMXPath($doc);
+    $txt = function ($n) { return trim(preg_replace('/\s+/u', ' ', $n->textContent)); };
+    $out = [];
+    foreach ($xp->query('//*[contains(concat(" ", normalize-space(@class), " "), " rank-math-list-item ")]') as $it) {
+        $q = $xp->query('.//*[contains(@class, "rank-math-question")]', $it)->item(0);
+        $a = $xp->query('.//*[contains(@class, "rank-math-answer")]', $it)->item(0);
+        if ($q && $a) { $out[] = [$txt($q), $txt($a)]; }
+    }
+    if (!$out) {
+        $head = null;
+        foreach ($xp->query('//h2|//h3') as $h) {
+            if (preg_match('/Frequently Asked|FAQ/i', $h->textContent)) { $head = $h; break; }
+        }
+        if ($head) {
+            $stop = (int) substr($head->nodeName, 1);
+            $cur = -1;
+            $walk = function ($n) use (&$walk, &$out, &$cur, $txt, $stop) {
+                for (; $n; $n = $n->nextSibling) {
+                    if (!($n instanceof DOMElement)) { continue; }
+                    $tag = $n->nodeName;
+                    if (preg_match('/^h([1-6])$/', $tag, $m)) {
+                        if ((int) $m[1] <= $stop) { return false; }
+                        $out[] = [$txt($n), '']; $cur = count($out) - 1;
+                    } elseif ($tag === 'div' || $tag === 'section') {
+                        if ($walk($n->firstChild) === false) { return false; }
+                    } elseif ($tag === 'p' && $n->firstChild instanceof DOMElement && $n->firstChild->nodeName === 'strong' && substr($txt($n->firstChild), -1) === '?') {
+                        $q = $txt($n->firstChild);
+                        $out[] = [$q, trim(substr($txt($n), strlen($q)))]; $cur = -1;
+                    } elseif ($cur >= 0 && $txt($n) !== '') {
+                        $out[$cur][1] = trim($out[$cur][1] . ' ' . $txt($n));
+                    }
+                }
+                return true;
+            };
+            $walk($head->nextSibling);
+        }
+    }
+    return array_values(array_filter($out, function ($qa) { return substr($qa[0], -1) === '?' && $qa[1] !== ''; }));
+}
+
 $page_key = 'single-blog';
 $page_title = !empty($post['meta_title']) ? $post['meta_title'] : $post['title'] . ' | Karma Doctors Blog';
 $meta_desc = !empty($post['meta_desc']) ? $post['meta_desc'] : $post['excerpt'];
@@ -55,10 +109,30 @@ $page_schema = [[
     'datePublished'    => $post['date_iso'],
     'dateModified'     => !empty($post['modified_iso']) ? $post['modified_iso'] : $post['date_iso'],
     'author'           => ['@id' => 'https://karmadocs.com/#organization'],
+    'reviewedBy'       => [
+        '@type'           => 'Person',
+        'name'            => 'Dr. Keerthy Sunder',
+        'honorificSuffix' => 'MD',
+        'jobTitle'        => 'Double Board-Certified Psychiatrist',
+        'url'             => 'https://karmadocs.com/about',
+    ],
     'publisher'        => ['@id' => 'https://karmadocs.com/#organization'],
     'mainEntityOfPage' => ['@id' => $canonical_url . '#webpage'],
     'inLanguage'       => 'en-US',
 ]];
+if (empty($faqs) && strpos($post['content'], '"FAQPage"') === false) {
+    $kd_body_faqs = kd_content_faqs($post['content']);
+    if (count($kd_body_faqs) >= 2) {
+        $page_schema[] = [
+            '@type'      => 'FAQPage',
+            '@id'        => $canonical_url . '#faq',
+            'mainEntity' => array_map(function ($qa) {
+                return ['@type' => 'Question', 'name' => $qa[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $qa[1]]];
+            }, $kd_body_faqs),
+        ];
+    }
+}
+$kd_updated = date('M j, Y', strtotime(!empty($post['modified_iso']) ? $post['modified_iso'] : $post['date_iso']));
 
 require_once __DIR__ . '/includes/header.php';
 ?>
@@ -84,17 +158,16 @@ require_once __DIR__ . '/includes/header.php';
                 <?php echo htmlspecialchars($post['title']); ?>
             </h1>
 
-            <!-- Meta -->
-            <div class="flex items-center justify-center space-x-4 text-sm md:text-base font-medium text-gray-200">
-                <span class="flex items-center">
-                    <i class="far fa-calendar-alt mr-2 text-brand-orange"></i>
-                    <?php echo htmlspecialchars($post['date']); ?>
-                </span>
-                <span class="flex items-center">
-                    <i class="far fa-user mr-2 text-brand-orange"></i>
-                    <?php echo htmlspecialchars($post['author']); ?>
-                </span>
-            </div>
+            <!-- Byline -->
+            <p class="text-sm md:text-base font-medium text-gray-200 leading-relaxed">
+                <i class="far fa-user mr-1 text-brand-orange"></i>
+                Written by <?php echo htmlspecialchars($post['author']); ?>
+                <span class="mx-1">&middot;</span>
+                Medically reviewed by <a href="<?php echo url('about'); ?>" class="text-white underline">Dr. Keerthy Sunder, MD</a>
+                <span class="mx-1">&middot;</span>
+                <i class="far fa-calendar-alt mr-1 text-brand-orange"></i>
+                Updated <time datetime="<?php echo htmlspecialchars(!empty($post['modified_iso']) ? $post['modified_iso'] : $post['date_iso']); ?>"><?php echo $kd_updated; ?></time>
+            </p>
         </div>
     </div>
 </section>

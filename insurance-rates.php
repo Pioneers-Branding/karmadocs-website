@@ -7,7 +7,7 @@ require_once __DIR__ . '/includes/header.php';
     <section class="relative h-[50vh] min-h-[400px] flex items-center justify-center">
         <!-- Background Image -->
         <div class="absolute inset-0 z-0">
-            <img decoding="async" src="<?php echo url('assets/img/ext/photo-1554224155-8d04cb21cd6c.webp'); ?>"
+            <img width="1600" height="1067" decoding="async" src="<?php echo url('assets/img/ext/photo-1554224155-8d04cb21cd6c.webp'); ?>"
                 alt="Insurance and Rates" class="w-full h-full object-cover">
             <div class="absolute inset-0 bg-brand-purple/50 mix-blend-multiply"></div>
             <div class="absolute inset-0 bg-black/40"></div>

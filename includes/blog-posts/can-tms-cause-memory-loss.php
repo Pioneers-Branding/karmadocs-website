@@ -228,6 +228,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
   "@graph": [
     {
       "@type": "BlogPosting",
+      "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://karmadocs.com/about"},
       "@id": "https://karmadocs.com/can-tms-cause-memory-loss#article",
       "headline": "Can TMS Cause Memory Loss? What Research Shows",
       "description": "Can TMS cause memory loss? Learn what research says about TMS, memory, cognitive effects, and what to expect during treatment at KarmaDocs.",

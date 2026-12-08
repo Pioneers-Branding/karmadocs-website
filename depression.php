@@ -1,5 +1,13 @@
 <?php
 $page_key = 'depression';
+// Visible FAQ on this page, emitted as FAQPage schema by includes/seo-head.php
+$faqs = [
+    ['q' => 'What are the common signs of clinical depression vs. sadness?', 'a' => 'While sadness is a temporary reaction to life events, clinical depression is persistent (lasting more than two weeks) and interferes with daily life. Symptoms often include a "hollow" feeling, changes in sleep or appetite, and loss of interest in hobbies you once loved.'],
+    ['q' => 'How is depression treated in Palm Springs at Karma Doctors?', 'a' => 'We take a personalized, integrative approach. Depending on your needs, your treatment plan might include medication management, psychotherapy (CBT), or advanced interventional treatments like TMS therapy for treatment-resistant depression.'],
+    ['q' => 'Is TMS therapy available for depression in Palm Springs?', 'a' => 'Yes. We specify in FDA-approved TMS (Transcranial Magnetic Stimulation) therapy. This non-invasive treatment is highly effective for patients who haven\'t found relief from traditional antidepressants, stimulating mood-regulating areas of the brain.'],
+    ['q' => 'How long does it take for depression treatment to work?', 'a' => 'Timelines vary for everyone. Some patients feel relief with medication in 2-4 weeks, while therapy provides tools that build over time. Interventional treatments like TMS often show significant results within 4-6 weeks of daily sessions.'],
+    ['q' => 'Do I need a referral to see a depression specialist in California?', 'a' => 'In many cases, you can book directly with us without a referral. We accept many major insurance plans. We recommend contacting our office or using our online booking tool to verify your specific insurance requirements.'],
+];
 require_once __DIR__ . '/includes/header.php';
 ?>
 
@@ -7,7 +15,7 @@ require_once __DIR__ . '/includes/header.php';
 <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
     <!-- Background Image with Overlay -->
     <div class="absolute inset-0 z-0">
-        <img src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>"
+        <img width="1600" height="1067" src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>"
             alt="Hopeful sky looking up" class="w-full h-full object-cover">
         <div
             class="absolute inset-0 bg-gradient-to-r from-brand-purple/95 via-brand-purple/80 to-brand-purple/60 mix-blend-multiply">
@@ -59,7 +67,7 @@ require_once __DIR__ . '/includes/header.php';
                 <div
                     class="absolute -inset-4 bg-gradient-to-br from-brand-orange/20 to-brand-purple/20 rounded-3xl blur-xl overflow-hidden">
                 </div>
-                <img src="<?php echo url('assets/img/ext/photo-1527137342181-19aab11a8ee8.webp'); ?>"
+                <img width="1000" height="667" src="<?php echo url('assets/img/ext/photo-1527137342181-19aab11a8ee8.webp'); ?>"
                     alt="Compassionate support"
                     class="relative rounded-2xl shadow-2xl border-4 border-white w-full object-cover h-[500px] z-10 transform transition-transform hover:scale-[1.01] duration-500">
             </div>
@@ -368,7 +376,7 @@ require_once __DIR__ . '/includes/header.php';
             <div class="group bg-white rounded-[2.5rem] p-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-full flex flex-col"
                 data-aos="fade-up">
                 <div class="relative h-48 overflow-hidden rounded-[2rem] mb-4">
-                    <img src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="Therapy"
+                    <img width="1600" height="1067" loading="lazy" src="<?php echo url('assets/img/ext/photo-1544027993-37dbfe43562a.webp'); ?>" alt="Therapy"
                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
                     <div
@@ -395,7 +403,7 @@ require_once __DIR__ . '/includes/header.php';
             <div class="group bg-white rounded-[2.5rem] p-2 hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 h-full flex flex-col"
                 data-aos="fade-up" data-aos-delay="100">
                 <div class="relative h-48 overflow-hidden rounded-[2rem] mb-4">
-                    <img src="<?php echo url('assets/img/ext/photo-1585435557343-3b092031a831.webp'); ?>" alt="Medication"
+                    <img width="800" height="533" loading="lazy" src="<?php echo url('assets/img/ext/photo-1585435557343-3b092031a831.webp'); ?>" alt="Medication"
                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
                     <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
                     <div

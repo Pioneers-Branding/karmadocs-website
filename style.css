@@ -400,3 +400,21 @@ h6,
   background-image: url("assets/img/textures/cubes.webp");
   background-repeat: repeat;
 }
+
+/* Mobile tap targets: at least 24px tall for footer links and small standalone links */
+@media (max-width: 767px) {
+  footer a {
+    display: inline-block;
+    min-height: 24px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+  }
+  a.inline-flex {
+    min-height: 24px;
+  }
+  .prose a.inline-flex,
+  main a.text-xs {
+    padding-top: 4px;
+    padding-bottom: 4px;
+  }
+}

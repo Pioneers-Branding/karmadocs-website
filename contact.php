@@ -40,7 +40,7 @@ require_once __DIR__ . '/includes/header.php';
         class="lg:w-5/12 relative bg-brand-purple text-white flex flex-col justify-center lg:sticky lg:top-[85px] lg:h-[calc(100vh-85px)] overflow-hidden min-h-[600px] border-r border-white/10">
         <!-- Background Image with Overlay -->
         <div class="absolute inset-0">
-            <img loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1620916566398-39f1143ab7be.webp'); ?>"
+            <img width="1200" height="1800" loading="lazy" decoding="async" src="<?php echo url('assets/img/ext/photo-1620916566398-39f1143ab7be.webp'); ?>"
                 alt="Calming Nature" class="w-full h-full object-cover opacity-20 mix-blend-overlay">
             <div class="absolute inset-0 bg-gradient-to-br from-brand-purple/95 to-brand-dark/95"></div>
         </div>
@@ -274,7 +274,7 @@ $gallery_images = array(
 
     <!-- Stage -->
     <figure class="relative z-10 h-full flex flex-col items-center justify-center px-14 md:px-24 py-16 pointer-events-none">
-        <img id="lb-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Karma Doctors clinic gallery preview"
+        <img loading="lazy" id="lb-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Karma Doctors clinic gallery preview"
             class="max-w-full max-h-[78vh] object-contain rounded-lg shadow-2xl opacity-0 transition-opacity duration-300">
         <figcaption id="lb-caption"
             class="mt-5 text-center text-white font-sans font-medium text-base md:text-lg tracking-wide"></figcaption>

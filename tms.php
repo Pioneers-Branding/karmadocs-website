@@ -1,12 +1,20 @@
 <?php
 $page_key = 'tms';
+// Visible FAQ on this page, emitted as FAQPage schema by includes/seo-head.php
+$faqs = [
+    ['q' => 'Does TMS hurt?', 'a' => 'Most patients report a tapping sensation on the scalp during treatment, which can be annoying but typically not painful. Some may experience mild scalp tenderness or a headache after the first few sessions, but this usually subsides as the course continues. OTC pain relievers can be used if needed.'],
+    ['q' => 'Is TMS covered by insurance?', 'a' => 'Yes, most major insurance plans (including Medicare) cover TMS for patients who have been diagnosed with Major Depressive Disorder and have tried medication without success. Our intake team will handle the pre-authorization process for you.'],
+    ['q' => 'How soon will I see results?', 'a' => 'Response is individual. Some patients report improvements in sleep and energy within the first 2 weeks. Mood improvements typically become noticeable around week 3 or 4. It\'s important to complete the full 6-week course for sustained results.'],
+    ['q' => 'Are there any long-term side effects?', 'a' => 'TMS has been FDA-cleared since 2008 and has a high safety profile. Unlike medications which can have long-term metabolic or systemic effects, TMS has no known long-term negative side effects. It does not affect memory or cognition.'],
+    ['q' => 'What happens when treatment ends?', 'a' => 'Many patients experience long-lasting remission. If symptoms do return months or years later, "maintenance" or "booster" sessions are often effective in restoring wellness quickly.'],
+];
 require_once __DIR__ . '/includes/header.php';
 ?>
 
     <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
         <!-- Background Image with Overlay -->
         <div class="absolute inset-0 z-0">
-            <img decoding="async" src="<?php echo url('assets/img/ext/photo-1559757175-5700dde675bc.webp'); ?>"
+            <img width="1600" height="900" decoding="async" src="<?php echo url('assets/img/ext/photo-1559757175-5700dde675bc.webp'); ?>"
                 alt="TMS Therapy" class="w-full h-full object-cover">
             <div
                 class="absolute inset-0 bg-gradient-to-r from-brand-purple/95 via-brand-purple/80 to-brand-purple/60 mix-blend-multiply">

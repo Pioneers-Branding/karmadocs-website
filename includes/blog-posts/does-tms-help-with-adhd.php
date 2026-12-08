@@ -277,6 +277,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
   "@graph": [
     {
       "@type": "BlogPosting",
+      "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://karmadocs.com/about"},
       "@id": "https://karmadocs.com/does-tms-help-with-adhd#article",
       "headline": "Does TMS Help with ADHD? Benefits Explained",
       "description": "Does TMS help with ADHD? Explore its potential benefits, limitations, and treatment options with Karma Doctors and Associates to understand your options.",

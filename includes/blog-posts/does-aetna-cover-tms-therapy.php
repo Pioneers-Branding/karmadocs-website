@@ -240,6 +240,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
   "@graph": [
     {
       "@type": "BlogPosting",
+      "reviewedBy": {"@type": "Person", "name": "Dr. Keerthy Sunder", "honorificSuffix": "MD", "jobTitle": "Double Board-Certified Psychiatrist", "url": "https://karmadocs.com/about"},
       "@id": "https://karmadocs.com/does-aetna-cover-tms-therapy/#article",
       "isPartOf": {
         "@type": "WebPage",
