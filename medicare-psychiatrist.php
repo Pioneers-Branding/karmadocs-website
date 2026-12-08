@@ -87,7 +87,8 @@ require_once __DIR__ . '/includes/header.php';
             <h2 class="font-sans text-3xl font-bold text-gray-900 mb-6">Medicare Advantage and Supplement Plans</h2>
             <div class="space-y-5 text-gray-700 text-lg leading-relaxed">
                 <p>Medicare Advantage (Part C) plans are run by private insurers. They cover the same basic services as Original Medicare, but each plan sets its own network, referral rules and prior-authorization steps. Some ask for a referral from your primary care provider before you see a specialist.</p>
-                <p>Desert Oasis Healthcare is on our list of accepted plans. If your coverage runs through a medical group or Advantage plan, call us with your card in hand. We will check whether we are in network and whether you need a referral first.</p>
+                <p><a href="/desert-oasis-healthcare-psychiatrist">Desert Oasis Healthcare</a> is on our list of accepted plans. If your coverage runs through a medical group or Advantage plan, call us with your card in hand. We will check whether we are in network and whether you need a referral first.</p>
+                <p>If you have both Medicare and Medi-Cal through IEHP, see our <a href="/iehp-psychiatrist">IEHP psychiatrist page</a>.</p>
                 <p>Medigap plans work differently. They sit on top of Original Medicare and help with your share of costs, so they usually do not change which providers you can see.</p>
             </div>
         </div>
@@ -132,7 +133,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <?php include __DIR__ . '/template-parts/faq-list.php'; ?>
-    <?php $related = [['geriatric-psychiatry', 'Psychiatry for older adults'], ['tms', 'TMS therapy'], ['medication-management', 'Medication management'], ['insurance-rates', 'Insurance we accept']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related = [['geriatric-psychiatry', 'Psychiatry for older adults'], ['tms', 'TMS therapy'], ['medication-management', 'Medication management'], ['insurance-rates', 'Insurance we accept'], ['desert-oasis-healthcare-psychiatrist', 'Desert Oasis Healthcare'], ['iehp-psychiatrist', 'IEHP and Medi-Cal'], ['aetna-psychiatrist', 'Aetna'], ['anthem-blue-cross-psychiatrist', 'Anthem Blue Cross'], ['blue-shield-of-california-psychiatrist', 'Blue Shield of California'], ['cigna-psychiatrist', 'Cigna and Evernorth'], ['tricare-psychiatrist', 'Tricare and TriWest']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php $cta_heading = 'Check Your Medicare Coverage with Our Team'; include __DIR__ . '/template-parts/cta-band.php'; ?>
 </main>
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

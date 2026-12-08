@@ -21,7 +21,7 @@ $page_schema = [[
 ]];
 $faqs = [
     ['q' => 'Do you see older adults?', 'a' => 'Yes. We see adolescents, adults and older adults at our offices in Palm Springs, Rancho Mirage and Twentynine Palms, and by telehealth. Call (951) 297-8375 to set up a first visit.'],
-    ['q' => 'Do you accept Medicare?', 'a' => 'Yes. Medicare is on our list of accepted plans, along with Desert Oasis Healthcare and other insurers. Advantage plans set their own rules, so call with your card and we will check your coverage. See our <a href="/medicare-psychiatrist">Medicare psychiatrist page</a> for details.'],
+    ['q' => 'Do you accept Medicare?', 'a' => 'Yes. Medicare is on our list of accepted plans, along with <a href="/desert-oasis-healthcare-psychiatrist">Desert Oasis Healthcare</a> and other insurers. Advantage plans set their own rules, so call with your card and we will check your coverage. See our <a href="/medicare-psychiatrist">Medicare psychiatrist page</a> for details.'],
     ['q' => 'Is depression a normal part of getting older?', 'a' => 'No. Losses and health changes are common later in life, and sadness after a loss is normal. But depression that lasts, drains energy and interest, or changes sleep and appetite is a medical condition, and it can be treated at any age.'],
     ['q' => 'Can a family member come to the appointment?', 'a' => 'Yes, with the patient\'s permission. A spouse, adult child or caregiver can help share history and keep track of the plan. We will still want some time with the patient on their own.'],
     ['q' => 'Is TMS an option for older adults?', 'a' => 'TMS is FDA-cleared for adults with major depressive disorder, and age alone does not rule it out. Your psychiatrist will review your health, implants and medications to decide whether it is safe and a good fit. Medicare generally covers TMS for depression when medical-necessity criteria are met.'],
@@ -29,6 +29,7 @@ $faqs = [
 ];
 $related = [
     ['medicare-psychiatrist', 'Medicare psychiatrist'],
+    ['desert-oasis-healthcare-psychiatrist', 'Desert Oasis Healthcare psychiatrist'],
     ['depression', 'Depression treatment'],
     ['tms', 'TMS therapy for depression'],
     ['medication-management', 'Medication management'],

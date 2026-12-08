@@ -119,7 +119,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <?php include __DIR__ . '/template-parts/faq-list.php'; ?>
-    <?php $related = [['veterans-mental-health', 'Care for veterans and military families'], ['ptsd', 'PTSD treatment'], ['trauma-therapy', 'Trauma therapy'], ['psychiatrist-near-twentynine-palms', 'Twentynine Palms office']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related = [['veterans-mental-health', 'Care for veterans and military families'], ['ptsd', 'PTSD treatment'], ['trauma-therapy', 'Trauma therapy'], ['psychiatrist-near-twentynine-palms', 'Twentynine Palms office'], ['insurance-rates', 'Insurance we accept'], ['iehp-psychiatrist', 'IEHP and Medi-Cal'], ['medicare-psychiatrist', 'Medicare']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php $cta_heading = 'Get Care Close to Base'; include __DIR__ . '/template-parts/cta-band.php'; ?>
 </main>
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

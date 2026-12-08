@@ -130,6 +130,6 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- Footer -->
-    <?php $related = [['medicare-psychiatrist', 'Psychiatrist that accepts Medicare'], ['tricare-psychiatrist', 'Tricare and TriWest psychiatry'], ['does-medicare-cover-tms-therapy', 'Does Medicare cover TMS?'], ['does-aetna-cover-tms-therapy', 'Does Aetna cover TMS?'], ['does-cigna-cover-tms-therapy', 'Does Cigna cover TMS?'], ['faq', 'Insurance FAQ']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related = [['medicare-psychiatrist', 'Psychiatrist that accepts Medicare'], ['tricare-psychiatrist', 'Tricare and TriWest psychiatry'], ['iehp-psychiatrist', 'IEHP and Medi-Cal psychiatrist'], ['anthem-blue-cross-psychiatrist', 'Anthem Blue Cross psychiatrist'], ['blue-shield-of-california-psychiatrist', 'Blue Shield of California psychiatrist'], ['aetna-psychiatrist', 'Aetna psychiatrist'], ['cigna-psychiatrist', 'Cigna and Evernorth psychiatrist'], ['desert-oasis-healthcare-psychiatrist', 'Desert Oasis Healthcare psychiatrist'], ['does-medicare-cover-tms-therapy', 'Does Medicare cover TMS?'], ['does-aetna-cover-tms-therapy', 'Does Aetna cover TMS?'], ['does-cigna-cover-tms-therapy', 'Does Cigna cover TMS?'], ['faq', 'Insurance FAQ']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php include __DIR__ . '/template-parts/cta-band.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>

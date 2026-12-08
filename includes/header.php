@@ -199,7 +199,7 @@ $is_active = function($key) use ($page_key) {
 
                 <!-- Patient Resources Dropdown -->
                 <div class="group relative py-2">
-                    <button class="<?php echo $is_active(['insurance-rates', 'patient-education', 'blog', 'single-blog', 'medicare-psychiatrist', 'tricare-psychiatrist', 'faq']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
+                    <button class="<?php echo $is_active(['insurance-rates', 'patient-education', 'blog', 'single-blog', 'medicare-psychiatrist', 'tricare-psychiatrist', 'iehp-psychiatrist', 'anthem-blue-cross-psychiatrist', 'blue-shield-of-california-psychiatrist', 'aetna-psychiatrist', 'cigna-psychiatrist', 'desert-oasis-healthcare-psychiatrist', 'faq']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
                         Patient Resources
                         <i class="fas fa-chevron-down text-[10px] text-gray-400 group-hover:text-brand-purple group-hover:rotate-180 transition-transform"></i>
                     </button>
@@ -208,6 +208,12 @@ $is_active = function($key) use ($page_key) {
                             <a href="<?php echo url('insurance-rates'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Insurance & Rates</a>
                             <a href="<?php echo url('medicare-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Medicare Patients</a>
                             <a href="<?php echo url('tricare-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Tricare &amp; TriWest</a>
+                            <a href="<?php echo url('iehp-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">IEHP &amp; Medi-Cal</a>
+                            <a href="<?php echo url('anthem-blue-cross-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Anthem Blue Cross</a>
+                            <a href="<?php echo url('blue-shield-of-california-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Blue Shield of California</a>
+                            <a href="<?php echo url('aetna-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Aetna</a>
+                            <a href="<?php echo url('cigna-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Cigna &amp; Evernorth</a>
+                            <a href="<?php echo url('desert-oasis-healthcare-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Desert Oasis Healthcare</a>
                             <a href="<?php echo url('faq'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">FAQ</a>
                             <a href="<?php echo url('patient-education'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Patient Education</a>
                             <a href="<?php echo url('blog'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Blogs</a>
@@ -303,6 +309,12 @@ $is_active = function($key) use ($page_key) {
                         <a href="<?php echo url('insurance-rates'); ?>" class="block hover:text-brand-purple transition-colors">Insurance & Rates</a>
                         <a href="<?php echo url('medicare-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Medicare Patients</a>
                         <a href="<?php echo url('tricare-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Tricare &amp; TriWest</a>
+                        <a href="<?php echo url('iehp-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">IEHP &amp; Medi-Cal</a>
+                        <a href="<?php echo url('anthem-blue-cross-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Anthem Blue Cross</a>
+                        <a href="<?php echo url('blue-shield-of-california-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Blue Shield of California</a>
+                        <a href="<?php echo url('aetna-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Aetna</a>
+                        <a href="<?php echo url('cigna-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Cigna &amp; Evernorth</a>
+                        <a href="<?php echo url('desert-oasis-healthcare-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Desert Oasis Healthcare</a>
                         <a href="<?php echo url('faq'); ?>" class="block hover:text-brand-purple transition-colors">FAQ</a>
                         <a href="<?php echo url('patient-education'); ?>" class="block hover:text-brand-purple transition-colors">Patient Education</a>
                         <a href="<?php echo url('blog'); ?>" class="block hover:text-brand-purple transition-colors">Blogs</a>
