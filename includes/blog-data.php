@@ -16,6 +16,33 @@ function get_blog_index() {
     }
     $index = [
         // BLOG-SCHEDULER:CARDS
+// data-post-slug="holiday-depression-why-it-hits-and-what-helps"
+        [
+            'id'              => 2321,
+            'slug'            => 'holiday-depression-why-it-hits-and-what-helps',
+            'title'           => 'Holiday Depression: Why It Hits and What Actually Helps',
+            'meta_title'      => 'Holiday Depression: Why It Hits and What Helps',
+            'author'          => 'Karma Doctors Team',
+            'date'            => 'December 10, 2026',
+            'date_iso'        => '2026-12-10',
+            'category'        => 'Depression',
+            'related_heading' => 'Depression Care',
+            'related_slugs'   => [
+                'feeling-weighed-down-by-depression-you-can-feel-better-heres-how',
+                'can-depression-come-back-after-treatment',
+                'treatment-resistant-depression-when-medication-stops-working',
+            ],
+            'image'           => '/assets/blog/depression.webp',
+            'image_alt'       => 'Woman sitting on a couch hugging a pillow during a low mood',
+            'excerpt'         => 'The holidays are sold as the happiest weeks of the year. If that is not how they feel to you, you are in good company.',
+            'meta_desc'       => 'Why depression and anxiety can get worse around the holidays, how to tell the blues from depression, and when to call a psychiatrist in Palm Springs.',
+            'faqs'            => [
+                ['q' => 'How do I know if it is the holiday blues or depression?', 'a' => 'The blues tend to come and go and ease when the season ends. Depression is a low mood or loss of interest that lasts most of the day, nearly every day, for two weeks or longer, and it affects sleep, appetite, energy or concentration. If you are not sure which one you have, an evaluation can sort it out.'],
+                ['q' => 'Can I start treatment during the holidays?', 'a' => 'Yes. Appointments, medication changes and therapy can begin at any time of year. Waiting for January usually just means another month of feeling this way.'],
+                ['q' => 'Is seasonal affective disorder the same thing?', 'a' => 'No. Seasonal affective disorder follows a pattern tied to the time of year, usually winter, and comes back each year. Holiday depression is tied to what the holidays bring up: loss, family tension, money stress, loneliness and broken routines. The two can overlap.'],
+                ['q' => 'What if I feel unsafe or think about hurting myself?', 'a' => 'Call or text 988, the Suicide & Crisis Lifeline, any hour of the day. If you are in immediate danger, call 911. Do not wait for an appointment.'],
+            ],
+        ],
         [
             'id'              => 2320,
             'slug'            => 'tms-denied-by-insurance-what-to-do',
