@@ -224,6 +224,7 @@ require_once __DIR__ . '/config.php';
                 </svg>
             </div>
 
+<div class="tmslist-badge" style="display:flex;justify-content:center;padding:0 0 20px"><a href="https://tmslist.com/clinic/karma-doctors-associates-palm-springs-ca/" title="Karma Doctors &amp; Associates on TMS List" style="display:inline-block;line-height:0"><img src="https://tmslist.com/badge/karma-doctors-associates-palm-springs-ca.svg?theme=dark&amp;layout=pill" width="180" height="40" alt="Karma Doctors &amp; Associates is listed on TMS List" loading="lazy" style="border:0;max-width:100%;height:auto"></a></div>
             <!-- Bottom Bar -->
             <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
                 <p class="text-gray-500 text-xs">
