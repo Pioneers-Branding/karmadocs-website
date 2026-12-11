@@ -263,6 +263,7 @@ require_once __DIR__ . '/config.php';
     });
 </script>
 <script src="<?php echo url('script.js'); ?>?v=20261017" defer></script>
+<script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrvh0025ojgq41oy90zb" data-forms="off" async></script><!-- bp-site-capture -->
 </body>
 
 </html>
