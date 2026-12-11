@@ -23,57 +23,49 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">According to <a href="https://en.wikipedia.org/wiki/Anxiety_disorder" rel="nofollow noopener" target="_blank">Wikipedia&#8217;s article on anxiety disorders</a>, these conditions encompass a wide spectrum — from generalized anxiety disorder to panic disorder and social anxiety — each benefiting from evidence-based treatment approaches.</p>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title></title>
-  <style>
-    .pigmentation-cta-box {
-      background: linear-gradient(to right, #f3e5f5, #ffffff) !important;
-      padding: 45px 25px !important;
-      text-align: center !important;
-      border-radius: 18px !important;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1) !important;
-      max-width: 720px !important;
-      margin: 50px auto !important;
-      font-family: \'Segoe UI\', sans-serif !important;
-    }
+<style>
+  .pigmentation-cta-box {
+    background: linear-gradient(to right, #f3e5f5, #ffffff) !important;
+    padding: 45px 25px !important;
+    text-align: center !important;
+    border-radius: 18px !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1) !important;
+    max-width: 720px !important;
+    margin: 50px auto !important;
+    font-family: \'Segoe UI\', sans-serif !important;
+  }
 
-    .pigmentation-cta-title {
-      font-size: 30px !important;
-      color: #6a1b9a !important;
-      margin-bottom: 18px !important;
-      font-weight: bold !important;
-    }
+  .pigmentation-cta-title {
+    font-size: 30px !important;
+    color: #6a1b9a !important;
+    margin-bottom: 18px !important;
+    font-weight: bold !important;
+  }
 
-    .pigmentation-cta-text {
-      font-size: 19px !important;
-      color: #4a4a4a !important;
-      margin-bottom: 30px !important;
-      line-height: 1.7 !important;
-    }
+  .pigmentation-cta-text {
+    font-size: 19px !important;
+    color: #4a4a4a !important;
+    margin-bottom: 30px !important;
+    line-height: 1.7 !important;
+  }
 
-    .pigmentation-cta-button {
-      background-color: #8e24aa !important;
-      color: #ffffff !important;
-      text-decoration: none !important;
-      padding: 16px 36px !important;
-      border-radius: 8px !important;
-      font-size: 18px !important;
-      font-weight: 600 !important;
-      transition: background 0.3s ease-in-out !important;
-      display: inline-block !important;
-    }
+  .pigmentation-cta-button {
+    background-color: #8e24aa !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    padding: 16px 36px !important;
+    border-radius: 8px !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    transition: background 0.3s ease-in-out !important;
+    display: inline-block !important;
+  }
 
-    .pigmentation-cta-button:hover {
-      background-color: #6a1b9a !important;
-    }
-  </style>
-</head>
-<body>
-
-  <div class="pigmentation-cta-box">
+  .pigmentation-cta-button:hover {
+    background-color: #6a1b9a !important;
+  }
+</style>
+<div class="pigmentation-cta-box">
     <h2 id="how-does-adhd-treatment-work" class="pigmentation-cta-title">How does ADHD Treatment Work?</h2>
     <p class="pigmentation-cta-text">
     “Understanding how ADHD treatment works can help individuals and families take the right steps toward better focus, control, and quality of life.&#8221;
@@ -82,9 +74,6 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
       Book Your Appointment Today
     </a>
   </div>
-
-</body>
-</html>
 
 <p class="wp-block-paragraph">At <strong><a href="/" title="">Karma Doctors &amp; Associates</a></strong>, we provide personalized and evidence-based <strong><a href="/adhd" title="">ADHD Treatment in Palm Springs</a></strong> to help individuals gain control over their symptoms and achieve long-term balance in their lives.</p>
 
@@ -178,58 +167,8 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">When followed consistently, treatment can help individuals lead productive and fulfilling lives with improved focus and self-control.</p>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title></title>
-  <style>
-    .pigmentation-cta-box {
-      background: linear-gradient(to right, #f3e5f5, #ffffff) !important;
-      padding: 45px 25px !important;
-      text-align: center !important;
-      border-radius: 18px !important;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1) !important;
-      max-width: 720px !important;
-      margin: 50px auto !important;
-      font-family: \'Segoe UI\', sans-serif !important;
-    }
-
-    .pigmentation-cta-title {
-      font-size: 30px !important;
-      color: #6a1b9a !important;
-      margin-bottom: 18px !important;
-      font-weight: bold !important;
-    }
-
-    .pigmentation-cta-text {
-      font-size: 19px !important;
-      color: #4a4a4a !important;
-      margin-bottom: 30px !important;
-      line-height: 1.7 !important;
-    }
-
-    .pigmentation-cta-button {
-      background-color: #8e24aa !important;
-      color: #ffffff !important;
-      text-decoration: none !important;
-      padding: 16px 36px !important;
-      border-radius: 8px !important;
-      font-size: 18px !important;
-      font-weight: 600 !important;
-      transition: background 0.3s ease-in-out !important;
-      display: inline-block !important;
-    }
-
-    .pigmentation-cta-button:hover {
-      background-color: #6a1b9a !important;
-    }
-  </style>
-</head>
-<body>
-
-  <div class="pigmentation-cta-box">
-    <h2 id="how-does-adhd-treatment-work" class="pigmentation-cta-title">How does ADHD Treatment Work?</h2>
+<div class="pigmentation-cta-box">
+    <h2 class="pigmentation-cta-title">How does ADHD Treatment Work?</h2>
     <p class="pigmentation-cta-text">
     “Understanding how ADHD treatment works can help individuals and families take the right steps toward better focus, control, and quality of life.&#8221;
     </p>
@@ -237,9 +176,6 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
       Book Your Appointment Today
     </a>
   </div>
-
-</body>
-</html>
 
 <h3 class="wp-block-heading"><strong>Summary</strong></h3>
 
