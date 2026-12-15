@@ -764,6 +764,11 @@ require_once __DIR__ . '/includes/header.php';
 
 
         </div>
+        <div class="mt-8 max-w-3xl mx-auto text-center">
+            <p class="text-sm text-gray-700 bg-white/90 border border-gray-200 rounded-xl px-5 py-3 shadow-sm leading-relaxed">
+                If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please <a href="<?php echo url('contact'); ?>" class="text-brand-purple font-semibold hover:underline">contact our office</a> to discuss our treatment policies and eligibility criteria.
+            </p>
+        </div>
     </div>
 </section>
 

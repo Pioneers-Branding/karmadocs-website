@@ -69,7 +69,7 @@ require_once __DIR__ . '/includes/header.php';
                 <ul class="list-disc pl-6 space-y-2">
                     <li><strong>Your medication history:</strong> each drug, the dose, how long you took it and why it stopped</li>
                     <li><strong>The diagnosis itself:</strong> bipolar depression, for example, often responds poorly to antidepressants alone</li>
-                    <li><strong>Other conditions:</strong> anxiety, PTSD, ADHD, substance use and sleep problems can all keep depression going</li>
+                    <li><strong>Other conditions:</strong> anxiety, PTSD, ADHD and sleep problems can all keep depression going</li>
                     <li><strong>Physical health:</strong> thyroid problems, chronic pain and some medications can drag mood down</li>
                     <li><strong>Life load:</strong> grief, trauma, money and relationship stress, which medication alone will not fix</li>
                 </ul>

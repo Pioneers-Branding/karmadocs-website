@@ -25,7 +25,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">Schizophrenia is a complex mental health condition that affects how a person thinks, feels, and perceives reality. Despite decades of research, there is no single, definitive cause. Instead, schizophrenia develops due to a combination of biological, genetic, and environmental factors.</p>
 
-<p class="wp-block-paragraph"><strong>Looking for care?</strong> Our psychiatrists in Palm Springs, Rancho Mirage and Twentynine Palms offer evaluation and ongoing treatment. See <a href="/schizophrenia">schizophrenia and psychosis treatment at Karma Doctors</a>.</p>
+<p class="wp-block-paragraph"><em>Please note: Karma Doctors &amp; Associates and Karma TMS do not treat schizophrenia or psychotic disorders. If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please contact our office to discuss our treatment policies and eligibility criteria.</em></p>
 
 <p class="wp-block-paragraph">Related resources: learn about <a href="/benefits-of-therapy-for-anxiety-how-professional-support-can-transform-mental-health">therapy benefits for anxiety</a> and discover <a href="/mental-health-palm-springs-ca-karmadocs">KarmaDocs&#8217; mental health services</a> in Palm Springs, California.</p>
 
@@ -163,8 +163,6 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">Schizophrenia is a complex condition shaped by genetics, brain chemistry, development, environment, and stress. Understanding these causes helps reduce stigma and encourages early, informed care.</p>
 
-<h3 class="wp-block-heading"><strong>Get Expert Mental Health Guidance Online</strong></h3>
+<h3 class="wp-block-heading"><strong>Treatment Scope &amp; Next Steps</strong></h3>
 
-<p class="wp-block-paragraph">If you or a loved one is experiencing symptoms that raise concerns about schizophrenia,  early professional support can make a meaningful difference. With <a href="/" title="">Karma Doctors &amp; Associates</a>, you can access confidential, expert mental health care through secure telehealth services.</p>
-
-<p class="wp-block-paragraph"><a href="/contact" title="">Schedule an online consultation today</a> and take the first step toward clarity, support, and personalized care from the comfort of your home.</p>';
+<p class="wp-block-paragraph">While Karma Doctors &amp; Associates and Karma TMS do not treat schizophrenia or psychotic disorders, our team provides outpatient care focused on Major Depressive Disorder (MDD) and select mood and anxiety conditions. If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please <a href="/contact" title="">contact our office</a> to discuss our treatment policies and eligibility criteria.</p>';

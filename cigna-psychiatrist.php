@@ -41,7 +41,7 @@ require_once __DIR__ . '/includes/header.php';
         <div class="container mx-auto px-4 max-w-3xl">
             <h2 class="font-sans text-3xl font-bold text-gray-900 mb-6">Cigna and Evernorth Behavioral Health</h2>
             <div class="space-y-5 text-gray-700 text-lg leading-relaxed">
-                <p>Cigna Healthcare and Evernorth Health Services are both part of The Cigna Group. Evernorth Behavioral Health is the arm that handles mental health and substance use benefits. In practice, that means:</p>
+                <p>Cigna Healthcare and Evernorth Health Services are both part of The Cigna Group. Evernorth Behavioral Health is the arm that handles behavioral health benefits. In practice, that means:</p>
                 <ul class="list-disc pl-6 space-y-2">
                     <li><strong>Many Cigna members</strong> have medical care through Cigna and behavioral health through Evernorth. The behavioral health phone number on your card may connect you to Evernorth.</li>
                     <li><strong>Some employers</strong> use Evernorth for behavioral health even though their medical plan is with another company.</li>
@@ -69,7 +69,7 @@ require_once __DIR__ . '/includes/header.php';
             <h2 class="font-sans text-3xl font-bold text-gray-900 mb-6">A Cigna Therapist and Psychiatric Team Under One Roof</h2>
             <div class="space-y-5 text-gray-700 text-lg leading-relaxed">
                 <p>Our clinicians, led by Dr. Keerthy Sunder, MD, include psychiatrists, psychiatric nurse practitioners, physician associates and licensed marriage and family therapists. You can start with <a href="/therapy">therapy</a>, with a <a href="/psychiatric-evaluation">psychiatric evaluation</a>, or with both.</p>
-                <p>We help people with <a href="/depression">depression</a>, <a href="/anxiety">anxiety</a>, <a href="/ptsd">PTSD</a>, <a href="/bipolar">bipolar disorder</a>, <a href="/adhd">ADHD</a>, <a href="/ocd">OCD</a> and <a href="/schizophrenia">schizophrenia</a>. Therapy options include <a href="/cognitive-behavioral-therapy">CBT</a>, <a href="/trauma-therapy">trauma-focused therapy</a> and DBT skills. <a href="/medication-management">Medication management</a> follows a lowest-effective-dose approach, with regular check-ins while things settle.</p>
+                <p>We help people with <a href="/depression">depression</a>, <a href="/anxiety">anxiety</a>, <a href="/ptsd">PTSD</a>, <a href="/bipolar">bipolar disorder</a>, <a href="/adhd">ADHD</a> and <a href="/ocd">OCD</a>. Therapy options include <a href="/cognitive-behavioral-therapy">CBT</a>, <a href="/trauma-therapy">trauma-focused therapy</a> and DBT skills. <a href="/medication-management">Medication management</a> follows a lowest-effective-dose approach, with regular check-ins while things settle.</p>
                 <p>We see <a href="/adolescent-psychiatry">teens</a> with a parent or guardian involved, adults, and <a href="/geriatric-psychiatry">older adults</a>.</p>
             </div>
         </div>

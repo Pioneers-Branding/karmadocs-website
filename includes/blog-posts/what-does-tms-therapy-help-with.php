@@ -125,27 +125,9 @@ return '<p class="wp-block-paragraph">For many people living with mental health 
 
 <p class="wp-block-paragraph">Because depression and anxiety often occur together, addressing underlying depression can sometimes lead to broader emotional improvements.</p>
 
-<h3 class="wp-block-heading">5. Smoking Addiction</h3>
-
-<p class="wp-block-paragraph">Another FDA-cleared use for TMS therapy is smoking cessation.</p>
-
-<p class="wp-block-paragraph">Nicotine addiction affects millions of Americans and can be incredibly difficult to overcome through willpower alone.</p>
-
-<p class="wp-block-paragraph">TMS targets areas of the brain involved in:</p>
-
-<ul class="wp-block-list">
-<li>Cravings</li>
-
-<li>Reward pathways</li>
-
-<li>Impulse control</li>
-</ul>
-
-<p class="wp-block-paragraph">For individuals who have repeatedly attempted to quit smoking without success, TMS may serve as part of a comprehensive treatment strategy.</p>
-
 <h3 class="wp-block-heading">Key Takeaway</h3>
 
-<p class="wp-block-paragraph">TMS is not limited to depression. It may also help individuals struggling with OCD, smoking addiction, and anxiety symptoms associated with depression.</p>
+<p class="wp-block-paragraph">At Karma Doctors &amp; Associates, TMS therapy is primarily centered on Major Depressive Disorder (MDD), with additional options such as OCD depending on clinical evaluation. If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please <a href="/contact">contact our office</a> to discuss our treatment policies and eligibility criteria.</p>
 
 <h2 class="wp-block-heading">How Does TMS Therapy Help the Brain?</h2>
 

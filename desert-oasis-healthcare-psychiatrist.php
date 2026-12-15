@@ -80,7 +80,7 @@ require_once __DIR__ . '/includes/header.php';
                     <li><a href="/depression">Depression</a>, including depression that has not improved with medication</li>
                     <li><a href="/anxiety">Anxiety</a>, panic and constant worry</li>
                     <li><a href="/ptsd">PTSD</a> and the effects of trauma</li>
-                    <li><a href="/bipolar">Bipolar disorder</a>, <a href="/ocd">OCD</a>, <a href="/adhd">ADHD</a> and <a href="/schizophrenia">schizophrenia</a></li>
+                    <li><a href="/bipolar">Bipolar disorder</a>, <a href="/ocd">OCD</a> and <a href="/adhd">ADHD</a></li>
                 </ul>
                 <p><strong>Older adults.</strong> Depression in later life can look like poor sleep, low energy, pulling away from friends, or trouble with memory and focus. Many older adults also take several medications for other conditions. Our <a href="/geriatric-psychiatry">geriatric psychiatry</a> care reviews everything you take and starts at the lowest effective dose. With your permission, a family member is welcome at visits.</p>
                 <p>Treatment can include <a href="/medication-management">medication management</a>, <a href="/therapy">therapy</a> such as <a href="/cognitive-behavioral-therapy">CBT</a>, or both. We also see <a href="/adolescent-psychiatry">teens</a>.</p>

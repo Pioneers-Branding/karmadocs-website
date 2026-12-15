@@ -1,7 +1,7 @@
 <?php
 $page_key = 'conditions';
 $page_title = 'Conditions We Treat in Palm Springs, CA | Karma Doctors';
-$meta_desc = 'Depression, anxiety, PTSD, ADHD, bipolar disorder, OCD, schizophrenia and more: see every condition our Palm Springs psychiatrists treat. Call (951) 297-8375.';
+$meta_desc = 'Depression, anxiety, PTSD, ADHD, bipolar disorder, OCD and more: see the outpatient conditions our Palm Springs psychiatrists evaluate. Call (951) 297-8375.';
 $breadcrumb_name = 'Conditions We Treat';
 $medical_page = true;
 $faqs = [
@@ -10,7 +10,7 @@ $faqs = [
     ['q' => 'Can I be treated by telehealth?', 'a' => 'Many follow-up visits can be done by secure telehealth. Some medications, such as stimulants, have extra rules and may need an in-person visit first. See <a href="/telehealth-psychiatry">telehealth psychiatry</a>.'],
     ['q' => 'Which offices treat these conditions?', 'a' => 'All of them. We see patients in Palm Springs, Rancho Mirage and Twentynine Palms, and by telehealth across California.'],
 ];
-$page_schema = [json_decode('{"@type": "ItemList", "@id": "https://karmadocs.com/conditions#list", "name": "Conditions We Treat", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://karmadocs.com/depression", "name": "Depression"}, {"@type": "ListItem", "position": 2, "url": "https://karmadocs.com/treatment-resistant-depression", "name": "Treatment-Resistant Depression"}, {"@type": "ListItem", "position": 3, "url": "https://karmadocs.com/anxiety", "name": "Anxiety and Panic"}, {"@type": "ListItem", "position": 4, "url": "https://karmadocs.com/bipolar", "name": "Bipolar Disorder"}, {"@type": "ListItem", "position": 5, "url": "https://karmadocs.com/ocd", "name": "OCD"}, {"@type": "ListItem", "position": 6, "url": "https://karmadocs.com/ptsd", "name": "PTSD and Trauma"}, {"@type": "ListItem", "position": 7, "url": "https://karmadocs.com/adhd", "name": "ADHD"}, {"@type": "ListItem", "position": 8, "url": "https://karmadocs.com/schizophrenia", "name": "Schizophrenia and Psychosis"}, {"@type": "ListItem", "position": 9, "url": "https://karmadocs.com/adolescent-psychiatry", "name": "Teens and Adolescents"}, {"@type": "ListItem", "position": 10, "url": "https://karmadocs.com/geriatric-psychiatry", "name": "Older Adults"}, {"@type": "ListItem", "position": 11, "url": "https://karmadocs.com/veterans-mental-health", "name": "Veterans and Military Families"}]}', true)];
+$page_schema = [json_decode('{"@type": "ItemList", "@id": "https://karmadocs.com/conditions#list", "name": "Conditions We Treat", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://karmadocs.com/depression", "name": "Depression"}, {"@type": "ListItem", "position": 2, "url": "https://karmadocs.com/treatment-resistant-depression", "name": "Treatment-Resistant Depression"}, {"@type": "ListItem", "position": 3, "url": "https://karmadocs.com/anxiety", "name": "Anxiety and Panic"}, {"@type": "ListItem", "position": 4, "url": "https://karmadocs.com/bipolar", "name": "Bipolar Disorder"}, {"@type": "ListItem", "position": 5, "url": "https://karmadocs.com/ocd", "name": "OCD"}, {"@type": "ListItem", "position": 6, "url": "https://karmadocs.com/ptsd", "name": "PTSD and Trauma"}, {"@type": "ListItem", "position": 7, "url": "https://karmadocs.com/adhd", "name": "ADHD"}, {"@type": "ListItem", "position": 8, "url": "https://karmadocs.com/adolescent-psychiatry", "name": "Teens and Adolescents"}, {"@type": "ListItem", "position": 9, "url": "https://karmadocs.com/geriatric-psychiatry", "name": "Older Adults"}, {"@type": "ListItem", "position": 10, "url": "https://karmadocs.com/veterans-mental-health", "name": "Veterans and Military Families"}]}', true)];
 require_once __DIR__ . '/includes/header.php';
 ?>
 <main id="main">
@@ -61,16 +61,16 @@ require_once __DIR__ . '/includes/header.php';
 
     <section class="py-16 bg-gray-50">
         <div class="container mx-auto px-4 max-w-5xl">
-            <h2 class="font-sans text-3xl font-bold text-gray-900 mb-4">Attention, Thought and Other Conditions</h2>
-            <p class="text-gray-700 text-lg leading-relaxed mb-8">Some conditions need a longer evaluation and close follow-up. Our team takes time to get the diagnosis right before starting treatment.</p>
+            <h2 class="font-sans text-3xl font-bold text-gray-900 mb-4">Attention &amp; Treatment Eligibility</h2>
+            <p class="text-gray-700 text-lg leading-relaxed mb-8">Some conditions need a thorough evaluation and close follow-up. Note that Karma Doctors &amp; Karma TMS focus primarily on Major Depressive Disorder (MDD) and select outpatient conditions, and do not treat schizophrenia, psychotic disorders, or substance use disorders (SUD).</p>
             <div class="grid md:grid-cols-2 gap-6">
                 <a href="<?php echo url('adhd'); ?>" class="block bg-white rounded-2xl p-6 border border-gray-100 hover:border-brand-purple transition-colors">
                     <h3 class="font-sans text-xl font-bold text-gray-900 mb-3"><i class="fas fa-bolt text-brand-purple mr-2"></i>ADHD</h3>
                     <p class="text-gray-700 leading-relaxed">Focus, restlessness and follow-through problems in teens and adults. Careful diagnosis, stimulant and non-stimulant options.</p>
                 </a>
-                <a href="<?php echo url('schizophrenia'); ?>" class="block bg-white rounded-2xl p-6 border border-gray-100 hover:border-brand-purple transition-colors">
-                    <h3 class="font-sans text-xl font-bold text-gray-900 mb-3"><i class="fas fa-brain text-brand-purple mr-2"></i>Schizophrenia and Psychosis</h3>
-                    <p class="text-gray-700 leading-relaxed">Hallucinations, delusions or confused thinking. Evaluation, antipsychotic medication management and family support.</p>
+                <a href="<?php echo url('contact'); ?>" class="block bg-white rounded-2xl p-6 border border-brand-purple/20 hover:border-brand-purple transition-colors">
+                    <h3 class="font-sans text-xl font-bold text-gray-900 mb-3"><i class="fas fa-info-circle text-brand-purple mr-2"></i>Treatment Policies &amp; Eligibility</h3>
+                    <p class="text-gray-700 leading-relaxed">If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please contact our office to discuss our treatment policies and eligibility criteria.</p>
                 </a>
             </div>
         </div>

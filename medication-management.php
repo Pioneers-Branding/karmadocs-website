@@ -581,6 +581,9 @@ require_once __DIR__ . '/includes/header.php';
                     Call (951) 297 8375
                 </a>
             </div>
+            <p class="text-sm text-gray-200 bg-white/10 border border-white/15 rounded-xl px-5 py-3 mt-8 max-w-2xl mx-auto leading-relaxed">
+                If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please contact our office to discuss our treatment policies and eligibility criteria.
+            </p>
         </div>
     </section>
 

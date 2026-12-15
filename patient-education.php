@@ -147,23 +147,6 @@ require_once __DIR__ . '/includes/header.php';
                     </ul>
                 </div>
 
-                <!-- Category Card: Addiction -->
-                <div class="bg-gray-50 p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-all">
-                    <h3 class="text-lg font-bold text-brand-purple mb-4 border-b border-gray-200 pb-2">Addiction &
-                        Recovery</h3>
-                    <ul class="space-y-2 text-sm text-gray-600 link-list max-h-48 overflow-y-auto pr-2">
-                        <li><a href="https://www.aa.org/" target="_blank"
-                                class="hover:text-brand-orange transition-colors">Alcoholics Anonymous</a></li>
-                        <li><a href="https://netaddiction.com/" target="_blank"
-                                class="hover:text-brand-orange transition-colors">Center for Online Addiction</a></li>
-                        <li><a href="https://www.well.com/user/woa/" target="_blank"
-                                class="hover:text-brand-orange transition-colors">Web of Addictions</a></li>
-                        <li><a href="https://www.graniterecoverycenters.com/resources/ocd-and-addiction/"
-                                target="_blank" class="hover:text-brand-orange transition-colors">OCD and Addiction</a>
-                        </li>
-                    </ul>
-                </div>
-
                 <!-- Category Card: Physical Health & Others -->
                 <div class="bg-gray-50 p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-all">
                     <h3 class="text-lg font-bold text-brand-purple mb-4 border-b border-gray-200 pb-2">Physical Health &

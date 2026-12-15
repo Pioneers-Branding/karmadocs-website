@@ -120,8 +120,6 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <li><strong>Mood Disorder Support:</strong> Comprehensive treatment for depression, bipolar disorder, and anxiety.</li>
 
-<li><strong>Addiction and Dual Diagnosis Care:</strong> Address both substance use and underlying psychological conditions.</li>
-
 <li><strong>Mindfulness-Based Stress Reduction:</strong> Learn effective coping strategies to manage daily challenges.</li>
 </ul>
 

@@ -94,7 +94,7 @@ require_once __DIR__ . '/includes/header.php';
                     <li><strong>Transition stress:</strong> leaving the service, finding work, and losing the structure and team you had.</li>
                     <li><strong>Strain at home:</strong> deployments and moves wear on spouses and kids as well. Family members can be seen too.</li>
                 </ul>
-                <p>Many people deal with more than one of these at once, along with alcohol or other substance use. Tell us everything you are dealing with. It helps us build the right plan.</p>
+                <p>Many people deal with more than one of these at once. Tell us everything you are dealing with so we can build the right plan and confirm eligibility.</p>
             </div>
         </div>
     </section>

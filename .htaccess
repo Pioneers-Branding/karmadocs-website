@@ -77,7 +77,8 @@
     # Service hub, and services with no dedicated page on the new site
     RewriteRule ^services?/?$ /treatments [R=301,L]
     RewriteRule ^services?/mood-disorders/?$ /bipolar [R=301,L]
-    RewriteRule ^services?/schizophrenia/?$ /schizophrenia [R=301,L]
+    RewriteRule ^services?/schizophrenia/?$ /conditions [R=301,L]
+    RewriteRule ^schizophrenia/?$ /conditions [R=301,L]
 
     # Articles whose slug changed during the migration
     RewriteRule ^is-anxiety-a-disability/?$ /is-anxiety-a-disability-the-legal-and-medical-truth [R=301,L]

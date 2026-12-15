@@ -81,7 +81,7 @@ require_once __DIR__ . '/includes/header.php';
                         <p>Our licensed marriage and family therapists offer talk therapy such as <a href="/cognitive-behavioral-therapy">CBT</a>, <a href="/trauma-therapy">trauma-focused therapy</a> and DBT skills. See <a href="/therapy">therapy and counseling</a>.</p>
                     </div>
                 </div>
-                <p>Many people do best with both, and having them in one practice makes it easier to share notes and stay on the same page. We treat <a href="/depression">depression</a>, <a href="/anxiety">anxiety</a>, <a href="/ptsd">PTSD</a>, <a href="/bipolar">bipolar disorder</a>, <a href="/adhd">ADHD</a>, <a href="/ocd">OCD</a> and <a href="/schizophrenia">schizophrenia</a>, in <a href="/adolescent-psychiatry">teens</a>, adults and <a href="/geriatric-psychiatry">older adults</a>.</p>
+                <p>Many people do best with both, and having them in one practice makes it easier to share notes and stay on the same page. We treat <a href="/depression">depression</a>, <a href="/anxiety">anxiety</a>, <a href="/ptsd">PTSD</a>, <a href="/bipolar">bipolar disorder</a>, <a href="/adhd">ADHD</a> and <a href="/ocd">OCD</a>, in <a href="/adolescent-psychiatry">teens</a>, adults and <a href="/geriatric-psychiatry">older adults</a>.</p>
             </div>
         </div>
     </section>

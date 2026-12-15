@@ -77,7 +77,7 @@ require_once __DIR__ . '/includes/header.php';
                     <li><a href="/ptsd">PTSD</a> and the effects of trauma</li>
                     <li><a href="/bipolar">Bipolar disorder</a> and other mood problems</li>
                     <li><a href="/adhd">ADHD</a> in teens and adults</li>
-                    <li><a href="/ocd">OCD</a> and <a href="/schizophrenia">schizophrenia</a></li>
+                    <li><a href="/ocd">OCD</a></li>
                 </ul>
                 <p>For many people, the best plan is a mix of <a href="/medication-management">medication management</a> and <a href="/therapy">therapy</a>. Our therapy team includes licensed marriage and family therapists who use <a href="/cognitive-behavioral-therapy">cognitive behavioral therapy</a>, <a href="/trauma-therapy">trauma-focused therapy</a> and DBT skills. If you mainly want a therapist, say so when you call, and ask which therapists can see you under your IEHP benefits.</p>
                 <p>We also care for <a href="/adolescent-psychiatry">teens</a> with a parent or guardian involved, and for <a href="/geriatric-psychiatry">older adults</a>, who often juggle several medications from different doctors.</p>

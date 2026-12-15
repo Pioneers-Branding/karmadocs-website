@@ -49,7 +49,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<span style="font-weight: 400;">Opioid use disorder is tragic to watch your loved one go through or endure yourself. The team at </span><a href="https://karmatms.com/" target="_blank" rel="noopener"><span style="font-weight: 400;">KarmaTMS</span></a><span style="font-weight: 400;"> wants you to know that if you’re struggling with opioid addiction, </span><i><span style="font-weight: 400;">we’re here for you.</span></i><span style="font-weight: 400;"> We’re an integrative psychiatric treatment center focused on helping people with treatment-resistant mental illnesses get the help they deserve. </span>
+<span style="font-weight: 400;">Opioid use disorder is tragic to watch your loved one go through or endure yourself. <em>Please note: Karma Doctors &amp; Associates and Karma TMS do not treat Substance Use Disorders (SUD) or Opioid Use Disorder (OUD).</em> If you or a loved one needs immediate help for substance use, contact the SAMHSA National Helpline at 1-800-662-4357. If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please contact our office to discuss our treatment policies and eligibility criteria.</span>
 
 &nbsp;
 
@@ -147,16 +147,12 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 &nbsp;
 
 <span style="font-weight: 400;">TMS therapy could help with symptoms of drug cravings and help bring down drug use in people with OUD.</span><span style="font-weight: 400;">5</span><span style="font-weight: 400;"> In treatment-resistant depression, </span><a href="/blog"><span style="font-weight: 400;">TMS therapy</span></a><span style="font-weight: 400;"> is thought to help by stimulating the brain to create new neural pathways. These pathways make way for new, healthier thought patterns. </span><b>TMS may help with OUD through this same mechanism — helping people create new thought patterns rather than going down the pattern of cravings.</b><span style="font-weight: 400;"> </span>
-<h2 id="tms-for-opioid-use-disorder-next-steps"><span style="font-weight: 400;">TMS for Opioid Use Disorder: Next Steps</span></h2>
-<span style="font-weight: 400;">The team at </span><a href="https://karmatms.com/" target="_blank" rel="noopener"><span style="font-weight: 400;">KarmaTMS</span></a><span style="font-weight: 400;"> helps people with mental illnesses experience a better life with TMS therapy. If you or your family is struggling with opioid dependency or another addiction, the root of the problem may be mental illness. Integrative psychiatry and TMS therapy can help. </span><b>Depression, trauma-related illnesses, and anxiety can all be linked with substance dependency. </b>
+<h2 id="tms-for-opioid-use-disorder-next-steps"><span style="font-weight: 400;">Treatment Scope &amp; Support Resources</span></h2>
+<span style="font-weight: 400;">Please note that Karma Doctors &amp; Associates and Karma TMS do not provide treatment for Substance Use Disorders (SUD) or Opioid Use Disorder (OUD). If you or someone you care about is struggling with opioid dependency, please contact the Substance Abuse and Mental Health Services Administration (SAMHSA) National Helpline at <strong>1-800-662-4357</strong> for specialized care referrals.</span>
 
 &nbsp;
 
-<span style="font-weight: 400;">If you’re looking for </span><a href="/blog"><span style="font-weight: 400;">support</span></a><span style="font-weight: 400;"> or help with mental illness, call our office. We can offer helpful direction for your next treatment steps. Our team of compassionate clinicians views substance dependency from a non-judgemental perspective, and we believe in every person’s ability to heal themselves. OUD isn’t a life sentence. A better life is possible. </span>
-
-&nbsp;
-
-<span style="font-weight: 400;">To speak with one of our representatives, call our office at 951-395-2321. </span>
+<span style="font-weight: 400;">Our practice focuses on Major Depressive Disorder (MDD) and select outpatient psychiatric conditions. If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please <a href="/contact">contact our office</a> to discuss our treatment policies and eligibility criteria.</span>
 <h2 id=""></h2>
 <h5>Resources:</h5>
 <span style="font-weight: 400;"> Azadfard M, Huecker MR, Leaming JM. Opioid Addiction. [Updated 2022 Sep 9]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2022 Jan-. Available from: </span><a href="https://www.ncbi.nlm.nih.gov/books/NBK448203/" target="_blank" rel="noopener"><span style="font-weight: 400;">https://www.ncbi.nlm.nih.gov/books/NBK448203/</span></a>

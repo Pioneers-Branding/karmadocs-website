@@ -40,7 +40,6 @@ $static_pages = [
     ['path' => '/desert-oasis-healthcare-psychiatrist', 'changefreq' => 'monthly', 'priority' => '0.8'],
     ['path' => '/conditions', 'changefreq' => 'monthly', 'priority' => '0.9'],
     ['path' => '/treatments', 'changefreq' => 'monthly', 'priority' => '0.9'],
-    ['path' => '/schizophrenia', 'changefreq' => 'monthly', 'priority' => '0.8'],
     ['path' => '/treatment-resistant-depression', 'changefreq' => 'monthly', 'priority' => '0.9'],
     ['path' => '/tms-for-anxiety', 'changefreq' => 'monthly', 'priority' => '0.8'],
     ['path' => '/pharmacogenomic-testing', 'changefreq' => 'monthly', 'priority' => '0.8'],

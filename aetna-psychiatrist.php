@@ -85,7 +85,7 @@ require_once __DIR__ . '/includes/header.php';
                     <li><a href="/anxiety">Anxiety</a>, worry and panic attacks</li>
                     <li><a href="/ptsd">PTSD</a> and trauma, with <a href="/trauma-therapy">trauma-focused therapy</a></li>
                     <li><a href="/adhd">ADHD</a> in teens and adults</li>
-                    <li><a href="/bipolar">Bipolar disorder</a>, <a href="/ocd">OCD</a> and <a href="/schizophrenia">schizophrenia</a></li>
+                    <li><a href="/bipolar">Bipolar disorder</a> and <a href="/ocd">OCD</a></li>
                 </ul>
                 <p>If you have tried several medications without much luck, your clinician may suggest <a href="/pharmacogenomic-testing">pharmacogenomic testing</a>, an optional genetic test that shows how your body processes certain drugs.</p>
             </div>

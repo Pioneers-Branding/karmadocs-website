@@ -18,6 +18,9 @@ $cta_t = isset($cta_text) ? $cta_text : 'Call our Palm Springs team or send a re
                 Request an Appointment
             </a>
         </div>
-        <p class="text-sm text-purple-200 mt-6">Mon - Fri, 9:00 AM - 5:00 PM. If you are in crisis, call or text 988, or call 911.</p>
+        <p class="text-sm text-purple-100/95 bg-white/10 border border-white/20 rounded-xl px-4 py-3 mt-6 max-w-2xl mx-auto leading-relaxed">
+            If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please contact our office to discuss our treatment policies and eligibility criteria.
+        </p>
+        <p class="text-sm text-purple-200 mt-4">Mon - Fri, 9:00 AM - 5:00 PM. If you are in crisis, call or text 988, or call 911.</p>
     </div>
 </section>

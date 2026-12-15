@@ -36,6 +36,9 @@ require_once __DIR__ . '/includes/header.php';
         <p class="mt-6 px-4 py-3 text-sm leading-relaxed text-white/80 bg-white/5 border border-white/15 rounded-xl text-left">
             <strong class="text-white">Disclaimer:</strong> This questionnaire is for preliminary screening only. It does not provide a diagnosis or confirm eligibility for TMS treatment. A qualified healthcare professional will review your medical history and determine whether TMS is appropriate for you.
         </p>
+        <p class="mt-3 px-4 py-3 text-sm leading-relaxed text-white/90 bg-white/10 border border-white/20 rounded-xl text-left">
+            If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please <a href="<?php echo url('contact'); ?>" class="underline font-semibold text-brand-orange hover:text-white">contact our office</a> to discuss our treatment policies and eligibility criteria.
+        </p>
 
         <p class="text-center text-white/40 text-xs mt-6 tracking-wide">
             <i class="fas fa-lock mr-1"></i> Your information is private and protected under HIPAA guidelines.

@@ -156,7 +156,6 @@ require_once __DIR__ . '/config.php';
                         <li><a href="<?php echo url('adhd'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">ADHD</a></li>
                         <li><a href="<?php echo url('bipolar'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Bipolar Disorder</a></li>
                         <li><a href="<?php echo url('ocd'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">OCD</a></li>
-                        <li><a href="<?php echo url('schizophrenia'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Schizophrenia</a></li>
                         <li><a href="<?php echo url('treatment-resistant-depression'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">Treatment-Resistant Depression</a></li>
                         <li><a href="<?php echo url('conditions'); ?>" class="text-gray-400 text-sm hover:text-white transition-colors">All Conditions</a></li>
                     </ul>
