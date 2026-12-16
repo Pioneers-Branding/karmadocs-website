@@ -37,6 +37,20 @@ $faqs = [
 
 $e = function ($s) { return htmlspecialchars((string) $s, ENT_QUOTES, 'UTF-8'); };
 
+// A call to action: the booking button (scrolls to the form), with the
+// phone number as a quiet secondary text link.
+$cta_row = function ($book_label, $note = '', $align = 'center') use ($e, $phone_href, $phone_display) {
+    ob_start(); ?>
+    <div class="mh-cta-row mh-cta-<?php echo $e($align); ?>">
+        <div class="mh-cta-btns">
+            <a class="mh-btn mh-btn-primary" href="#book"><?php echo $e($book_label); ?>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.4 1.4 5.6 5.6H4v2h12.2l-5.6 5.6L12 20l8-8z"/></svg></a>
+        </div>
+        <p class="mh-cta-note"><?php if ($note): ?><?php echo $note; ?> &middot; <?php endif; ?>Prefer to talk? <a href="<?php echo $phone_href; ?>" data-mh-call>Call <?php echo $phone_display; ?></a></p>
+    </div>
+    <?php return ob_get_clean();
+};
+
 /**
  * One appointment form. Field names and labels are chosen so site-capture.js
  * maps them: name, tel, email, "concern" -> service, "location" -> city;
@@ -266,8 +280,8 @@ $render_form = function ($id, $heading, $button) use ($e) {
         .mh-logo img { height: 44px; width: auto; }
         .mh-header-cta { display: flex; align-items: center; gap: 10px; }
         .mh-header-phone { display: flex; flex-direction: column; text-align: right; text-decoration: none; line-height: 1.25; }
-        .mh-header-phone small { font-size: 11px; color: var(--mh-muted); text-transform: uppercase; letter-spacing: .08em; font-weight: 600; }
-        .mh-header-phone span { font-family: 'Montserrat', sans-serif; font-weight: 800; color: var(--mh-purple); font-size: 18px; }
+        .mh-header-phone small { font-size: 11px; color: var(--mh-muted); }
+        .mh-header-phone span { font-weight: 600; color: var(--mh-muted); font-size: 14px; }
         .mh-header .mh-btn { padding: 11px 20px; font-size: 14px; }
 
         /* Hero */
@@ -307,7 +321,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
         .mh-fine { display: flex; gap: 8px; align-items: flex-start; font-size: 12px; color: var(--mh-muted); margin-top: 14px; line-height: 1.5; }
         .mh-fine svg { width: 14px; height: 14px; fill: var(--mh-muted); flex-shrink: 0; margin-top: 2px; }
         .mh-card-call { text-align: center; font-size: 14px; color: var(--mh-muted); margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--mh-line); }
-        .mh-card-call a { font-weight: 800; color: var(--mh-purple); text-decoration: none; font-family: 'Montserrat', sans-serif; }
+        .mh-card-call a { font-weight: 600; color: var(--mh-muted); }
 
         /* Trust stats */
         .mh-stats { background: #fff; border-bottom: 1px solid var(--mh-line); }
@@ -409,6 +423,28 @@ $render_form = function ($id, $heading, $button) use ($e) {
         .mh-policy { margin-top: 26px; padding: 14px 16px; border-radius: 12px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); font-size: 14px; color: #eadcf3; }
         .mh-policy a { color: #ffc77a; font-weight: 700; }
 
+        /* Inline calls to action */
+        .mh-cta-row { margin-top: 36px; }
+        .mh-cta-center { text-align: center; }
+        .mh-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+        .mh-cta-center .mh-cta-btns { justify-content: center; }
+        .mh-cta-note { font-size: 13px; color: var(--mh-muted); margin-top: 12px; }
+        .mh-cta-note a { color: var(--mh-muted); font-weight: 600; }
+        .mh-call-link { margin-top: 14px; font-size: 14px; color: #d9c8e6; }
+        .mh-call-link a { color: #fff; font-weight: 600; }
+        .mh-band { background: linear-gradient(90deg, var(--mh-orange) 0%, #f7a33b 100%); color: #fff; }
+        .mh-band .mh-wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 30px; padding-bottom: 30px; flex-wrap: wrap; }
+        .mh-band h2 { color: #fff; font-size: clamp(20px, 2.4vw, 26px); font-weight: 800; }
+        .mh-band p { color: #fff7ed; margin-top: 6px; font-size: 15px; }
+        .mh-band .mh-cta-btns .mh-btn-light { background: #fff; color: var(--mh-purple-dark); box-shadow: 0 8px 20px rgba(124, 45, 18, .25); }
+        .mh-band .mh-cta-btns .mh-btn-light:hover { background: var(--mh-purple-dark); color: #fff; }
+        .mh-band .mh-btn-ghost { border-color: rgba(255,255,255,.8); }
+        .mh-band .mh-btn-ghost:hover { color: var(--mh-orange-dark); }
+        .mh-faq-cta { max-width: 860px; margin: 28px auto 0; padding: 22px 24px; border-radius: 16px; background: var(--mh-purple-tint); display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+        .mh-faq-cta h3 { font-size: 18px; font-weight: 800; }
+        .mh-faq-cta p { font-size: 14px; color: var(--mh-muted); margin-top: 4px; }
+        .mh-faq-cta .mh-cta-row { margin-top: 0; }
+
         /* Footer */
         .mh-footer { background: #160a1d; color: #b7abc0; font-size: 13px; padding: 30px 0 100px; }
         .mh-footer .mh-wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 24px; align-items: center; }
@@ -420,6 +456,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
         /* Mobile sticky bar */
         .mh-sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: none; gap: 10px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--mh-line); box-shadow: 0 -8px 24px rgba(42,19,54,.12); }
         .mh-sticky .mh-btn { flex: 1; padding: 13px 12px; font-size: 15px; }
+        .mh-sticky .mh-sticky-call { flex: 0 0 50px; padding: 0; }
 
         @media (max-width: 1024px) {
             .mh-hero .mh-wrap, .mh-final .mh-wrap, .mh-split { grid-template-columns: 1fr; gap: 36px; }
@@ -450,6 +487,9 @@ $render_form = function ($id, $heading, $button) use ($e) {
             .mh-video { flex: 0 0 72%; scroll-snap-align: center; }
             .mh-review { padding: 22px; }
             .mh-sticky { display: flex; }
+            .mh-cta-btns { flex-direction: column; }
+            .mh-cta-btns .mh-btn { width: 100%; }
+            .mh-band .mh-wrap { flex-direction: column; align-items: stretch; text-align: center; }
         }
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
@@ -476,7 +516,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
             </a>
             <div class="mh-header-cta">
                 <a class="mh-header-phone" href="<?php echo $phone_href; ?>" data-mh-call>
-                    <small>Call to book</small>
+                    <small>Or call</small>
                     <span><?php echo $phone_display; ?></span>
                 </a>
                 <a class="mh-btn mh-btn-primary" href="#book">Book<span class="mh-hide-sm"> an appointment</span></a>
@@ -499,11 +539,9 @@ $render_form = function ($id, $heading, $button) use ($e) {
                         <li><span class="mh-tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span><span>Office visits or secure video visits anywhere in California</span></li>
                     </ul>
                     <div class="mh-hero-actions">
-                        <a class="mh-btn mh-btn-ghost" href="<?php echo $phone_href; ?>" data-mh-call>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
-                            Call <?php echo $phone_display; ?>
-                        </a>
+                        <a class="mh-btn mh-btn-primary" href="#book">Request my appointment</a>
                     </div>
+                    <p class="mh-call-link">or call <a href="<?php echo $phone_href; ?>" data-mh-call><?php echo $phone_display; ?></a></p>
                     <div class="mh-hero-rating">
                         <div class="mh-avatars" aria-hidden="true">
                             <img src="<?php echo url('assets/cloudinary/4990c7a6-07b7-48c2-9a5f-cd188d2ad944.webp'); ?>" width="40" height="40" alt="">
@@ -562,6 +600,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
                     <h2 class="mh-h2">Signs of depression that deserve a closer look</h2>
                     <p class="mh-lead">Depression is a medical condition, not a weakness. It can show up as sadness, but also as exhaustion, irritability, poor sleep or a sense that nothing matters. If several of these have lasted two weeks or more, it&rsquo;s worth talking to a psychiatrist.</p>
                     <div class="mh-callout"><strong>Already tried antidepressants?</strong> Many people need more than one approach. A full evaluation can look at what has and hasn&rsquo;t worked, and whether options like TMS make sense for you.</div>
+                    <?php echo $cta_row('Book a depression evaluation', '', 'left'); ?>
                     <p class="mh-crisis"><strong>In crisis or thinking about suicide?</strong> Call or text <a href="tel:988">988</a> (Suicide &amp; Crisis Lifeline) or call 911. We are not an emergency service.</p>
                 </div>
                 <ul class="mh-checklist">
@@ -612,6 +651,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
                     <cite>Christina <span>&middot; Karma patient</span></cite>
                 </div>
                 <p class="mh-disclaim">Individual experiences vary. Testimonials reflect each patient&rsquo;s own experience and are not a guarantee of results.</p>
+                <?php echo $cta_row('Start your own care journey', 'Priority appointments &middot; In person or by video'); ?>
             </div>
         </section>
 
@@ -649,6 +689,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
                         <span class="mh-tag">Often covered, incl. Medicare</span>
                     </article>
                 </div>
+                <?php echo $cta_row('Find the right treatment for me', 'Not sure which option fits? Your first visit is where we work that out together.'); ?>
             </div>
         </section>
 
@@ -707,6 +748,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
                         <p>Meet your clinician, agree on a plan together, and get regular follow-ups as you go.</p>
                     </div>
                 </div>
+                <?php echo $cta_row('Start step one now', 'It takes about a minute.'); ?>
             </div>
         </section>
 
@@ -737,6 +779,20 @@ $render_form = function ($id, $heading, $button) use ($e) {
                         </div>
                     </article>
                     <?php endforeach; ?>
+                </div>
+                <?php echo $cta_row('Book with our team'); ?>
+            </div>
+        </section>
+
+        <!-- INSURANCE CHECK BAND -->
+        <section class="mh-band" aria-label="Insurance check">
+            <div class="mh-wrap">
+                <div>
+                    <h2>Not sure your insurance covers it?</h2>
+                    <p>Send your details and our intake team will check your mental health benefits for you, before your first visit.</p>
+                </div>
+                <div class="mh-cta-btns">
+                    <a class="mh-btn mh-btn-light" href="#book">Check my coverage</a>
                 </div>
             </div>
         </section>
@@ -769,6 +825,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
                         <a href="#book">Request a video visit</a>
                     </div>
                 </div>
+                <?php echo $cta_row('Book at the office nearest you'); ?>
                 <p class="mh-hours">Open Monday to Friday, 9:00 AM &ndash; 5:00 PM &middot; Call <a href="<?php echo $phone_href; ?>" data-mh-call><?php echo $phone_display; ?></a></p>
             </div>
         </section>
@@ -788,6 +845,13 @@ $render_form = function ($id, $heading, $button) use ($e) {
                     </details>
                     <?php endforeach; ?>
                 </div>
+                <div class="mh-faq-cta">
+                    <div>
+                        <h3>Still have questions?</h3>
+                        <p>Talk to our intake team. Monday to Friday, 9:00 AM &ndash; 5:00 PM.</p>
+                    </div>
+                    <?php echo $cta_row('Request a call back', '', 'left'); ?>
+                </div>
             </div>
         </section>
 
@@ -798,12 +862,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
                     <span class="mh-eyebrow" style="color:#ffc77a">Take the first step today</span>
                     <h2 class="mh-h2">You&rsquo;ve carried this long enough. Let&rsquo;s talk.</h2>
                     <p class="mh-lead">Send a request and our team will call you to check your insurance and book a priority appointment, in person or by video.</p>
-                    <div class="mh-hero-actions">
-                        <a class="mh-btn mh-btn-ghost" href="<?php echo $phone_href; ?>" data-mh-call>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
-                            Call <?php echo $phone_display; ?>
-                        </a>
-                    </div>
+                    <p class="mh-call-link">Fill in the form, or call <a href="<?php echo $phone_href; ?>" data-mh-call><?php echo $phone_display; ?></a> if you prefer.</p>
                     <p class="mh-policy">If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please <a href="<?php echo url('contact'); ?>">contact our office</a> to discuss our treatment policies and eligibility criteria.</p>
                 </div>
                 <div class="mh-card">
@@ -827,8 +886,8 @@ $render_form = function ($id, $heading, $button) use ($e) {
     </footer>
 
     <div class="mh-sticky" aria-label="Quick actions">
-        <a class="mh-btn mh-btn-outline" href="<?php echo $phone_href; ?>" data-mh-call>Call now</a>
-        <a class="mh-btn mh-btn-primary" href="#book">Book appointment</a>
+        <a class="mh-btn mh-btn-primary" href="#book">Book my appointment</a>
+        <a class="mh-btn mh-btn-outline mh-sticky-call" href="<?php echo $phone_href; ?>" data-mh-call aria-label="Call <?php echo $phone_display; ?>"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
     </div>
 
     <script>
