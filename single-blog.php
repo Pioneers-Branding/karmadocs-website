@@ -132,6 +132,9 @@ if (empty($faqs) && strpos($post['content'], '"FAQPage"') === false) {
         ];
     }
 }
+if (!empty($post['review_pending'])) {
+    unset($page_schema[0]['reviewedBy']);
+}
 $kd_updated = date('M j, Y', strtotime(!empty($post['modified_iso']) ? $post['modified_iso'] : $post['date_iso']));
 
 require_once __DIR__ . '/includes/header.php';
@@ -163,8 +166,10 @@ require_once __DIR__ . '/includes/header.php';
                 <i class="far fa-user mr-1 text-brand-orange"></i>
                 Written by <?php echo htmlspecialchars($post['author']); ?>
                 <span class="mx-1">&middot;</span>
+                <?php if (empty($post['review_pending'])): ?>
                 Medically reviewed by <a href="<?php echo url('about'); ?>" class="text-white underline">Dr. Keerthy Sunder, MD</a>
                 <span class="mx-1">&middot;</span>
+                <?php endif; ?>
                 <i class="far fa-calendar-alt mr-1 text-brand-orange"></i>
                 Updated <time datetime="<?php echo htmlspecialchars(!empty($post['modified_iso']) ? $post['modified_iso'] : $post['date_iso']); ?>"><?php echo $kd_updated; ?></time>
             </p>
