@@ -3,7 +3,9 @@
  * Article body: why-some-patients-say-tms-ruined-my-life-a-psychiatrists-perspective
  * Migrated from karmadocs.com WordPress export.
  */
-return '<div class="wp-block-group table-of-contents-block" style="border-color:#2b6cb0;border-width:2px;border-radius:8px;background-color:#ebf8ff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px solid #6b21a8;border-radius:8px;padding:18px 20px"><strong>Short answer:</strong> People say this for different reasons: TMS did not help, side effects were upsetting, mood dipped during treatment, or they felt unsupported. Serious harm is rare, but these experiences deserve to be taken seriously. If you feel worse during or after TMS, tell your psychiatrist the same day.</p>
+
+<div class="wp-block-group table-of-contents-block" style="border-color:#2b6cb0;border-width:2px;border-radius:8px;background-color:#ebf8ff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
 
 <h3 class="wp-block-heading">📋 Table of Contents</h3>
 
@@ -221,7 +223,23 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">In many cases, reframing expectations and adjusting the treatment plan restores hope and direction.</p>
 
-<h2 class="wp-block-heading" id="frequently-asked-questions-faqs"><strong>Frequently Asked Questions (FAQs)</strong></h2>
+<h2 class="wp-block-heading" id="frequently-asked-questions-faqs">Frequently Asked Questions (FAQs)</h2>
+
+<h3 class="wp-block-heading">What should I do if I feel worse after TMS?</h3>
+
+<p class="wp-block-paragraph">Contact the clinic that treated you the same day and describe what changed and when. Ask for a review of your diagnosis, medicines and TMS settings. You can also ask another psychiatrist for a second opinion.</p>
+
+<h3 class="wp-block-heading">Can TMS cause permanent damage?</h3>
+
+<p class="wp-block-paragraph">Serious harm is rare when patients are screened and safety guidelines are followed. The National Institute of Mental Health notes that long-term side effects still need more research. Report any lasting symptom so it can be checked.</p>
+
+<h3 class="wp-block-heading">Can I stop TMS partway through?</h3>
+
+<p class="wp-block-paragraph">Yes. Treatment is your choice and you can stop at any time. Talk to your doctor first if you can, so you have a plan for what comes next.</p>
+
+<h3 class="wp-block-heading">What if I am in crisis?</h3>
+
+<p class="wp-block-paragraph">Call or text 988 at any time to reach the Suicide and Crisis Lifeline. Call 911 if you or someone else is in immediate danger.</p>
 
 <h2 class="wp-block-heading" id="considering-tms-therapy-how-karmadocs-can-help"><strong>Considering TMS Therapy? How KarmaDocs Can Help</strong></h2>
 
@@ -239,4 +257,6 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <li>Ongoing clinical support throughout care</li>
 </ul>
 
-<p class="wp-block-paragraph">If you’re considering TMS therapy or have concerns after reading mixed experiences online, our team is here to help you understand whether it’s an appropriate option for your unique situation.</p>';
+<p class="wp-block-paragraph">If you’re considering TMS therapy or have concerns after reading mixed experiences online, our team is here to help you understand whether it’s an appropriate option for your unique situation.</p>
+
+<p class="wp-block-paragraph"><strong>Sources:</strong> <a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" target="_blank" rel="noopener">National Institute of Mental Health: Brain Stimulation Therapies</a>; <a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" target="_blank" rel="noopener">Cleveland Clinic: TMS</a>. You can also read about <a href="/is-tms-dip-normal">the TMS dip</a>, <a href="/what-are-the-side-effects-of-tms-things-you-must-know">TMS side effects</a> and <a href="/psychiatric-evaluation">getting a psychiatric evaluation</a>.</p>';

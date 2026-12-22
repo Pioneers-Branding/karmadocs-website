@@ -3,7 +3,9 @@
  * Article body: how-much-does-a-psychiatrist-cost-a-complete-guide-to-mental-health-care
  * Migrated from karmadocs.com WordPress export.
  */
-return '<div class="wp-block-group table-of-contents-block" style="border-color:#2b6cb0;border-width:2px;border-radius:8px;background-color:#ebf8ff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px solid #6b21a8;border-radius:8px;padding:18px 20px"><strong>Short answer:</strong> Without insurance, a first psychiatrist visit in the US often costs a few hundred dollars, and follow-ups usually cost less. With insurance, you normally pay a copay or coinsurance, and your deductible may apply first. Prices differ by clinic, visit length and plan, so ask for the exact cost before you book.</p>
+
+<div class="wp-block-group table-of-contents-block" style="border-color:#2b6cb0;border-width:2px;border-radius:8px;background-color:#ebf8ff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
 
 <h3 class="wp-block-heading">📋 Table of Contents</h3>
 
@@ -273,4 +275,6 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph"><strong>7. Can I get prescriptions through telepsychiatry?</strong><strong><br></strong> Yes. Licensed psychiatrists can prescribe medications during online visits.</p>
 
-<p class="wp-block-paragraph"><strong>8. Is therapy cheaper than psychiatry?<br></strong> Generally yes, but psychiatry includes medical management that therapy does not.</p>';
+<p class="wp-block-paragraph"><strong>8. Is therapy cheaper than psychiatry?<br></strong> Generally yes, but psychiatry includes medical management that therapy does not.</p>
+
+<p class="wp-block-paragraph"><strong>Sources:</strong> <a href="https://www.healthcare.gov/coverage/mental-health-substance-abuse-coverage/" target="_blank" rel="noopener">HealthCare.gov: mental health coverage</a>; <a href="https://www.medicare.gov/coverage/mental-health-care-outpatient" target="_blank" rel="noopener">Medicare.gov: outpatient mental health care</a>. The price ranges on this page are general estimates, not a quote from our clinics. See <a href="/insurance-rates">insurance and rates</a>, <a href="/medicare-psychiatrist">seeing a psychiatrist with Medicare</a> and <a href="/telehealth-psychiatry">online psychiatry in California</a>.</p>';

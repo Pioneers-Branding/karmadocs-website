@@ -3,7 +3,9 @@
  * Article body: is-ptsd-a-disability
  * Migrated from karmadocs.com WordPress export.
  */
-return '<div class="wp-block-group table-of-contents-block" style="border-color:#2b6cb0;border-width:2px;border-radius:8px;background-color:#ebf8ff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px solid #6b21a8;border-radius:8px;padding:18px 20px"><strong>Short answer:</strong> Yes, PTSD can be a disability under US law. The Americans with Disabilities Act looks at how much your symptoms limit daily life, such as sleep, concentration or being around people. The federal agency that enforces it says PTSD should easily qualify. Disability benefits use separate, stricter rules.</p>
+
+<div class="wp-block-group table-of-contents-block" style="border-color:#2b6cb0;border-width:2px;border-radius:8px;background-color:#ebf8ff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
 
 <h3 class="wp-block-heading">📋 Table of Contents</h3>
 
@@ -146,7 +148,27 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <li>Personal coping resources</li>
 </ul>
 
-<h2 class="wp-block-heading" id="frequently-asked-questions-about-ptsd-and-disability"><strong>Frequently Asked Questions About PTSD and Disability</strong></h2>
+<h2 class="wp-block-heading" id="frequently-asked-questions-about-ptsd-and-disability">Frequently Asked Questions About PTSD and Disability</h2>
+
+<h3 class="wp-block-heading">Is PTSD covered by the ADA?</h3>
+
+<p class="wp-block-paragraph">It can be. The condition must substantially limit a major life activity if left untreated. It does not have to be permanent or severe. If your symptoms come and go, what counts is how limiting they are when they are present.</p>
+
+<h3 class="wp-block-heading">Can I ask for changes at work because of PTSD?</h3>
+
+<p class="wp-block-paragraph">Yes. You can ask for a reasonable accommodation, such as a quieter workspace, a changed schedule or time for therapy appointments. Your employer may ask for a letter from your health care provider.</p>
+
+<h3 class="wp-block-heading">Do I have to tell my employer I have PTSD?</h3>
+
+<p class="wp-block-paragraph">In most situations you can keep it private. An employer may ask medical questions in limited cases, for example when you request an accommodation. They must keep what you share confidential.</p>
+
+<h3 class="wp-block-heading">Is PTSD a disability for VA or Social Security benefits?</h3>
+
+<p class="wp-block-paragraph">It can be, but each program has its own rules and evidence. A diagnosis alone does not decide a claim. Ask the VA, the Social Security Administration or an accredited representative about your case.</p>
+
+<h3 class="wp-block-heading">When should I get help for PTSD?</h3>
+
+<p class="wp-block-paragraph">Get an evaluation if symptoms last more than a month or affect sleep, work or relationships. Call or text 988 at any time if you have thoughts of suicide. Veterans can press 1. Call 911 in an emergency.</p>
 
 <h2 class="wp-block-heading" id="final-thoughts"><strong>Final Thoughts</strong></h2>
 
@@ -156,4 +178,6 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">PTSD can affect daily life, work, and emotional well-being in complex ways. If symptoms are interfering with your quality of life, compassionate and professional help is available.</p>
 
-<p class="wp-block-paragraph">Book a virtual appointment with <a href="/" title="">Karma Doctors &amp; Associates</a> today to receive expert evaluation, treatment guidance, and ongoing mental health support through convenient online care.</p>';
+<p class="wp-block-paragraph">Book a virtual appointment with <a href="/" title="">Karma Doctors &amp; Associates</a> today to receive expert evaluation, treatment guidance, and ongoing mental health support through convenient online care.</p>
+
+<p class="wp-block-paragraph"><strong>Sources:</strong> <a href="https://www.eeoc.gov/laws/guidance/depression-ptsd-other-mental-health-conditions-workplace-your-legal-rights" target="_blank" rel="noopener">U.S. Equal Employment Opportunity Commission: mental health conditions at work</a>; <a href="https://www.ptsd.va.gov/understand/what/ptsd_basics.asp" target="_blank" rel="noopener">VA National Center for PTSD: PTSD Basics</a>. This page is general information, not legal advice. Read about <a href="/ptsd">PTSD treatment</a> and <a href="/veterans-mental-health">care for veterans</a> at our clinics.</p>';

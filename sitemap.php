@@ -108,7 +108,7 @@ foreach ($listing as $path) {
 
 foreach ($posts as $post) {
     $loc = htmlspecialchars($base . '/' . $post['slug'], ENT_XML1, 'UTF-8');
-    $lastmod = !empty($post['date_iso']) ? $post['date_iso'] : '';
+    $lastmod = $post['modified_iso'] ?? $post['date_iso'] ?? '';
     echo "  <url>\n";
     echo "    <loc>{$loc}</loc>\n";
     if ($lastmod !== '') {

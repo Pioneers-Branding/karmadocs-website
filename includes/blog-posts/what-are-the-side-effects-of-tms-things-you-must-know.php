@@ -3,7 +3,9 @@
  * Article body: what-are-the-side-effects-of-tms-things-you-must-know
  * Migrated from karmadocs.com WordPress export.
  */
-return '<div class="wp-block-group table-of-contents-block" style="border-color:#2b6cb0;border-width:2px;border-radius:8px;background-color:#ebf8ff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px solid #6b21a8;border-radius:8px;padding:18px 20px"><strong>Short answer:</strong> The most common side effects of TMS are scalp discomfort and mild headache. Some people also feel facial twitching or brief lightheadedness. These are usually mild and short-term. A seizure is the most serious risk and is very rare. Your care team should check for implants and seizure history first.</p>
+
+<div class="wp-block-group table-of-contents-block" style="border-color:#2b6cb0;border-width:2px;border-radius:8px;background-color:#ebf8ff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
 
 <h3 class="wp-block-heading">📋 Table of Contents</h3>
 
@@ -162,7 +164,27 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">TMS does not alter brain structure; instead, it supports healthier brain activity patterns through neuroplasticity.</p>
 
-<h2 class="wp-block-heading" id="frequently-asked-questions-about-tms-side-effects"><strong>Frequently Asked Questions About TMS Side Effects</strong></h2>
+<h2 class="wp-block-heading" id="frequently-asked-questions-about-tms-side-effects">Frequently Asked Questions About TMS Side Effects</h2>
+
+<h3 class="wp-block-heading">How long do TMS side effects last?</h3>
+
+<p class="wp-block-paragraph">Most happen during a session or soon after it, and they tend to ease as treatment goes on. Call your care team if a headache or any other symptom is severe, keeps returning or does not go away.</p>
+
+<h3 class="wp-block-heading">Can TMS damage your hearing?</h3>
+
+<p class="wp-block-paragraph">The machine makes loud clicking sounds, so you should wear earplugs or headphones at every session. Tell your team about ringing in your ears or any change in hearing.</p>
+
+<h3 class="wp-block-heading">Who should not have TMS?</h3>
+
+<p class="wp-block-paragraph">TMS may not be safe if you have metal or an electronic device in or near your head or neck, such as a cochlear implant or aneurysm clips. Tell your doctor about any implant, past seizures and all your medicines.</p>
+
+<h3 class="wp-block-heading">Is TMS safe in the long term?</h3>
+
+<p class="wp-block-paragraph">Research so far is reassuring, and most side effects are mild and short-term. The National Institute of Mental Health also says more research is needed on long-term side effects.</p>
+
+<h3 class="wp-block-heading">What should I do if my mood gets worse during TMS?</h3>
+
+<p class="wp-block-paragraph">Tell your care team the same day. Do not wait for the next review. If you have thoughts of suicide, call or text 988 at any time, or call 911 in an emergency.</p>
 
 <h2 class="wp-block-heading" id="tms-therapy-with-telehealth-support"><strong>TMS Therapy with Telehealth Support</strong></h2>
 
@@ -188,4 +210,6 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <h3 class="wp-block-heading"><strong>Book an Online Consultation Today</strong></h3>
 
-<p class="wp-block-paragraph">Learn whether TMS therapy is right for you and receive professional guidance from the comfort of your home.</p>';
+<p class="wp-block-paragraph">Learn whether TMS therapy is right for you and receive professional guidance from the comfort of your home.</p>
+
+<p class="wp-block-paragraph"><strong>Sources:</strong> <a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" target="_blank" rel="noopener">National Institute of Mental Health: Brain Stimulation Therapies</a>; <a href="https://my.clevelandclinic.org/health/treatments/17827-transcranial-magnetic-stimulation-tms" target="_blank" rel="noopener">Cleveland Clinic: TMS</a>. Read more about <a href="/tms">TMS therapy at our clinics</a>, <a href="/does-tms-therapy-hurt">whether TMS hurts</a> and <a href="/can-tms-cause-memory-loss">TMS and memory</a>.</p>';

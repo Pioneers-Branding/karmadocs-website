@@ -3,7 +3,9 @@
  * Article body: is-anxiety-a-disability-the-legal-and-medical-truth
  * Migrated from karmadocs.com WordPress export.
  */
-return '<div class="wp-block-group table-of-contents-block" style="border-color:#2b6cb0;border-width:2px;border-radius:8px;background-color:#ebf8ff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px solid #6b21a8;border-radius:8px;padding:18px 20px"><strong>Short answer:</strong> Anxiety can be a disability under the Americans with Disabilities Act if, left untreated, it would substantially limit things like concentrating, sleeping or being with other people. It does not have to be permanent or severe. You may then have a right to reasonable changes at work. Social Security benefits use separate, stricter rules.</p>
+
+<div class="wp-block-group table-of-contents-block" style="border-color:#2b6cb0;border-width:2px;border-radius:8px;background-color:#ebf8ff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
 
 <h3 class="wp-block-heading">📋 Table of Contents</h3>
 
@@ -105,7 +107,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
  	<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Anxiety management techniques and awareness of anxiety escalation help carers respond appropriately.</span></li>
 </ul>
 <span style="font-weight: 400;">For those seeking anxiety treatment in Palm Springs, <a href="/"><strong>Karma Docs</strong></a> offers a foundation for compassionate and effective care tailored to the unique needs of people with learning disabilities and autism.</span>
-<h3><b>Frequently Asked Questions</b></h3>
+<h3>Frequently Asked Questions</h3>
 <h4><b>1. Can anxiety be considered a disability under the law?</b></h4>
 Yes, in many countries, including the U.S., severe anxiety disorders can be considered a disability under laws like the Americans with Disabilities Act (ADA) if they substantially limit one or more major life activities such as working, concentrating, or socializing.
 <h4><b>2. What types of anxiety disorders might qualify as a disability?</b></h4>
@@ -115,4 +117,6 @@ To prove anxiety as a disability, you typically need medical documentation from 
 <h4><b>4. Can I get workplace accommodations for anxiety?</b></h4>
 Yes. Under disability laws, employees with diagnosed anxiety disorders may be entitled to reasonable accommodations, such as flexible hours, remote work, extra breaks, or a quieter workspace.
 <h4><b>5. Is it possible to receive disability benefits for anxiety?</b></h4>
-In some cases, yes. If your anxiety prevents you from maintaining gainful employment, you may qualify for disability benefits (like Social Security Disability Insurance in the U.S.), but the approval process requires thorough documentation and often legal guidance.';
+In some cases, yes. If your anxiety prevents you from maintaining gainful employment, you may qualify for disability benefits (like Social Security Disability Insurance in the U.S.), but the approval process requires thorough documentation and often legal guidance.
+
+<p class="wp-block-paragraph"><strong>Sources:</strong> <a href="https://www.eeoc.gov/laws/guidance/depression-ptsd-other-mental-health-conditions-workplace-your-legal-rights" target="_blank" rel="noopener">U.S. Equal Employment Opportunity Commission: mental health conditions at work</a>. This page is general information, not legal advice. See also <a href="/anxiety">anxiety treatment in Palm Springs</a>, <a href="/psychiatric-evaluation">psychiatric evaluations</a> and <a href="/is-ptsd-a-disability">whether PTSD is a disability</a>. If you have thoughts of suicide, call or text 988.</p>';
