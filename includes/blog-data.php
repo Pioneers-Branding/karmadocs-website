@@ -16,6 +16,33 @@ function get_blog_index() {
     }
     $index = [
         // BLOG-SCHEDULER:CARDS
+// data-post-slug="grief-or-depression-how-to-tell-the-difference"
+        [
+            'id'              => 2322,
+            'slug'            => 'grief-or-depression-how-to-tell-the-difference',
+            'title'           => 'Grief or Depression? How to Tell the Difference',
+            'meta_title'      => 'Grief or Depression? How to Tell the Difference',
+            'author'          => 'Karma Doctors Team',
+            'date'            => 'December 22, 2026',
+            'date_iso'        => '2026-12-22',
+            'category'        => 'Mental Health',
+            'related_heading' => 'Understanding Mood',
+            'related_slugs'   => [
+                'family-and-friends-in-mental-health-recovery',
+                'the-link-between-trauma-and-depression-understanding-the-connection',
+                'feeling-weighed-down-by-depression-you-can-feel-better-heres-how',
+            ],
+            'image'           => '/assets/blog/pexels-karolina-grabowska-4471315-1-scaled-1.webp',
+            'image_alt'       => 'Woman with her eyes closed and a tear on her cheek, grieving',
+            'excerpt'         => 'When someone you love dies, or a marriage, job or home is lost, sadness is not a symptom. It is the right response.',
+            'meta_desc'       => 'Grief and depression can look alike, especially around the holidays. Learn how they differ and when grief needs treatment. Help in Palm Springs.',
+            'faqs'            => [
+                ['q' => 'How long does grief last?', 'a' => 'There is no set timeline. Intense grief often softens over months, though it can return in waves on birthdays, anniversaries and holidays. If it stays just as heavy and keeps you from daily life a year or more after the loss, talk to a clinician.'],
+                ['q' => 'Can you have grief and depression at the same time?', 'a' => 'Yes. Loss can trigger a depressive episode in someone who is grieving. When both are present, treating the depression often makes the grief easier to carry.'],
+                ['q' => 'Is it normal to feel nothing after a loss?', 'a' => 'Yes. Numbness is a common early response, and it can last longer than people expect. It is worth mentioning to a clinician if it does not lift or comes with hopelessness.'],
+                ['q' => 'Does grief need medication?', 'a' => 'Not usually. Grief is not an illness, and therapy and support are the main tools. Medication may help when grief has brought on depression, severe anxiety or sleep loss, and your prescriber can decide if it fits.'],
+            ],
+        ],
 // data-post-slug="holiday-depression-why-it-hits-and-what-helps"
         [
             'id'              => 2321,
