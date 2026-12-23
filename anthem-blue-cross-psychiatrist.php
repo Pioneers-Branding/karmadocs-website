@@ -37,6 +37,8 @@ require_once __DIR__ . '/includes/header.php';
         </div>
     </section>
 
+    <?php $covered_plan = 'Anthem Blue Cross'; include __DIR__ . '/template-parts/covered-services.php'; ?>
+
     <section class="py-16 bg-gray-50">
         <div class="container mx-auto px-4 max-w-3xl">
             <h2 class="font-sans text-3xl font-bold text-gray-900 mb-6">Finding Anthem Blue Cross Mental Health Providers</h2>
