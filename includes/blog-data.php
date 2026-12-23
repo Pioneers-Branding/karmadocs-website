@@ -16,6 +16,27 @@ function get_blog_index() {
     }
     $index = [
         // BLOG-SCHEDULER:CARDS
+// data-post-slug="does-iehp-cover-tms-therapy"
+        [
+            'id'              => 2324,
+            'slug'            => 'does-iehp-cover-tms-therapy',
+            'title'           => 'Does IEHP Cover TMS Therapy? What Patients Should Know',
+            'meta_title'      => 'Does IEHP Cover TMS Therapy? What Patients Should Know',
+            'author'          => 'Karma Doctors Team',
+            'date'            => 'December 23, 2026',
+            'date_iso'        => '2026-12-23',
+            'category'        => 'TMS Therapy',
+            'related_heading' => 'TMS & Insurance Coverage',
+            'related_slugs'   => [
+                'tms-therapy-near-me-that-accepts-medicaid',
+                'does-medicare-cover-tms-therapy',
+                'tms-denied-by-insurance-what-to-do',
+            ],
+            'image'           => '/assets/blog/tms-patient-apollo-treatment.webp',
+            'image_alt'       => 'Patient receiving TMS therapy for depression',
+            'excerpt'         => 'Does IEHP cover TMS therapy? Learn how IEHP Medi-Cal and DualChoice review TMS, the usual criteria, prior authorization steps and what to do if you are denied.',
+            'meta_desc'       => 'Does IEHP cover TMS therapy? How IEHP Medi-Cal and DualChoice review TMS, typical criteria, prior authorization and next steps. Help in Palm Springs.',
+        ],
 // data-post-slug="grief-or-depression-how-to-tell-the-difference"
         [
             'id'              => 2322,
@@ -42,6 +63,27 @@ function get_blog_index() {
                 ['q' => 'Is it normal to feel nothing after a loss?', 'a' => 'Yes. Numbness is a common early response, and it can last longer than people expect. It is worth mentioning to a clinician if it does not lift or comes with hopelessness.'],
                 ['q' => 'Does grief need medication?', 'a' => 'Not usually. Grief is not an illness, and therapy and support are the main tools. Medication may help when grief has brought on depression, severe anxiety or sleep loss, and your prescriber can decide if it fits.'],
             ],
+        ],
+// data-post-slug="does-anthem-blue-cross-cover-therapy-and-psychiatry"
+        [
+            'id'              => 2323,
+            'slug'            => 'does-anthem-blue-cross-cover-therapy-and-psychiatry',
+            'title'           => 'Does Anthem Blue Cross Cover Therapy and Psychiatry Visits? What Patients Should Know',
+            'meta_title'      => 'Does Anthem Blue Cross Cover Therapy and Psychiatry?',
+            'author'          => 'Karma Doctors Team',
+            'date'            => 'December 21, 2026',
+            'date_iso'        => '2026-12-21',
+            'category'        => 'Mental Health',
+            'related_heading' => 'Insurance & Mental Health Care',
+            'related_slugs'   => [
+                'does-insurance-cover-depression-treatment',
+                'how-much-does-a-psychiatrist-cost-a-complete-guide-to-mental-health-care',
+                'tms-denied-by-insurance-what-to-do',
+            ],
+            'image'           => '/assets/blog/freepik-therapy-session-in-a-warm-office-natural-light-pla-4.webp',
+            'image_alt'       => 'Therapy session in a warm, naturally lit office',
+            'excerpt'         => 'Most Anthem Blue Cross plans cover therapy and psychiatry visits. Here is what is usually covered, what you will pay, and how to check your benefits first.',
+            'meta_desc'       => 'Does Anthem Blue Cross cover therapy and psychiatry? What is covered, costs, referrals, telehealth and how to check your benefits. Care in Palm Springs.',
         ],
 // data-post-slug="holiday-depression-why-it-hits-and-what-helps"
         [
