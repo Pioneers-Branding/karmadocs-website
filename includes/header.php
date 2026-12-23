@@ -113,8 +113,10 @@ $is_active = function($key) use ($page_key) {
     <link rel="stylesheet" href="<?php echo url('assets/vendor/aos/aos.css'); ?>?v=20261017">
     <link rel="stylesheet" href="<?php echo url('style.css'); ?>?v=20261223">
 
-    <!-- DearDoc widget -->
-    <script type="text/javascript" src="https://firebasestorage.googleapis.com/v0/b/deardoc-embed-codes.appspot.com/o/Karma%20Docs%2FKarma%20Docs%20-%20Keerthy%20Sunder%2Fcode.js?alt=media&token=83119420-2f85-418c-ba80-cb97a55e2e88"></script>
+<?php if ($page_key === 'home' && in_array(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH), ['/', '/index.php'], true)): /* DearDoc chat: home page only, 2 minutes after the page opens, because it slows loading */ ?>
+<!-- DearDoc widget -->
+<script>setTimeout(function(){var s=document.createElement('script');s.async=true;s.src='https://firebasestorage.googleapis.com/v0/b/deardoc-embed-codes.appspot.com/o/Karma%20Docs%2FKarma%20Docs%20-%20Keerthy%20Sunder%2Fcode.js?alt=media&token=83119420-2f85-418c-ba80-cb97a55e2e88';document.head.appendChild(s);},120000);</script>
+<?php endif; ?>
 </head>
 
 <body class="font-body text-gray-700 antialiased overflow-x-hidden">
