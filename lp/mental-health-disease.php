@@ -5,7 +5,8 @@
  * Standalone page (no site nav) built to turn ad clicks into appointment
  * requests. Leads reach the CRM through mykohi site-capture.js in "direct"
  * mode: the forms post nowhere, the script sends them, then follows the
- * hidden _next field to /thank-you (where the conversion tags fire).
+ * hidden _next field to /lp/mental-health-disease-thank-you (where the
+ * conversion tags fire).
  *
  * Practice policy: the practice focuses on Major Depressive Disorder (MDD);
  * it does not treat schizophrenia, psychotic disorders or substance use
@@ -130,7 +131,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
             </div>
         </div>
 
-        <input type="hidden" name="_next" value="<?php echo $e(url('thank-you')); ?>">
+        <input type="hidden" name="_next" value="<?php echo $e(url('lp/mental-health-disease-thank-you')); ?>">
         <input type="hidden" name="utm_source" data-mh-param="utm_source">
         <input type="hidden" name="utm_medium" data-mh-param="utm_medium">
         <input type="hidden" name="utm_campaign" data-mh-param="utm_campaign">
