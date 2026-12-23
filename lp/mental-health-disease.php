@@ -3,10 +3,9 @@
  * Paid-traffic landing page: /lp/mental-health-disease
  *
  * Standalone page (no site nav) built to turn ad clicks into appointment
- * requests. Leads reach the CRM through mykohi site-capture.js in "direct"
- * mode: the forms post nowhere, the script sends them, then follows the
- * hidden _next field to /lp/mental-health-disease-thank-you (where the
- * conversion tags fire).
+ * requests. Leads go through the embedded LeadConnector (GHL) form, which
+ * redirects to /lp/mental-health-disease-thank-you (where the conversion
+ * tags fire).
  *
  * Practice policy: the practice focuses on Major Depressive Disorder (MDD);
  * it does not treat schizophrenia, psychotic disorders or substance use
@@ -53,100 +52,42 @@ $cta_row = function ($book_label, $note = '', $align = 'center') use ($e, $phone
 };
 
 /**
- * One appointment form. Field names and labels are chosen so site-capture.js
- * maps them: name, tel, email, "concern" -> service, "location" -> city;
- * insurance and the UTM/click-id hidden fields land in the lead's notes.
+ * The appointment form: the LeadConnector (GHL) form "KarmaDocs mental health
+ * LP", embedded as an iframe. Each embed needs its own iframe id so
+ * form_embed.js can resize it; UTM / click-id parameters on this page's URL
+ * are picked up by the embed script. The redirect to
+ * /lp/mental-health-disease-thank-you after submit is set in the GHL form.
  */
-$render_form = function ($id, $heading, $button) use ($e) {
-    $concerns = [
-        'Depression',
-        "Depression that hasn't improved with medication",
-        'Interested in TMS therapy',
-        'Anxiety or panic',
-        'PTSD or trauma',
-        'Bipolar disorder',
-        'OCD',
-        'ADHD',
-        'Not sure yet',
-    ];
-    $offices = [
-        'Palm Springs'     => 'Palm Springs office',
-        'Rancho Mirage'    => 'Rancho Mirage office',
-        'Twentynine Palms' => 'Twentynine Palms office',
-        'Telehealth'       => 'Telehealth (video visit)',
-    ];
-    $plans = [
-        'Medicare', 'Tricare / TriWest', 'IEHP', 'Aetna', 'Anthem', 'Blue Shield of California',
-        'BlueCross BlueShield', 'Cigna / Evernorth', 'Magellan', 'MHN', 'Desert Oasis Healthcare',
-        'Other plan', 'Self-pay / no insurance',
-    ];
+$render_form = function ($id, $heading) use ($e) {
+    $form_id   = 'kb1vHwhRcZkD82wKnAzx';
+    $iframe_id = 'inline-' . $form_id . ($id === 'mh-form-top' ? '' : '-' . $id);
     ob_start(); ?>
-    <form class="mh-form" id="<?php echo $e($id); ?>" method="post" novalidate data-mh-form>
+    <div class="mh-form" id="<?php echo $e($id); ?>">
         <p class="mh-form-title"><?php echo $e($heading); ?></p>
         <div class="mh-commit">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>
             <span>Getting you an appointment on priority is our commitment, and detailed follow-ups with our doctors are an integral part of your care journey with us.</span>
         </div>
-        <div class="mh-field">
-            <label for="<?php echo $e($id); ?>-fullname">Full name</label>
-            <input id="<?php echo $e($id); ?>-fullname" name="name" type="text" autocomplete="name" required maxlength="120" placeholder="First and last name">
-        </div>
-        <div class="mh-row">
-            <div class="mh-field">
-                <label for="<?php echo $e($id); ?>-phone">Phone</label>
-                <input id="<?php echo $e($id); ?>-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="(555) 555-5555">
-            </div>
-            <div class="mh-field">
-                <label for="<?php echo $e($id); ?>-email">Email <span class="mh-opt">(optional)</span></label>
-                <input id="<?php echo $e($id); ?>-email" name="email" type="email" autocomplete="email" maxlength="200" placeholder="you@example.com">
-            </div>
-        </div>
-        <div class="mh-field">
-            <label for="<?php echo $e($id); ?>-concern">What would you like help with?</label>
-            <select id="<?php echo $e($id); ?>-concern" name="concern" required>
-                <option value="">Choose one</option>
-                <?php foreach ($concerns as $c): ?>
-                <option value="<?php echo $e($c); ?>"><?php echo $e($c); ?></option>
-                <?php endforeach; ?>
-            </select>
-        </div>
-        <div class="mh-row">
-            <div class="mh-field">
-                <label for="<?php echo $e($id); ?>-location">Preferred location</label>
-                <select id="<?php echo $e($id); ?>-location" name="location" required>
-                    <option value="">Choose one</option>
-                    <?php foreach ($offices as $v => $t): ?>
-                    <option value="<?php echo $e($v); ?>"><?php echo $e($t); ?></option>
-                    <?php endforeach; ?>
-                </select>
-            </div>
-            <div class="mh-field">
-                <label for="<?php echo $e($id); ?>-insurance">Insurance</label>
-                <select id="<?php echo $e($id); ?>-insurance" name="insurance">
-                    <option value="">Choose one</option>
-                    <?php foreach ($plans as $p): ?>
-                    <option value="<?php echo $e($p); ?>"><?php echo $e($p); ?></option>
-                    <?php endforeach; ?>
-                </select>
-            </div>
-        </div>
-
-        <input type="hidden" name="_next" value="<?php echo $e(url('lp/mental-health-disease-thank-you')); ?>">
-        <input type="hidden" name="utm_source" data-mh-param="utm_source">
-        <input type="hidden" name="utm_medium" data-mh-param="utm_medium">
-        <input type="hidden" name="utm_campaign" data-mh-param="utm_campaign">
-        <input type="hidden" name="utm_term" data-mh-param="utm_term">
-        <input type="hidden" name="utm_content" data-mh-param="utm_content">
-        <input type="hidden" name="gclid" data-mh-param="gclid">
-        <input type="hidden" name="fbclid" data-mh-param="fbclid">
-
-        <p class="mh-form-error" role="alert" hidden></p>
-        <button type="submit" class="mh-btn mh-btn-primary mh-btn-block"><?php echo $e($button); ?></button>
-        <p class="mh-fine">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 3 5v6c0 5.6 3.8 10.7 9 12 5.2-1.3 9-6.4 9-12V5l-9-4zm0 6a2 2 0 0 1 2 2v2h1v6H9v-6h1V9a2 2 0 0 1 2-2zm0 1.5a.5.5 0 0 0-.5.5v2h1V9a.5.5 0 0 0-.5-.5z"/></svg>
-            <span>Private and secure. By submitting, you agree that our team may call, text or email you about your appointment. See our <a href="<?php echo $e(url('privacy-policy')); ?>">privacy policy</a> and <a href="<?php echo $e(url('terms-conditions')); ?>">terms</a>.</span>
-        </p>
-    </form>
+        <iframe
+            class="mh-ghl-form"
+            src="https://api.leadconnectorhq.com/widget/form/<?php echo $form_id; ?>"
+            style="width:100%;height:100%;border:none;border-radius:8px"
+            id="<?php echo $e($iframe_id); ?>"
+            data-layout="{'id':'INLINE'}"
+            data-trigger-type="alwaysShow"
+            data-trigger-value=""
+            data-activation-type="alwaysActivated"
+            data-activation-value=""
+            data-deactivation-type="neverDeactivate"
+            data-deactivation-value=""
+            data-form-name="KarmaDocs mental health LP"
+            data-height="undefined"
+            data-layout-iframe-id="<?php echo $e($iframe_id); ?>"
+            data-form-id="<?php echo $form_id; ?>"
+            data-cookie-consent="true"
+            data-cookie-consent-provider="auto"
+            title="KarmaDocs mental health LP"></iframe>
+    </div>
     <?php return ob_get_clean();
 };
 ?>
@@ -319,6 +260,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
         .mh-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
         .mh-form-error { color: #b42318; background: #fef3f2; border: 1px solid #fecdca; border-radius: 10px; padding: 10px 12px; font-size: 14px; margin-bottom: 12px; }
         .mh-form .mh-btn { margin-top: 4px; font-size: 16px; padding: 16px 24px; }
+        .mh-ghl-form { display: block; min-height: 560px; }
         .mh-fine { display: flex; gap: 8px; align-items: flex-start; font-size: 12px; color: var(--mh-muted); margin-top: 14px; line-height: 1.5; }
         .mh-fine svg { width: 14px; height: 14px; fill: var(--mh-muted); flex-shrink: 0; margin-top: 2px; }
         .mh-card-call { text-align: center; font-size: 14px; color: var(--mh-muted); margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--mh-line); }
@@ -555,7 +497,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
                 </div>
 
                 <div class="mh-card" id="book">
-                    <?php echo $render_form('mh-form-top', 'Request your appointment', 'Request My Priority Appointment'); ?>
+                    <?php echo $render_form('mh-form-top', 'Request your appointment'); ?>
                     <p class="mh-card-call">Prefer to talk? Call <a href="<?php echo $phone_href; ?>" data-mh-call><?php echo $phone_display; ?></a></p>
                 </div>
             </div>
@@ -867,7 +809,7 @@ $render_form = function ($id, $heading, $button) use ($e) {
                     <p class="mh-policy">If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please <a href="<?php echo url('contact'); ?>">contact our office</a> to discuss our treatment policies and eligibility criteria.</p>
                 </div>
                 <div class="mh-card">
-                    <?php echo $render_form('mh-form-bottom', 'Request your appointment', 'Request My Priority Appointment'); ?>
+                    <?php echo $render_form('mh-form-bottom', 'Request your appointment'); ?>
                 </div>
             </div>
         </section>
@@ -893,13 +835,6 @@ $render_form = function ($id, $heading, $button) use ($e) {
 
     <script>
     (function () {
-        // Carry ad parameters into every form so the CRM sees the campaign.
-        var params = new URLSearchParams(location.search);
-        document.querySelectorAll('[data-mh-param]').forEach(function (el) {
-            var v = params.get(el.getAttribute('data-mh-param'));
-            if (v) el.value = v.slice(0, 200);
-        });
-
         // Track phone taps as their own conversion signal.
         document.querySelectorAll('[data-mh-call]').forEach(function (a) {
             a.addEventListener('click', function () {
@@ -907,51 +842,9 @@ $render_form = function ($id, $heading, $button) use ($e) {
                 try { if (typeof fbq === 'function') fbq('track', 'Contact'); } catch (e) {}
             });
         });
-
-        // Validate in the capture phase, before site-capture.js takes the form,
-        // so an incomplete form is never sent.
-        function fieldsOk(form) {
-            var bad = null;
-            form.querySelectorAll('[required]').forEach(function (el) {
-                var ok = el.value.trim() !== '';
-                if (ok && el.type === 'tel') ok = el.value.replace(/\D/g, '').length >= 10;
-                el.classList.toggle('mh-invalid', !ok);
-                el.setAttribute('aria-invalid', ok ? 'false' : 'true');
-                if (!ok && !bad) bad = el;
-            });
-            var email = form.querySelector('input[type=email]');
-            if (email && email.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
-                email.classList.add('mh-invalid');
-                if (!bad) bad = email;
-            }
-            var msg = form.querySelector('.mh-form-error');
-            if (bad) {
-                msg.textContent = 'Please add your name, a 10-digit phone number, what you need help with and a location.';
-                msg.hidden = false;
-                bad.focus();
-                return false;
-            }
-            msg.hidden = true;
-            return true;
-        }
-        window.addEventListener('submit', function (e) {
-            var form = e.target;
-            if (!form.hasAttribute || !form.hasAttribute('data-mh-form')) return;
-            if (!fieldsOk(form)) { e.preventDefault(); e.stopImmediatePropagation(); }
-        }, true);
-
-        // Fallback: this only runs when site-capture.js did not take the form
-        // (blocked by an ad blocker, or not loaded yet). Never lose the visitor.
-        document.querySelectorAll('[data-mh-form]').forEach(function (form) {
-            form.addEventListener('submit', function (e) {
-                e.preventDefault();
-                var msg = form.querySelector('.mh-form-error');
-                msg.innerHTML = 'Sorry, we couldn’t send your request from this browser. Please call us at <a href="<?php echo $phone_href; ?>"><?php echo $phone_display; ?></a> (Mon–Fri, 9–5) and we’ll book you on priority.';
-                msg.hidden = false;
-            });
-        });
     })();
     </script>
+    <script src="https://link.msgsndr.com/js/form_embed.js"></script>
     <script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrvh0025ojgq41oy90zb" data-forms="direct" data-cc="1" async></script><!-- bp-site-capture -->
 </body>
 
