@@ -3,10 +3,11 @@
  * Paid-traffic landing page: /lp/telehealth-psychiatry/
  *
  * Content follows KarmaDocs_Telehealth_Psychiatry_Landing_Page_Content.docx.
- * The brief's only conversion is a phone call, so every call to action is a
- * tel: link: no forms, WhatsApp, email or booking buttons. Taps are sent to
- * Google (click_to_call), Meta (Contact) and the CRM (site-capture.js logs
- * tel: clicks as calls).
+ * Two conversions: phone calls (every call to action is a tel: link; taps go
+ * to Google as click_to_call, Meta as Contact, and the CRM via site-capture.js)
+ * and the LeadConnector (GHL) form "KarmaDocs Google Telepsychiatry", in the
+ * hero card and the final section. The GHL form redirects to
+ * /lp/telehealth-psychiatry/thank-you, where the lead conversions fire.
  *
  * Practice policy: the practice focuses on Major Depressive Disorder (MDD);
  * the required eligibility statement is shown with the conditions list.
@@ -51,6 +52,35 @@ $call_cta = function ($label, $note = '', $align = 'center') use ($e, $phone_hre
         </a>
         <?php if ($note): ?><p class="mh-cta-note"><?php echo $note; ?></p><?php endif; ?>
     </div>
+    <?php return ob_get_clean();
+};
+
+// The LeadConnector form. Each embed needs its own iframe id so
+// form_embed.js can size it; UTM / click-id parameters on this page's URL are
+// picked up by the embed script.
+$ghl_form = function ($suffix = '') use ($e) {
+    $form_id   = 'EhJPKIbosVqGb5pqM9UL';
+    $iframe_id = 'inline-' . $form_id . ($suffix !== '' ? '-' . $suffix : '');
+    ob_start(); ?>
+    <iframe
+        class="mh-ghl-form"
+        src="https://api.leadconnectorhq.com/widget/form/<?php echo $form_id; ?>"
+        style="width:100%;height:100%;border:none;border-radius:8px"
+        id="<?php echo $e($iframe_id); ?>"
+        data-layout="{'id':'INLINE'}"
+        data-trigger-type="alwaysShow"
+        data-trigger-value=""
+        data-activation-type="alwaysActivated"
+        data-activation-value=""
+        data-deactivation-type="neverDeactivate"
+        data-deactivation-value=""
+        data-form-name="KarmaDocs Google Telepsychiatry"
+        data-height="480"
+        data-layout-iframe-id="<?php echo $e($iframe_id); ?>"
+        data-form-id="<?php echo $form_id; ?>"
+        data-cookie-consent="true"
+        data-cookie-consent-provider="auto"
+        title="KarmaDocs Google Telepsychiatry"></iframe>
     <?php return ob_get_clean();
 };
 ?>
@@ -462,8 +492,13 @@ $call_cta = function ($label, $note = '', $align = 'center') use ($e, $phone_hre
         .mh-offices strong { display: block; font-family: 'Montserrat', sans-serif; color: var(--mh-ink); font-size: 15px; margin-bottom: 2px; }
 
         /* Final */
-        .mh-final .mh-wrap { display: block; }
-        .mh-final-inner { max-width: 760px; margin: 0 auto; text-align: center; }
+        .mh-final .mh-wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 48px; align-items: center; }
+        .mh-final-inner { text-align: center; }
+        .mh-ghl-form { display: block; min-height: 480px; margin-top: 18px; }
+        .mh-callcard .mh-card-call { margin-top: 8px; }
+        .mh-final-form h2 { color: var(--mh-ink); font-size: 22px; font-weight: 800; }
+        .mh-final-form .mh-sub { color: var(--mh-muted); font-size: 15px; margin-top: 6px; }
+        @media (max-width: 1024px) { .mh-final .mh-wrap { grid-template-columns: 1fr; gap: 36px; } }
         .mh-final-inner h2 { color: #fff; }
         .mh-final-inner .mh-tagline { margin-top: 10px; }
         .mh-final-inner p.mh-lead { color: #eadcf3; margin-left: auto; margin-right: auto; }
@@ -528,13 +563,12 @@ $call_cta = function ($label, $note = '', $align = 'center') use ($e, $phone_hre
                     <p class="mh-footnote">*Subject to clinician availability and eligibility.</p>
                 </div>
 
-                <aside class="mh-card mh-callcard" aria-label="Call to schedule">
+                <aside class="mh-card mh-callcard" id="request" aria-label="Request a consultation">
                     <span class="mh-badge48"><strong>48</strong> hours</span>
-                    <h2>Call Now to Schedule Your Consultation</h2>
-                    <p class="mh-sub">Talk to our team about your concerns, availability and insurance.</p>
-                    <a class="mh-bignum" href="<?php echo $phone_href; ?>" data-mh-call data-cta="Hero card number"><?php echo $phone_display; ?></a>
-                    <a class="mh-btn mh-btn-primary" href="<?php echo $phone_href; ?>" data-mh-call data-cta="Hero card button"><?php echo $icon_phone; ?> Tap to Call Now</a>
-                    <p class="mh-hours-line"><?php echo $hours; ?></p>
+                    <h2>Request Your Online Consultation</h2>
+                    <p class="mh-sub">Share a few details and our team will call you about your concerns, availability and insurance.</p>
+                    <?php echo $ghl_form(); ?>
+                    <p class="mh-card-call">Prefer to talk now? <a href="<?php echo $phone_href; ?>" data-mh-call data-cta="Hero card number">Call <?php echo $phone_display; ?></a><br><?php echo $hours; ?></p>
                     <ul class="mh-callsteps">
                         <li><?php echo $icon_tick; ?><span>Getting you an appointment on priority is our commitment, and detailed follow-ups with our doctors are an integral part of your care journey with us.</span></li>
                         <li><?php echo $icon_tick; ?><span>Secure, HIPAA-compliant video visits</span></li>
@@ -783,6 +817,11 @@ $call_cta = function ($label, $note = '', $align = 'center') use ($e, $phone_hre
                     <?php echo $call_cta('Call Now – Get Started'); ?>
                     <p class="mh-policy">If you are seeking treatment for a condition other than Major Depressive Disorder (MDD), please contact our office to discuss our treatment policies and eligibility criteria. Appointments within 48 hours are subject to clinician availability and eligibility.</p>
                 </div>
+                <div class="mh-card mh-final-form" aria-label="Request a consultation">
+                    <h2>Or Request a Callback</h2>
+                    <p class="mh-sub">Leave your details and our team will call you.</p>
+                    <?php echo $ghl_form('final'); ?>
+                </div>
             </div>
         </section>
     </main>
@@ -806,7 +845,7 @@ $call_cta = function ($label, $note = '', $align = 'center') use ($e, $phone_hre
 
     <script>
     (function () {
-        // Phone calls are this page's only conversion: report each tap with the CTA that was used.
+        // Report each phone tap with the CTA that was used.
         document.querySelectorAll('[data-mh-call]').forEach(function (a) {
             a.addEventListener('click', function () {
                 var cta = a.getAttribute('data-cta') || '';
@@ -816,6 +855,7 @@ $call_cta = function ($label, $note = '', $align = 'center') use ($e, $phone_hre
         });
     })();
     </script>
+    <script src="https://link.msgsndr.com/js/form_embed.js"></script>
     <script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrvh0025ojgq41oy90zb" data-forms="direct" data-cc="1" async></script><!-- bp-site-capture -->
 </body>
 
