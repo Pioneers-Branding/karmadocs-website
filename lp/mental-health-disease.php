@@ -103,6 +103,11 @@ $render_form = function ($id, $heading) use ($e) {
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-PT6KVRGW');</script>
     <!-- End Google Tag Manager -->
+    <!-- Second Google Tag Manager container (GTM-TBCLK4MG). It reads the same
+         dataLayer; dataLayer, gtag() and gtag('js') are set up in the gtag block
+         below, so they are not repeated here (repeating gtag('js') would fire
+         the page-view event twice in the other container). -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TBCLK4MG"></script>
     <!-- Google tag (gtag.js), loaded after first interaction or shortly after load -->
     <script>
       window.dataLayer = window.dataLayer || [];
