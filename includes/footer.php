@@ -247,6 +247,14 @@ require_once __DIR__ . '/config.php';
     <a href="<?php echo url('contact'); ?>" class="flex items-center justify-center rounded-xl bg-brand-purple text-white font-bold text-sm py-3">Book Online</a>
 </div>
 
+<!-- Consultation & Benefits Review Popup -->
+<?php
+$popup_part = dirname(__DIR__) . '/template-parts/consultation-popup.php';
+if (file_exists($popup_part)) {
+    include $popup_part;
+}
+?>
+
 <!-- Scripts -->
 <script src="<?php echo url('assets/vendor/aos/aos.js'); ?>?v=20261017" defer></script>
 <script>
@@ -262,7 +270,7 @@ require_once __DIR__ . '/config.php';
         }
     });
 </script>
-<script src="<?php echo url('script.js'); ?>?v=20261017" defer></script>
+<script src="<?php echo url('script.js'); ?>?v=20261223" defer></script>
 <script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrvh0025ojgq41oy90zb" data-forms="direct" data-cc="1" async></script><!-- bp-site-capture -->
 </body>
 

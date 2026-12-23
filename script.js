@@ -158,4 +158,93 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
   }
+
+  // Consultation & Benefits Review Popup
+  const consultPopup = document.getElementById("kd-consult-popup");
+  if (consultPopup) {
+    const STORAGE_KEY = "kd_consult_popup_dismissed";
+    const closeBtn = document.getElementById("kd-popup-close");
+    let shown = false;
+    let lastFocused = null;
+    let timerId = null;
+
+    const isDismissed = () => {
+      try {
+        return sessionStorage.getItem(STORAGE_KEY) === "1";
+      } catch (e) {
+        return false;
+      }
+    };
+
+    const markDismissed = () => {
+      try {
+        sessionStorage.setItem(STORAGE_KEY, "1");
+      } catch (e) {}
+    };
+
+    const isCookieBannerOpen = () => {
+      const cc = document.querySelector(".kt-cc");
+      return !!(cc && !cc.hasAttribute("hidden"));
+    };
+
+    const openPopup = () => {
+      if (shown || isDismissed()) return;
+      if (isCookieBannerOpen()) {
+        timerId = setTimeout(openPopup, 2500);
+        return;
+      }
+      shown = true;
+      if (timerId) clearTimeout(timerId);
+      lastFocused = document.activeElement;
+      consultPopup.removeAttribute("hidden");
+      consultPopup.setAttribute("aria-hidden", "false");
+      requestAnimationFrame(() => {
+        consultPopup.classList.add("is-open");
+      });
+      if (closeBtn) closeBtn.focus();
+    };
+
+    const closePopup = () => {
+      markDismissed();
+      consultPopup.classList.remove("is-open");
+      consultPopup.setAttribute("aria-hidden", "true");
+      setTimeout(() => {
+        consultPopup.setAttribute("hidden", "");
+      }, 240);
+      if (lastFocused && typeof lastFocused.focus === "function") {
+        lastFocused.focus();
+      }
+    };
+
+    if (!isDismissed()) {
+      timerId = setTimeout(openPopup, 5000);
+      const handleExitIntent = (e) => {
+        if (e.clientY <= 10) {
+          document.removeEventListener("mouseleave", handleExitIntent);
+          openPopup();
+        }
+      };
+      document.addEventListener("mouseleave", handleExitIntent);
+    }
+
+    if (closeBtn) {
+      closeBtn.addEventListener("click", closePopup);
+    }
+
+    consultPopup.addEventListener("click", (e) => {
+      if (e.target === consultPopup) closePopup();
+    });
+
+    consultPopup.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        markDismissed();
+      });
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !consultPopup.hasAttribute("hidden")) {
+        closePopup();
+      }
+    });
+  }
 });
