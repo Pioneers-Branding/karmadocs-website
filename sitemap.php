@@ -38,6 +38,7 @@ $static_pages = [
     ['path' => '/aetna-psychiatrist', 'changefreq' => 'monthly', 'priority' => '0.8'],
     ['path' => '/cigna-psychiatrist', 'changefreq' => 'monthly', 'priority' => '0.8'],
     ['path' => '/desert-oasis-healthcare-psychiatrist', 'changefreq' => 'monthly', 'priority' => '0.8'],
+    ['path' => '/ppo-psychiatrist', 'changefreq' => 'monthly', 'priority' => '0.8'],
     ['path' => '/conditions', 'changefreq' => 'monthly', 'priority' => '0.9'],
     ['path' => '/treatments', 'changefreq' => 'monthly', 'priority' => '0.9'],
     ['path' => '/treatment-resistant-depression', 'changefreq' => 'monthly', 'priority' => '0.9'],

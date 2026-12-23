@@ -111,7 +111,7 @@ $is_active = function($key) use ($page_key) {
     <link rel="stylesheet" href="<?php echo url('assets/css/tailwind.min.css'); ?>?v=20261203">
     <link rel="stylesheet" href="<?php echo url('assets/css/fontawesome.min.css'); ?>?v=20261017">
     <link rel="stylesheet" href="<?php echo url('assets/vendor/aos/aos.css'); ?>?v=20261017">
-    <link rel="stylesheet" href="<?php echo url('style.css'); ?>?v=20261208">
+    <link rel="stylesheet" href="<?php echo url('style.css'); ?>?v=20261223">
 
     <!-- DearDoc widget -->
     <script type="text/javascript" src="https://firebasestorage.googleapis.com/v0/b/deardoc-embed-codes.appspot.com/o/Karma%20Docs%2FKarma%20Docs%20-%20Keerthy%20Sunder%2Fcode.js?alt=media&token=83119420-2f85-418c-ba80-cb97a55e2e88"></script>
@@ -201,7 +201,7 @@ $is_active = function($key) use ($page_key) {
 
                 <!-- Patient Resources Dropdown -->
                 <div class="group relative py-2">
-                    <button class="<?php echo $is_active(['insurance-rates', 'patient-education', 'blog', 'single-blog', 'medicare-psychiatrist', 'tricare-psychiatrist', 'iehp-psychiatrist', 'anthem-blue-cross-psychiatrist', 'blue-shield-of-california-psychiatrist', 'aetna-psychiatrist', 'cigna-psychiatrist', 'desert-oasis-healthcare-psychiatrist', 'faq']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
+                    <button class="<?php echo $is_active(['insurance-rates', 'patient-education', 'blog', 'single-blog', 'medicare-psychiatrist', 'tricare-psychiatrist', 'iehp-psychiatrist', 'anthem-blue-cross-psychiatrist', 'blue-shield-of-california-psychiatrist', 'aetna-psychiatrist', 'cigna-psychiatrist', 'desert-oasis-healthcare-psychiatrist', 'ppo-psychiatrist', 'faq']); ?> transition-colors flex items-center gap-1.5 focus:outline-none">
                         Patient Resources
                         <i class="fas fa-chevron-down text-[10px] text-gray-400 group-hover:text-brand-purple group-hover:rotate-180 transition-transform"></i>
                     </button>
@@ -213,6 +213,7 @@ $is_active = function($key) use ($page_key) {
                             <a href="<?php echo url('iehp-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">IEHP &amp; Medi-Cal</a>
                             <a href="<?php echo url('anthem-blue-cross-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Anthem Blue Cross</a>
                             <a href="<?php echo url('blue-shield-of-california-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Blue Shield of California</a>
+                            <a href="<?php echo url('ppo-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">PPO Plans</a>
                             <a href="<?php echo url('aetna-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Aetna</a>
                             <a href="<?php echo url('cigna-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Cigna &amp; Evernorth</a>
                             <a href="<?php echo url('desert-oasis-healthcare-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Desert Oasis Healthcare</a>
@@ -313,6 +314,7 @@ $is_active = function($key) use ($page_key) {
                         <a href="<?php echo url('iehp-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">IEHP &amp; Medi-Cal</a>
                         <a href="<?php echo url('anthem-blue-cross-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Anthem Blue Cross</a>
                         <a href="<?php echo url('blue-shield-of-california-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Blue Shield of California</a>
+                        <a href="<?php echo url('ppo-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">PPO Plans</a>
                         <a href="<?php echo url('aetna-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Aetna</a>
                         <a href="<?php echo url('cigna-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Cigna &amp; Evernorth</a>
                         <a href="<?php echo url('desert-oasis-healthcare-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Desert Oasis Healthcare</a>

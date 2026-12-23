@@ -131,7 +131,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <?php include __DIR__ . '/template-parts/faq-list.php'; ?>
-    <?php $related_heading = 'Other Plans and Related Care'; $related = [['insurance-rates', 'Insurance we accept'], ['anthem-blue-cross-psychiatrist', 'Anthem Blue Cross'], ['aetna-psychiatrist', 'Aetna'], ['cigna-psychiatrist', 'Cigna and Evernorth'], ['iehp-psychiatrist', 'IEHP and Medi-Cal'], ['desert-oasis-healthcare-psychiatrist', 'Desert Oasis Healthcare'], ['medicare-psychiatrist', 'Medicare'], ['tricare-psychiatrist', 'Tricare and TriWest'], ['telehealth-psychiatry', 'Telehealth psychiatry'], ['psychiatrist-near-rancho-mirage', 'Rancho Mirage office']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related_heading = 'Other Plans and Related Care'; $related = [['insurance-rates', 'Insurance we accept'], ['ppo-psychiatrist', 'PPO plans'], ['anthem-blue-cross-psychiatrist', 'Anthem Blue Cross'], ['aetna-psychiatrist', 'Aetna'], ['cigna-psychiatrist', 'Cigna and Evernorth'], ['iehp-psychiatrist', 'IEHP and Medi-Cal'], ['desert-oasis-healthcare-psychiatrist', 'Desert Oasis Healthcare'], ['medicare-psychiatrist', 'Medicare'], ['tricare-psychiatrist', 'Tricare and TriWest'], ['telehealth-psychiatry', 'Telehealth psychiatry'], ['psychiatrist-near-rancho-mirage', 'Rancho Mirage office']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php $cta_heading = 'Check Your Blue Shield Benefits with Our Team'; include __DIR__ . '/template-parts/cta-band.php'; ?>
 </main>
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

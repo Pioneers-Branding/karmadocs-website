@@ -15,7 +15,7 @@ if (!empty($faqs)):
                     <h3 class="text-base md:text-lg font-bold"><?php echo $f['q']; ?></h3>
                     <i class="fas fa-chevron-down text-brand-purple transition-transform group-open:rotate-180"></i>
                 </summary>
-                <div class="mt-3 text-gray-600 leading-relaxed"><?php echo $f['a']; ?></div>
+                <div class="faq-answer mt-3 text-gray-600 leading-relaxed"><?php echo $f['a']; ?></div>
             </details>
             <?php endforeach; ?>
         </div>

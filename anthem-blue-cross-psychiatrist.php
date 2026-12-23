@@ -142,7 +142,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <?php include __DIR__ . '/template-parts/faq-list.php'; ?>
-    <?php $related_heading = 'Other Plans and Related Care'; $related = [['insurance-rates', 'Insurance we accept'], ['blue-shield-of-california-psychiatrist', 'Blue Shield of California'], ['aetna-psychiatrist', 'Aetna'], ['cigna-psychiatrist', 'Cigna and Evernorth'], ['iehp-psychiatrist', 'IEHP and Medi-Cal'], ['desert-oasis-healthcare-psychiatrist', 'Desert Oasis Healthcare'], ['medicare-psychiatrist', 'Medicare'], ['tricare-psychiatrist', 'Tricare and TriWest'], ['therapy', 'Therapy and counseling'], ['psychiatrist-near-palm-springs', 'Palm Springs office']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related_heading = 'Other Plans and Related Care'; $related = [['insurance-rates', 'Insurance we accept'], ['ppo-psychiatrist', 'PPO plans'], ['blue-shield-of-california-psychiatrist', 'Blue Shield of California'], ['aetna-psychiatrist', 'Aetna'], ['cigna-psychiatrist', 'Cigna and Evernorth'], ['iehp-psychiatrist', 'IEHP and Medi-Cal'], ['desert-oasis-healthcare-psychiatrist', 'Desert Oasis Healthcare'], ['medicare-psychiatrist', 'Medicare'], ['tricare-psychiatrist', 'Tricare and TriWest'], ['therapy', 'Therapy and counseling'], ['psychiatrist-near-palm-springs', 'Palm Springs office']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php $cta_heading = 'Check Your Anthem Benefits with Our Team'; include __DIR__ . '/template-parts/cta-band.php'; ?>
 </main>
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

@@ -418,3 +418,25 @@ h6,
     padding-bottom: 4px;
   }
 }
+
+/* In-text links: the Tailwind reset leaves them looking like plain text */
+main p a:not([class]),
+main li a:not([class]),
+main dd a:not([class]),
+main .faq-answer a:not([class]) {
+  color: rgb(96 49 119);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+main p a:not([class]):hover,
+main li a:not([class]):hover,
+main dd a:not([class]):hover,
+main .faq-answer a:not([class]):hover {
+  color: rgb(244 143 18);
+}
+main .text-white p a:not([class]),
+main .text-white li a:not([class]) {
+  color: inherit;
+}

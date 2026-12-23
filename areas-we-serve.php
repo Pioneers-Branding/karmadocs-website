@@ -80,45 +80,57 @@ require_once __DIR__ . '/includes/header.php';
     <div class="aws-grid-header">
         <h2>Clinical Network</h2>
         <div class="line"></div>
-        <span style="color: #999; font-weight: 700;">29 Dedicated Location Pages</span>
+        <span style="color: #999; font-weight: 700;">41 Dedicated Location Pages</span>
     </div>
 
     <div class="aws-location-grid">
         <a href="<?php echo url('psychiatrist-near-banning'); ?>" class="aws-loc-link">Banning</a>
         <a href="<?php echo url('psychiatrist-near-beaumont'); ?>" class="aws-loc-link">Beaumont</a>
+        <a href="<?php echo url('psychiatrist-near-calimesa'); ?>" class="aws-loc-link">Calimesa</a>
         <a href="<?php echo url('psychiatrist-near-calipatria'); ?>" class="aws-loc-link">Calipatria</a>
+        <a href="<?php echo url('psychiatrist-near-canyon-lake'); ?>" class="aws-loc-link">Canyon Lake</a>
         <a href="<?php echo url('psychiatrist-near-cathedral-city'); ?>" class="aws-loc-link">Cathedral City</a>
+        <a href="<?php echo url('psychiatrist-near-cherry-valley'); ?>" class="aws-loc-link">Cherry Valley</a>
         <a href="<?php echo url('psychiatrist-near-coachella'); ?>" class="aws-loc-link">Coachella</a>
+        <a href="<?php echo url('psychiatrist-near-colton'); ?>" class="aws-loc-link">Colton</a>
         <a href="<?php echo url('psychiatrist-near-desert-hot-springs'); ?>" class="aws-loc-link">Desert Hot Springs</a>
         <a href="<?php echo url('psychiatrist-near-desert-shores'); ?>" class="aws-loc-link">Desert Shores</a>
         <a href="<?php echo url('psychiatrist-near-hemet'); ?>" class="aws-loc-link">Hemet</a>
+        <a href="<?php echo url('psychiatrist-near-homeland'); ?>" class="aws-loc-link">Homeland</a>
         <a href="<?php echo url('psychiatrist-near-indian-wells'); ?>" class="aws-loc-link">Indian Wells</a>
         <a href="<?php echo url('psychiatrist-near-indio'); ?>" class="aws-loc-link">Indio</a>
         <a href="<?php echo url('psychiatrist-near-la-quinta'); ?>" class="aws-loc-link">La Quinta</a>
         <a href="<?php echo url('psychiatrist-near-lake-elsinore'); ?>" class="aws-loc-link">Lake Elsinore</a>
+        <a href="<?php echo url('psychiatrist-near-lakeland-village'); ?>" class="aws-loc-link">Lakeland Village</a>
         <a href="<?php echo url('psychiatrist-near-mecca'); ?>" class="aws-loc-link">Mecca</a>
+        <a href="<?php echo url('psychiatrist-near-menifee'); ?>" class="aws-loc-link">Menifee</a>
         <a href="<?php echo url('psychiatrist-near-moreno-valley'); ?>" class="aws-loc-link">Moreno Valley</a>
         <a href="<?php echo url('psychiatrist-near-murrieta'); ?>" class="aws-loc-link">Murrieta</a>
         <a href="<?php echo url('psychiatrist-near-niland'); ?>" class="aws-loc-link">Niland</a>
+        <a href="<?php echo url('psychiatrist-near-nuevo'); ?>" class="aws-loc-link">Nuevo</a>
         <a href="<?php echo url('psychiatrist-near-palm-desert'); ?>" class="aws-loc-link">Palm Desert</a>
         <a href="<?php echo url('psychiatrist-near-palm-springs'); ?>" class="aws-loc-link">Palm Springs</a>
         <a href="<?php echo url('psychiatrist-near-palo-verde'); ?>" class="aws-loc-link">Palo Verde</a>
         <a href="<?php echo url('psychiatrist-near-perris'); ?>" class="aws-loc-link">Perris</a>
         <a href="<?php echo url('psychiatrist-near-rancho-mirage'); ?>" class="aws-loc-link">Rancho Mirage</a>
+        <a href="<?php echo url('psychiatrist-near-redlands'); ?>" class="aws-loc-link">Redlands</a>
         <a href="<?php echo url('psychiatrist-near-riverside'); ?>" class="aws-loc-link">Riverside</a>
+        <a href="<?php echo url('psychiatrist-near-romoland'); ?>" class="aws-loc-link">Romoland</a>
         <a href="<?php echo url('psychiatrist-near-salton-city'); ?>" class="aws-loc-link">Salton City</a>
         <a href="<?php echo url('psychiatrist-near-san-bernardino'); ?>" class="aws-loc-link">San Bernardino</a>
         <a href="<?php echo url('psychiatrist-near-san-jacinto'); ?>" class="aws-loc-link">San Jacinto</a>
         <a href="<?php echo url('psychiatrist-near-temecula'); ?>" class="aws-loc-link">Temecula</a>
         <a href="<?php echo url('psychiatrist-near-thermal'); ?>" class="aws-loc-link">Thermal</a>
         <a href="<?php echo url('psychiatrist-near-twentynine-palms'); ?>" class="aws-loc-link">Twentynine Palms</a>
+        <a href="<?php echo url('psychiatrist-near-valle-vista'); ?>" class="aws-loc-link">Valle Vista</a>
+        <a href="<?php echo url('psychiatrist-near-winchester'); ?>" class="aws-loc-link">Winchester</a>
         <a href="<?php echo url('psychiatrist-near-yucca-valley'); ?>" class="aws-loc-link">Yucca Valley</a>
     </div>
 
     <div class="aws-grid-header mt-16">
         <h2>Additional Communities We Serve</h2>
         <div class="line"></div>
-        <span style="color: #999; font-weight: 700;">466 Communities</span>
+        <span style="color: #999; font-weight: 700;">455 Communities</span>
     </div>
 
     <div class="aws-location-grid">
@@ -175,12 +187,10 @@ require_once __DIR__ . '/includes/header.php';
         <span class="aws-loc-badge">Burbank</span>
         <span class="aws-loc-badge">Cabazon</span>
         <span class="aws-loc-badge">Calexico</span>
-        <span class="aws-loc-badge">Calimesa</span>
         <span class="aws-loc-badge">Camarillo</span>
         <span class="aws-loc-badge">Campo</span>
         <span class="aws-loc-badge">Canoga Park</span>
         <span class="aws-loc-badge">Canyon Crest</span>
-        <span class="aws-loc-badge">Canyon Lake</span>
         <span class="aws-loc-badge">Carlsbad</span>
         <span class="aws-loc-badge">Carmel Valley</span>
         <span class="aws-loc-badge">Carpinteria</span>
@@ -200,7 +210,6 @@ require_once __DIR__ . '/includes/header.php';
         <span class="aws-loc-badge">Chula Vista</span>
         <span class="aws-loc-badge">Clairemont</span>
         <span class="aws-loc-badge">Coachella East</span>
-        <span class="aws-loc-badge">Colton</span>
         <span class="aws-loc-badge">Commerce</span>
         <span class="aws-loc-badge">Compton</span>
         <span class="aws-loc-badge">Corona</span>
@@ -276,7 +285,6 @@ require_once __DIR__ . '/includes/header.php';
         <span class="aws-loc-badge">Hollywood Beach</span>
         <span class="aws-loc-badge">Hollywood by the Sea</span>
         <span class="aws-loc-badge">Holtville</span>
-        <span class="aws-loc-badge">Homeland</span>
         <span class="aws-loc-badge">Huntington Beach</span>
         <span class="aws-loc-badge">Huntington Park</span>
         <span class="aws-loc-badge">Idyllwild</span>
@@ -320,7 +328,6 @@ require_once __DIR__ . '/includes/header.php';
         <span class="aws-loc-badge">Lake Gregory</span>
         <span class="aws-loc-badge">Lake Sherwood</span>
         <span class="aws-loc-badge">Lake View Terrace</span>
-        <span class="aws-loc-badge">Lakeland Village</span>
         <span class="aws-loc-badge">Lakeside</span>
         <span class="aws-loc-badge">Lakewood</span>
         <span class="aws-loc-badge">Lancaster</span>
@@ -348,7 +355,6 @@ require_once __DIR__ . '/includes/header.php';
         <span class="aws-loc-badge">Meadowbrook</span>
         <span class="aws-loc-badge">Mecca North</span>
         <span class="aws-loc-badge">Meiners Oaks</span>
-        <span class="aws-loc-badge">Menifee</span>
         <span class="aws-loc-badge">Mentone</span>
         <span class="aws-loc-badge">Mid-City</span>
         <span class="aws-loc-badge">Midway City</span>
@@ -381,7 +387,6 @@ require_once __DIR__ . '/includes/header.php';
         <span class="aws-loc-badge">North Tustin</span>
         <span class="aws-loc-badge">Northridge</span>
         <span class="aws-loc-badge">Norwalk</span>
-        <span class="aws-loc-badge">Nuevo</span>
         <span class="aws-loc-badge">Nyeland Acres</span>
         <span class="aws-loc-badge">Oak Glen</span>
         <span class="aws-loc-badge">Oak Hills</span>
@@ -444,7 +449,6 @@ require_once __DIR__ . '/includes/header.php';
         <span class="aws-loc-badge">Rancho Santa Fe</span>
         <span class="aws-loc-badge">Rancho Santa Margarita</span>
         <span class="aws-loc-badge">Redhawk</span>
-        <span class="aws-loc-badge">Redlands</span>
         <span class="aws-loc-badge">Redondo Beach</span>
         <span class="aws-loc-badge">Reseda</span>
         <span class="aws-loc-badge">Reynier Village</span>
@@ -452,7 +456,6 @@ require_once __DIR__ . '/includes/header.php';
         <span class="aws-loc-badge">Rimforest</span>
         <span class="aws-loc-badge">Rolling Hills</span>
         <span class="aws-loc-badge">Rolling Hills Estates</span>
-        <span class="aws-loc-badge">Romoland</span>
         <span class="aws-loc-badge">Rosemead</span>
         <span class="aws-loc-badge">Rossmoor</span>
         <span class="aws-loc-badge">Running Springs</span>
@@ -544,7 +547,6 @@ require_once __DIR__ . '/includes/header.php';
         <span class="aws-loc-badge">Twin Peaks</span>
         <span class="aws-loc-badge">Upland</span>
         <span class="aws-loc-badge">Upper Ojai</span>
-        <span class="aws-loc-badge">Valle Vista</span>
         <span class="aws-loc-badge">Valley Center</span>
         <span class="aws-loc-badge">Valley Glen</span>
         <span class="aws-loc-badge">Valley of Enchantment</span>
@@ -577,7 +579,6 @@ require_once __DIR__ . '/includes/header.php';
         <span class="aws-loc-badge">Whittier</span>
         <span class="aws-loc-badge">Wildomar</span>
         <span class="aws-loc-badge">Wilshire Center</span>
-        <span class="aws-loc-badge">Winchester</span>
         <span class="aws-loc-badge">Windsor Hills</span>
         <span class="aws-loc-badge">Windsor Square</span>
         <span class="aws-loc-badge">Winnetka</span>

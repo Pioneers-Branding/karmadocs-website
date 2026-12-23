@@ -120,7 +120,7 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <?php include __DIR__ . '/template-parts/faq-list.php'; ?>
-    <?php $related_heading = 'Other Plans and Related Care'; $related = [['insurance-rates', 'Insurance we accept'], ['does-cigna-cover-tms-therapy', 'Does Cigna cover TMS?'], ['aetna-psychiatrist', 'Aetna'], ['anthem-blue-cross-psychiatrist', 'Anthem Blue Cross'], ['blue-shield-of-california-psychiatrist', 'Blue Shield of California'], ['iehp-psychiatrist', 'IEHP and Medi-Cal'], ['desert-oasis-healthcare-psychiatrist', 'Desert Oasis Healthcare'], ['medicare-psychiatrist', 'Medicare'], ['tricare-psychiatrist', 'Tricare and TriWest'], ['therapy', 'Therapy and counseling']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php $related_heading = 'Other Plans and Related Care'; $related = [['insurance-rates', 'Insurance we accept'], ['ppo-psychiatrist', 'PPO plans'], ['does-cigna-cover-tms-therapy', 'Does Cigna cover TMS?'], ['aetna-psychiatrist', 'Aetna'], ['anthem-blue-cross-psychiatrist', 'Anthem Blue Cross'], ['blue-shield-of-california-psychiatrist', 'Blue Shield of California'], ['iehp-psychiatrist', 'IEHP and Medi-Cal'], ['desert-oasis-healthcare-psychiatrist', 'Desert Oasis Healthcare'], ['medicare-psychiatrist', 'Medicare'], ['tricare-psychiatrist', 'Tricare and TriWest'], ['therapy', 'Therapy and counseling']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php $cta_heading = 'Check Your Cigna Benefits with Our Team'; include __DIR__ . '/template-parts/cta-band.php'; ?>
 </main>
 <?php require_once __DIR__ . '/includes/footer.php'; ?>
