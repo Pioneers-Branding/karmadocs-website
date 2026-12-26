@@ -16,7 +16,7 @@ require_once dirname(__DIR__, 2) . '/includes/config.php';
 
 $page_key        = 'lp-telehealth-psychiatry';
 $page_title      = 'Telehealth Psychiatry in California | See a Psychiatrist Within 48 Hours | Karma Doctors';
-$meta_desc       = 'Connect with a psychiatrist within 48 hours through secure video visits from home. Online psychiatric evaluation, medication management and follow-ups across California.';
+$meta_desc       = 'Connect with a psychiatrist within 48 hours through secure video visits from home. Online psychiatric evaluation, care planning and follow-up visits across California.';
 $canonical_url   = 'https://karmadocs.com/lp/telehealth-psychiatry/';
 $breadcrumb_name = 'Telehealth Psychiatry';
 $medical_page    = true;
@@ -30,8 +30,8 @@ $faqs = [
     ['q' => 'How quickly can I connect with a psychiatrist?', 'a' => 'Our goal is to help you connect with a psychiatric care provider within 48 hours. Call our team to discuss the earliest available consultation.'],
     ['q' => 'Can I consult a psychiatrist online from home?', 'a' => 'Yes. Eligible patients located in California can access psychiatric consultations through secure video visits, depending on their clinical needs.'],
     ['q' => 'Are online psychiatric consultations confidential?', 'a' => 'KarmaDocs uses a HIPAA-compliant telehealth platform to support secure online consultations.'],
-    ['q' => 'Can I receive medication through an online psychiatric consultation?', 'a' => 'Medication may be prescribed or adjusted through telehealth when clinically appropriate. Prescribing decisions depend on your evaluation, clinician judgment, and applicable regulations. Some medications require additional assessment or an in-person visit.'],
-    ['q' => 'Can I continue my psychiatric treatment through telehealth?', 'a' => 'Medication management and follow-up visits may be available through video consultations, depending on your care plan.'],
+    ['q' => 'What happens after my online psychiatric evaluation?', 'a' => 'Your clinician will talk through what they found and discuss care options with you. Next steps depend on your evaluation and may include therapy, follow-up visits, or an in-person assessment.'],
+    ['q' => 'Can I continue my psychiatric treatment through telehealth?', 'a' => 'Follow-up visits may be available through video consultations, depending on your care plan.'],
     ['q' => 'Does insurance cover online psychiatry consultations?', 'a' => 'Coverage varies depending on your insurance provider and individual plan. Call our team to discuss your benefits and eligibility.'],
     ['q' => 'Do I need to visit the clinic for my first psychiatric evaluation?', 'a' => 'Some initial evaluations may be possible through video consultations. However, certain assessments require an in-person visit depending on your clinical needs.'],
     ['q' => 'Is telehealth suitable for every mental health condition?', 'a' => 'Not necessarily. Your clinician will determine whether online consultation is appropriate or whether an in-person assessment or alternative care pathway is needed.'],
@@ -654,7 +654,7 @@ $ghl_form = function ($suffix = '') use ($e) {
                         ['Connect Within 48 Hours', 'Get connected with a psychiatric care provider within 48 hours of contacting our team, subject to appointment availability.', 'M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14zm-8.5-2.6-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4z'],
                         ['Consult from Home', 'Attend your scheduled consultation through a secure video platform without travelling to a clinic.', 'M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z'],
                         ['Personalized Care Approach', 'Discuss your symptoms, mental health history, and concerns to explore an appropriate care plan.', 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4z'],
-                        ['Convenient Follow-Up Consultations', 'Stay connected with your care team for ongoing medication management and follow-up appointments, where clinically appropriate.', 'M12 4V1L8 5l4 4V6a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z'],
+                        ['Convenient Follow-Up Consultations', 'Stay connected with your care team through follow-up appointments, where clinically appropriate.', 'M12 4V1L8 5l4 4V6a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z'],
                         ['Confidential Online Consultations', 'Discuss your concerns through a secure, HIPAA-compliant telehealth platform.', 'M12 1 3 5v6c0 5.6 3.8 10.7 9 12 5.2-1.3 9-6.4 9-12V5zm-1.5 15.5-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z'],
                     ];
                     foreach ($why as $w): ?>
@@ -704,7 +704,7 @@ $ghl_form = function ($suffix = '') use ($e) {
                     <?php
                     $services = [
                         ['Psychiatric Evaluation', 'An initial assessment to understand your symptoms, medical history, previous treatments, and mental health concerns.', 'M19 3h-4.2A3 3 0 0 0 12 1a3 3 0 0 0-2.8 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm2 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z'],
-                        ['Medication Management', 'Discuss medication effectiveness, dosage adjustments, side effects, and ongoing treatment with your prescribing clinician.', 'M4.2 19.8a6 6 0 0 1 0-8.5l7.1-7.1a6 6 0 0 1 8.5 8.5l-7.1 7.1a6 6 0 0 1-8.5 0zm1.4-7.1a4 4 0 0 0 5.7 5.7l3.5-3.5-5.7-5.7z'],
+                        ['Personal Care Planning', 'Go over your evaluation with your clinician, ask questions, and agree on the next steps for your care.', 'M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14zm-8.5-2.6-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4z'],
                         ['Ongoing Therapy and Counselling', 'Access ongoing therapy through video consultations with available licensed therapists.', 'M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zM8 11a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm4 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm4 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z'],
                         ['Mental Health Follow-Up', 'Stay connected with your clinician to review progress and discuss changes in your care plan.', 'M12 4V1L8 5l4 4V6a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z'],
                     ];
@@ -760,7 +760,7 @@ $ghl_form = function ($suffix = '') use ($e) {
                         'Parents and caregivers with limited time.',
                         'People living in areas far from physical clinics.',
                         'Individuals who prefer consulting from home.',
-                        'Existing patients requiring medication management or follow-up visits.',
+                        'Existing patients who need follow-up visits.',
                         'Individuals who find travelling difficult because of anxiety or mobility concerns.',
                     ] as $w): ?>
                     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-2 15-5-5 1.4-1.4L10 14.2l7.6-7.6L19 8z"/></svg><span><?php echo $e($w); ?></span></li>
