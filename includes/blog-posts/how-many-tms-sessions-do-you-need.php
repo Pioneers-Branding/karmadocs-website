@@ -79,6 +79,14 @@ return '<p class="wp-block-paragraph">If you&#8217;re considering Transcranial M
 
 <p class="wp-block-paragraph">Some newer accelerated and bilateral protocols have reported even higher response rates in preliminary studies, though larger, longer-term studies are still needed before those numbers can be considered fully established. We share these figures not to promise a specific outcome for you personally — no ethical psychiatric practice can do that — but so you can walk into a consultation with realistic, evidence-based expectations rather than either false hope or unnecessary skepticism.</p>
 
+<h2 class="wp-block-heading">How long does each TMS session last?</h2>
+
+<p class="wp-block-paragraph">Most daily sessions take 20 to 40 minutes. The first visit is often longer, about 45 to 60 minutes, because the team finds the right spot and strength for you. You are awake the whole time and can usually go straight back to your day.</p>
+
+<h2 class="wp-block-heading">How long do the results of TMS last?</h2>
+
+<p class="wp-block-paragraph">It varies. Some people feel better for months or longer. For others, symptoms return and a few maintenance sessions may help. Going to every session, sleeping well, staying in therapy and keeping follow-up visits all help. Read more about <a href="/can-depression-come-back-after-treatment">why depression can come back</a>.</p>
+
 <h2 class="wp-block-heading">Common Misconceptions About TMS Session Counts</h2>
 
 <p class="wp-block-paragraph"><strong>&#8220;One or two sessions should be enough.&#8221;</strong> TMS works by gradually encouraging neuroplastic change. It&#8217;s not a single-dose treatment, and expecting results after one or two visits sets up disappointment. The evidence base is built around a full course, not a handful of sessions.</p>

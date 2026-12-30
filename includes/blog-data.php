@@ -83,7 +83,8 @@ function get_blog_index() {
             'image'           => '/assets/blog/freepik-therapy-session-in-a-warm-office-natural-light-pla-4.webp',
             'image_alt'       => 'Therapy session in a warm, naturally lit office',
             'excerpt'         => 'Most Anthem Blue Cross plans cover therapy and psychiatry visits. Here is what is usually covered, what you will pay, and how to check your benefits first.',
-            'meta_desc'       => 'Does Anthem Blue Cross cover therapy and psychiatry? What is covered, costs, referrals, telehealth and how to check your benefits. Care in Palm Springs.',
+            'meta_desc'       => 'Does Anthem Blue Cross cover therapy and psychiatry? What is covered, costs, referrals, telehealth and how to check your benefits. Care in Palm Springs.',
+
         ],
 // data-post-slug="holiday-depression-why-it-hits-and-what-helps"
         [
@@ -142,22 +143,22 @@ function get_blog_index() {
         [
             'id'              => 2318,
             'slug'            => 'how-to-deal-with-anxiety-when-it-affects-daily-life',
-            'title'           => 'How to Deal With Anxiety When It Affects Daily Life',
-            'meta_title'      => 'How to Deal With Anxiety When It Affects Daily Life',
+            'title'           => 'How to Deal With Anxiety and Calm It Day to Day',
+            'meta_title'      => 'How to Deal With Anxiety and Calm It Day to Day',
             'author'          => 'Karma Doctors Team',
             'date'            => 'November 17, 2026',
             'date_iso'        => '2026-11-17',
             'category'        => 'Anxiety',
             'related_heading' => 'Anxiety Care & Coping',
             'related_slugs'   => [
-                'how-to-calm-anxiety-proven-tips-that-actually-work',
+                'benefits-of-therapy-for-anxiety-how-professional-support-can-transform-mental-health',
                 'what-are-the-best-treatments-for-anxiety',
                 'physical-symptoms-of-anxiety-most-people-dont-recognize',
             ],
             'image'           => '/assets/blog/how-to-deal-with-anxiety-affecting-daily-life.webp',
             'image_alt'       => 'Woman at her home desk feeling overwhelmed by anxiety that affects her daily life',
             'excerpt'         => 'Is anxiety getting in the way of work, sleep, or relationships? Learn the warning signs, 9 proven coping strategies, and when to see a psychiatrist.',
-            'meta_desc'       => 'How to deal with anxiety when it affects daily life: warning signs, 9 proven coping tips, when to see a psychiatrist, and anxiety care in Palm Springs, CA.',
+            'meta_desc'       => 'How to deal with anxiety: quick ways to calm it, habits that help each day, signs it is taking over and when to see a psychiatrist in Palm Springs.',
         ],
         [
             'id'              => 2310,
@@ -200,8 +201,8 @@ function get_blog_index() {
         [
             'id' => 2293,
             'slug' => 'is-tms-a-hoax',
-            'title' => 'Is TMS a Hoax? The Truth Behind TMS Therapy & Results',
-            'meta_title' => 'Is TMS a Hoax? The Truth Behind TMS Therapy & Results',
+            'title' => 'Is TMS a Hoax or Legitimate? What the Research Shows',
+            'meta_title' => 'Is TMS a Hoax or Legitimate? What the Research Shows',
             'author' => 'Karma Doctors Team',
             'date' => 'October 13, 2026',
             'date_iso' => '2026-10-13',
@@ -278,41 +279,28 @@ function get_blog_index() {
         [
             'id' => 2243,
             'slug' => 'how-many-tms-sessions-do-you-need',
-            'title' => 'How Many TMS Sessions Do You Need to See Results? Expert TMS Advice',
+            'title' => 'How Many TMS Sessions Do You Need, and How Long Do They Last?',
             'author' => 'Karma Doctors Team',
             'date' => 'July 5, 2026',
             'date_iso' => '2026-07-05',
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/e733c38b-9c51-4c42-a57d-55ae9e7f807e.webp',
             'excerpt' => 'If you’re considering Transcranial Magnetic Stimulation (TMS) for depression, anxiety, OCD, or PTSD, you’ve probably already asked your search engine some version of this question: how many sessions until I actually...',
-            'meta_title' => 'How Many TMS Sessions Do You Need? Typical Course Length',
-            'meta_desc' => 'How many TMS sessions do you need? Learn the typical course for depression, anxiety, OCD and PTSD, and how progress is reviewed. Call (951) 297-8375.',
+            'meta_title' => 'How Many TMS Sessions Do You Need? How Long Each Lasts',
+            'meta_desc' => 'How many TMS sessions do you need, how long does each one take and how long do results last? Typical timelines explained. Call (951) 297-8375.',
         ],
         [
             'id' => 2233,
             'slug' => 'tms-therapy-near-me-that-accepts-medicaid',
-            'title' => 'TMS Therapy Near Me That Accepts Medicaid in Palm Springs, CA: What You Need to Know',
+            'title' => 'Does Medicaid or Medi-Cal Cover TMS Therapy in California?',
             'author' => 'Karma Doctors Team',
             'date' => 'June 18, 2026',
             'date_iso' => '2026-06-18',
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/chatgpt-image-jul-3-2026-01-35-33-pm.webp',
             'excerpt' => 'If you’ve been searching for “TMS therapy near me Medicaid“, you’re likely looking for an effective depression treatment that’s both accessible and affordable. For many individuals living with depression, anxiety, or...',
-            'meta_title' => 'TMS Therapy Near Me Accepting Medicaid in Palm Springs',
-            'meta_desc' => 'Searching for TMS therapy near me that accepts Medicaid? Learn how coverage works and how to check your options in Palm Springs. Call (951) 297-8375.',
-        ],
-        [
-            'id' => 2226,
-            'slug' => 'what-does-tms-therapy-help-with',
-            'title' => 'What Does TMS Therapy Help With?',
-            'author' => 'Karma Doctors Team',
-            'date' => 'June 13, 2026',
-            'date_iso' => '2026-06-13',
-            'category' => 'TMS Therapy',
-            'image' => '/assets/blog/chatgpt-image-jun-13-2026-08-09-59-pm.webp',
-            'excerpt' => 'For many people living with mental health conditions, finding the right treatment can feel like a long and frustrating journey. While medication and therapy help countless individuals manage their symptoms, others...',
-            'meta_desc' => 'What does TMS therapy help with? See the conditions it is used for, including depression, OCD and anxiety, and who may qualify. Call (951) 297-8375.',
-            'meta_title' => 'What Does TMS Therapy Help With? Conditions Treated',
+            'meta_title' => 'Does Medicaid or Medi-Cal Cover TMS in California?',
+            'meta_desc' => 'Does Medicaid or Medi-Cal cover TMS? How plans decide, what they ask for, and which plans we accept in Palm Springs, including IEHP. Call (951) 297-8375.',
         ],
         [
             'id' => 2210,
@@ -326,19 +314,6 @@ function get_blog_index() {
             'excerpt' => 'Every year, Mental Health Awareness Month serves as an important reminder: mental health is just as important as physical health. Yet many people across Coachella Valley, Palm Springs, Rancho Mirage, Palm Desert,...',
             'meta_title' => 'Why Mental Health Awareness Month Matters in 2026 Now',
             'meta_desc' => 'Mental Health Awareness Month is a reminder that mental health matters as much as physical health. See why it matters and when to seek support in Palm Springs.',
-        ],
-        [
-            'id' => 2207,
-            'slug' => 'how-can-i-get-tms-for-ocd',
-            'title' => 'How Can I Get TMS for OCD in Coachella Valley? A Complete Guide to Treatment Options',
-            'author' => 'Karma Doctors Team',
-            'date' => 'May 16, 2026',
-            'date_iso' => '2026-05-16',
-            'category' => 'OCD',
-            'image' => '/assets/blog/gemini-generated-image-wvui6wwvui6wwvui-photoroom.webp',
-            'excerpt' => 'Living with obsessive thoughts and compulsive behaviors can feel emotionally exhausting. For many people with OCD, daily routines become controlled by anxiety, repetitive rituals, and intrusive thoughts that are...',
-            'meta_title' => 'How to Get TMS for OCD in the Coachella Valley, CA',
-            'meta_desc' => 'How can I get TMS for OCD? Learn who qualifies, what the evaluation involves, and how to start treatment in the Coachella Valley. Call (951) 297-8375.',
         ],
         [
             'id' => 2199,
@@ -395,28 +370,15 @@ function get_blog_index() {
         [
             'id' => 2156,
             'slug' => 'what-are-tms-treatments',
-            'title' => 'What Are TMS Treatments? A Complete Guide to Transcranial Magnetic Stimulation',
+            'title' => 'What Is TMS Therapy? How It Works and What It Helps With',
             'author' => 'Karma Doctors Team',
             'date' => 'April 6, 2026',
             'date_iso' => '2026-04-06',
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/gemini-generated-image-xelnw8xelnw8xeln.webp',
             'excerpt' => 'Mental health treatment has evolved rapidly—but many patients still struggle to find relief through medications or therapy alone. That’s where Transcranial Magnetic Stimulation (TMS) comes in. TMS treatments are a...',
-            'meta_title' => 'What Is TMS Therapy? How TMS Treatments Work | KarmaDocs',
+            'meta_title' => 'What Is TMS Therapy? How It Works and What It Treats',
             'meta_desc' => 'What is TMS therapy? Learn how magnetic pulses are used, what a session feels like, and who it may help. Book a TMS consultation in Palm Springs, CA.',
-        ],
-        [
-            'id' => 2176,
-            'slug' => 'how-to-calm-anxiety-proven-tips-that-actually-work',
-            'title' => 'How to Calm Anxiety: Proven Tips That Actually Work',
-            'author' => 'Karma Doctors Team',
-            'date' => 'April 4, 2026',
-            'date_iso' => '2026-04-04',
-            'category' => 'Anxiety',
-            'image' => '/assets/blog/d354ce85-b10d-441b-bc95-b8e4d108af80.webp',
-            'excerpt' => 'Feeling overwhelmed, on edge, or unable to breathe deeply? If you’ve been searching for how to calm anxiety, you are not alone. Anxiety is one of the most common mental health challenges in America, affecting...',
-            'meta_title' => 'How to Calm Anxiety: Proven Tips That Work | KarmaDocs',
-            'meta_desc' => 'How to calm anxiety when you feel overwhelmed or on edge: practical techniques to try now and when to see a psychiatrist. Call (951) 297-8375.',
         ],
         [
             'id' => 1005,
@@ -540,7 +502,7 @@ function get_blog_index() {
         [
             'id' => 379,
             'slug' => 'adhd-online-doctors',
-            'title' => 'ADHD Online Doctors: The Smart Way to Get Expert ADHD Care from Home',
+            'title' => 'Online ADHD Treatment: How Seeing an ADHD Doctor From Home Works',
             'author' => 'Karma Doctors Team',
             'date' => 'January 21, 2026',
             'date_iso' => '2026-01-21',
@@ -548,25 +510,25 @@ function get_blog_index() {
             'image' => '/assets/blog/personality-disorders.webp',
             'excerpt' => '📋 Table of Contents ADHD Online Doctors: The Smart Way to Get Expert ADHD Care from Home Getting help for ADHD shouldn’t be complicated — and now, it isn’t.If you’re searching for ADHD online doctors, you can now...',
             'meta_title' => 'Online ADHD Treatment: See an ADHD Doctor From Home',
-            'meta_desc' => 'Looking for an online ADHD doctor? Learn how virtual ADHD evaluation and treatment works, what can be prescribed, and how to start with Karma Doctors.',
+            'meta_desc' => 'Online ADHD treatment explained: how a video evaluation works, what can be prescribed, red flags to avoid and how to start. Call (951) 297-8375.',
         ],
         [
             'id' => 378,
             'slug' => 'best-psychiatrist-california-how-to-find-expert-mental-health-care',
-            'title' => 'Best Psychiatrist California: How to Find Expert Mental Health Care',
+            'title' => 'How to Find the Right Psychiatrist in California',
             'author' => 'Karma Doctors Team',
             'date' => 'January 8, 2026',
             'date_iso' => '2026-01-08',
             'category' => 'Mental Health',
             'image' => '/assets/blog/908e689a-58db-422e-bb2a-ce934f252a05.webp',
             'excerpt' => '📋 Table of Contents Best Psychiatrist California: How to Find Expert Mental Health Care If you’re searching for the best psychiatrist California has to offer, you need a doctor who combines professional expertise,...',
-            'meta_title' => 'Best Psychiatrist in California: How to Find Good Care',
-            'meta_desc' => 'If you’re searching for the best psychiatrist California has to offer, you need a doctor who combines professional expertise, compassion, and a...',
+            'meta_title' => 'How to Find a Psychiatrist in California: What to Check',
+            'meta_desc' => 'How to find a psychiatrist in California: which kind you need, how to check a license for free, what it costs and what to ask. Call (951) 297-8375.',
         ],
         [
             'id' => 381,
             'slug' => 'is-tms-therapy-covered-by-insurance-complete-guide-for',
-            'title' => 'Is TMS Therapy Covered by Insurance? Complete Guide for 2025',
+            'title' => 'Is TMS Therapy Covered by Insurance? A Complete Guide',
             'author' => 'Karma Doctors Team',
             'date' => 'December 17, 2025',
             'date_iso' => '2025-12-17',
@@ -694,19 +656,6 @@ function get_blog_index() {
             'meta_desc' => 'Atypical depression treatment options: learn the symptoms, medications, therapy and TMS, and when to see a psychiatrist in Palm Springs, CA.',
         ],
         [
-            'id' => 355,
-            'slug' => 'adhd-treatment-online-can-it-work',
-            'title' => 'ADHD Treatment Online: Can it Work?',
-            'author' => 'Karma Doctors Team',
-            'date' => 'June 27, 2025',
-            'date_iso' => '2025-06-27',
-            'category' => 'ADHD',
-            'image' => '/assets/blog/slider-humb-2.webp',
-            'excerpt' => '📋 Table of Contents Explore related topics on mental health care: learn about comprehensive mental health services in Palm Springs and understand the evidence behind psychiatric treatment. According to Wikipedia’s...',
-            'meta_desc' => 'Can ADHD treatment online work? Learn how virtual ADHD care compares with in-person visits and how to start. Book an evaluation with Karma Doctors.',
-            'meta_title' => 'ADHD Treatment Online: Can It Work for You? | KarmaDocs',
-        ],
-        [
             'id' => 354,
             'slug' => 'the-pros-cons-of-tms-therapy',
             'title' => 'The Pros & Cons of TMS Therapy',
@@ -759,19 +708,6 @@ function get_blog_index() {
             'meta_desc' => 'Patients should be aware of the roles that their healthcare providers play in assisting them in achieving their intended health outcomes and goals when...',
         ],
         [
-            'id' => 358,
-            'slug' => 'the-effectiveness-of-tms-on-treatment-resistant-depression',
-            'title' => 'The Effectiveness of TMS on Treatment Resistant Depression',
-            'author' => 'Karma Doctors Team',
-            'date' => 'April 8, 2025',
-            'date_iso' => '2025-04-08',
-            'category' => 'TMS Therapy',
-            'image' => '/assets/blog/tms-helping-veterans-address-mental-health-challenges.webp',
-            'excerpt' => '📋 Table of Contents Explore related topics: discover bipolar disorder vs mood swings and learn the early warning signs of bipolar disorder. According to Wikipedia’s article on bipolar disorder, it is characterized by...',
-            'meta_title' => 'The Effectiveness of TMS on Treatment Resistant Depression',
-            'meta_desc' => 'Written by: Saumya Sawant Approximately 21 million adults in the United States suffer from depression each year, and this number is said to only rise in...',
-        ],
-        [
             'id' => 360,
             'slug' => 'embracing-diversity-in-mental-health-care-culturally-responsive-psychiatry',
             'title' => 'Embracing Diversity In Mental Health Care: Culturally Responsive Psychiatry',
@@ -783,19 +719,6 @@ function get_blog_index() {
             'excerpt' => '📋 Table of Contents Learn more about mental health treatment options: explore TMS therapy insurance coverage and understand the cost of TMS without insurance. According to Wikipedia’s article on TMS, transcranial...',
             'meta_title' => 'Culturally Responsive Psychiatry & Diversity in Care',
             'meta_desc' => 'Culturally responsive psychiatry respects your background, beliefs and language in care. Learn why it matters and how Karma Doctors approaches it.',
-        ],
-        [
-            'id' => 386,
-            'slug' => 'top-10-psychiatrists-in-california-your-guide-to-trusted-mental-health-care',
-            'title' => 'Top 10 Psychiatrists in California: Your Guide to Trusted Mental Health Care',
-            'author' => 'Karma Doctors Team',
-            'date' => 'February 19, 2025',
-            'date_iso' => '2025-02-19',
-            'category' => 'Mental Health',
-            'image' => '/assets/blog/top-psychiatrists-in-california-guide.webp',
-            'excerpt' => '📋 Table of Contents Top 10 Psychiatrists in California: Your Guide to Trusted Mental Health Care Finding the right psychiatrist is a life changing decision. When people search for the Top 10 Psychiatrists in...',
-            'meta_title' => 'Top Psychiatrists in California: Finding Trusted Care',
-            'meta_desc' => 'Top 10 Psychiatrists in California: Your Guide to Trusted Mental Health Care Learn about symptoms, options, and evidence-based care at Karma Doctors & Associa',
         ],
         [
             'id' => 393,
@@ -811,19 +734,6 @@ function get_blog_index() {
             'excerpt' => '📋 Table of Contents Post-Traumatic Stress Disorder (PTSD) is a mental health condition that can significantly impact daily life. A common and important question many people ask is: Is PTSD considered a disability?...',
             'meta_desc' => 'Is PTSD a disability? It can be under the ADA. See what counts, the changes you can ask for at work, how benefits differ and when to get an evaluation.',
             'meta_title' => 'Is PTSD a Disability? ADA Rights and Benefits Explained',
-        ],
-        [
-            'id' => 388,
-            'slug' => 'is-tms-therapy-legitimate-a-2026-evidence-based-guide',
-            'title' => 'Is TMS Therapy Legitimate? A 2026 Evidence-Based Guide',
-            'author' => 'Karma Doctors Team',
-            'date' => 'January 24, 2025',
-            'date_iso' => '2025-01-24',
-            'category' => 'TMS Therapy',
-            'image' => '/assets/blog/screen-shot-2023-02-27-at-6-48-35-pm.webp',
-            'excerpt' => '📋 Table of Contents Mental health treatments have evolved rapidly over the last decade, and one therapy that continues to raise questions is Transcranial Magnetic Stimulation (TMS). If you or someone you love has...',
-            'meta_title' => 'Is TMS Therapy Legitimate? A 2026 Evidence-Based Guide',
-            'meta_desc' => 'Is TMS therapy legitimate? Review the evidence, FDA clearance and who may benefit in this 2026 guide. Book a TMS consultation in Palm Springs.',
         ],
         [
             'id' => 389,
@@ -895,19 +805,6 @@ function get_blog_index() {
             'meta_desc' => 'What is Deep TMS therapy? Learn how the process works, possible benefits and who it may suit. Book a Deep TMS consultation in Palm Springs, CA.',
         ],
         [
-            'id' => 367,
-            'slug' => 'how-long-does-tms-therapy-last',
-            'title' => 'How Long Does TMS Therapy Last?',
-            'author' => 'Karma Doctors Team',
-            'date' => 'October 21, 2024',
-            'date_iso' => '2024-10-21',
-            'category' => 'TMS Therapy',
-            'image' => '/assets/blog/services-1.webp',
-            'excerpt' => '📋 Table of Contents For expert psychiatric evaluation in California, visit our Palm Springs mental health center. Learn how to find the best psychiatrist in California for your unique needs. According to Wikipedia’s...',
-            'meta_desc' => 'How long does TMS therapy last? Learn session length, the usual course and how long benefits may continue. Call (951) 297-8375 in Palm Springs.',
-            'meta_title' => 'How Long Does TMS Therapy Last? Session and Course Length',
-        ],
-        [
             'id' => 366,
             'slug' => 'is-anxiety-a-disability-the-legal-and-medical-truth',
             'title' => 'Is Anxiety a Disability? The Legal and Medical Truth',
@@ -923,35 +820,9 @@ function get_blog_index() {
             'meta_desc' => 'Is anxiety a disability? It can be under the ADA when it limits daily life. See what counts, the changes you can ask for at work and how benefits differ.',
         ],
         [
-            'id' => 369,
-            'slug' => 'how-tms-is-helping-veterans-address-mental-health-challenges',
-            'title' => 'How TMS Is Helping Veterans Address Mental Health Challenges',
-            'author' => 'Karma Doctors Team',
-            'date' => 'September 17, 2024',
-            'date_iso' => '2024-09-17',
-            'category' => 'TMS Therapy',
-            'image' => '/assets/blog/tms-helping-veterans-address-mental-health-challenges.webp',
-            'excerpt' => '📋 Table of Contents Veterans commonly experience a number of challenges after leaving active military service, and the transition back to civilian life is not always a smooth one. Many veterans return home with...',
-            'meta_title' => 'How TMS Is Helping Veterans Address Mental Health Challenges',
-            'meta_desc' => 'Veterans commonly experience a number of challenges after leaving active military service, and the transition back to civilian life is not always a smooth...',
-        ],
-        [
-            'id' => 368,
-            'slug' => 'how-tms-helps-military-members-dependents',
-            'title' => 'How TMS Helps Military Members & Dependents?',
-            'author' => 'Karma Doctors Team',
-            'date' => 'September 3, 2024',
-            'date_iso' => '2024-09-03',
-            'category' => 'TMS Therapy',
-            'image' => '/assets/blog/benefits-of-tms-for-military-personnel.webp',
-            'excerpt' => '📋 Table of Contents Explore related topics: learn about our mental health services in Palm Springs and understand the physical symptoms of anxiety. According to Wikipedia’s article on anxiety, it is one of the most...',
-            'meta_desc' => 'Learn how TMS therapy can help military members and dependents with depression, PTSD and anxiety, and how coverage works. Call (951) 297-8375.',
-            'meta_title' => 'How TMS Helps Military Members and Their Dependents',
-        ],
-        [
             'id' => 371,
             'slug' => 'what-are-the-best-treatments-for-anxiety',
-            'title' => 'What are the Best Treatments for Anxiety?',
+            'title' => 'Anxiety Treatment Options: What Works and How to Choose',
             'author' => 'Karma Doctors Team',
             'date' => 'August 29, 2024',
             'date_iso' => '2024-08-29',
@@ -959,20 +830,20 @@ function get_blog_index() {
             'image' => '/assets/blog/visual-selection-2025-10-16t123102-377.webp',
             'excerpt' => '📋 Table of Contents Feeling anxious is a part of life — we all worry about exams, jobs, or relationships sometimes. But when anxiety becomes constant, overwhelming, or affects daily life, it may be a sign of an...',
             'meta_desc' => 'What are the best treatments for anxiety? Compare therapy, medication, lifestyle steps and TMS, and learn when to see a psychiatrist in Palm Springs.',
-            'meta_title' => 'What Are the Best Treatments for Anxiety? | Karma Doctors',
+            'meta_title' => 'Anxiety Treatment Options: Therapy, Medicine and More',
         ],
         [
             'id' => 370,
             'slug' => 'benefits-of-tms-for-military-personnel-addressing-unique-challenges',
-            'title' => 'Benefits of TMS for Military Personnel: Addressing Unique Challenges',
+            'title' => 'TMS Therapy for Veterans, Service Members and Military Families',
             'author' => 'Karma Doctors Team',
             'date' => 'August 14, 2024',
             'date_iso' => '2024-08-14',
             'category' => 'TMS Therapy',
             'image' => '/assets/blog/untitled-design-2023-02-10t171153-768.webp',
             'excerpt' => '📋 Table of Contents Military members must endure significant physical, emotional, and psychological stress in an infinite number of scenarios, from combat operations to readjusting to civilian lifestyles. Explore...',
-            'meta_title' => 'Benefits of TMS Therapy for Military Personnel and Veterans',
-            'meta_desc' => 'Military members must endure significant physical, emotional, and psychological stress in an infinite number of scenarios, from combat operations to...',
+            'meta_title' => 'TMS Therapy for Veterans and Military Families',
+            'meta_desc' => 'TMS for veterans, service members and spouses: what it is cleared for, how TRICARE fits in and how to plan around a move. Call (951) 297-8375.',
         ],
         [
             'id' => 373,
@@ -1016,7 +887,7 @@ function get_blog_index() {
         [
             'id' => 374,
             'slug' => 'what-are-the-treatments-for-ptsd',
-            'title' => 'What are the Treatments for PTSD?',
+            'title' => 'PTSD Treatment Options: Therapy, Medication and TMS',
             'author' => 'Karma Doctors Team',
             'date' => 'June 5, 2024',
             'date_iso' => '2024-06-05',
@@ -1024,7 +895,7 @@ function get_blog_index() {
             'image' => '/assets/blog/adobestock-motortion-ptsd-jpeg.webp',
             'excerpt' => '📋 Table of Contents What are the Treatments for PTSD? Post-Traumatic Stress Disorder (PTSD) is a mental health condition that develops after experiencing or witnessing a traumatic event such as violence, abuse, war,...',
             'meta_desc' => 'What are the treatments for PTSD? Learn about therapy, medication and TMS, and how care is chosen. Call (951) 297-8375 to book in Palm Springs.',
-            'meta_title' => 'What Are the Treatments for PTSD? Options Explained',
+            'meta_title' => 'PTSD Treatment Options: Therapy, Medication and TMS',
         ],
         [
             'id' => 362,
@@ -1183,13 +1054,23 @@ function get_related_blog_posts($slug, $limit = 3) {
         }
     }
 
-    // 2. Default to same category
-    $related = [];
-    foreach ($all as $post) {
-        if ($post['slug'] !== $slug && $post['category'] === $current['category']) {
-            $related[] = $post;
-            if (count($related) >= $limit) break;
-        }
+    // 2. Two posts closest in topic, then the next post in the category, so every post is linked from somewhere
+    $skip = ['the','and','for','how','what','are','does','can','you','your','with','when','that','need','know','tms','therapy','treatment','without','cause','cover'];
+    $words = function ($s) use ($skip) { return array_diff(preg_split('/[-_]/', $s), $skip); };
+    $n = count($all);
+    $at = array_search($slug, array_column($all, 'slug'), true);
+    $score = [];
+    $next = null;
+    for ($i = 1; $i < $n; $i++) {
+        $post = $all[($at + $i) % $n];
+        $same = $post['category'] === $current['category'];
+        if ($same && $next === null) { $next = $post; continue; }
+        $shared = count(array_filter(array_intersect($words($slug), $words($post['slug'])), function ($w) { return strlen($w) > 2; }));
+        $score[($at + $i) % $n] = $shared * 2 + ($same ? 1 : 0) - $i / 1000;
     }
+    arsort($score);
+    $related = [];
+    foreach (array_slice(array_keys($score), 0, $next ? $limit - 1 : $limit) as $k) $related[] = $all[$k];
+    if ($next) $related[] = $next;
     return $related;
 }

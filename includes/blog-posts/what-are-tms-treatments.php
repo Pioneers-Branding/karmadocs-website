@@ -190,7 +190,7 @@ return '<p class="wp-block-paragraph">Mental health treatment has evolved rapidl
 
 <li>30–35% achieve full remission</li>
 
-<li><a href="/the-effectiveness-of-tms-on-treatment-resistant-depression">Highly effective in treatment-resistant depression</a></li>
+<li><a href="/treatment-resistant-depression">Highly effective in treatment-resistant depression</a></li>
 </ul>
 
 <p class="wp-block-paragraph">Results vary based on:</p>
@@ -205,7 +205,7 @@ return '<p class="wp-block-paragraph">Mental health treatment has evolved rapidl
 
 <h2 class="wp-block-heading">How Long Do TMS Results Last?</h2>
 
-<p class="wp-block-paragraph">Many patients experience relief for <a href="/how-long-does-tms-therapy-last">6 months to over a year</a>.</p>
+<p class="wp-block-paragraph">Many patients experience relief for <a href="/how-many-tms-sessions-do-you-need">6 months to over a year</a>.</p>
 
 <h3 class="wp-block-heading">Maintenance Options:</h3>
 
@@ -242,6 +242,12 @@ return '<p class="wp-block-paragraph">Mental health treatment has evolved rapidl
 </ul>
 
 <p class="wp-block-paragraph">Most <a href="/what-are-the-side-effects-of-tms-things-you-must-know">side effects of TMS therapy</a> <strong>decrease after the first few sessions</strong>.</p>
+
+<h2 class="wp-block-heading">What does TMS therapy help with?</h2>
+
+<p class="wp-block-paragraph">TMS is FDA-cleared for major depression, including <a href="/treatment-resistant-depression">depression that medicine has not helped</a>, and some devices are cleared for <a href="/tms-for-ocd">OCD</a>.</p>
+
+<p class="wp-block-paragraph">Doctors also study TMS for other conditions. These uses are off-label, which means the evidence is thinner and insurance may not pay. Read more about <a href="/can-tms-therapy-help-ptsd">TMS and PTSD</a> and <a href="/does-tms-help-with-adhd">TMS and ADHD</a>.</p>
 
 <h2 class="wp-block-heading">Who Should Consider TMS Therapy?</h2>
 

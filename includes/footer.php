@@ -1,3 +1,4 @@
+<?php require __DIR__ . '/read-next.php'; ?>
 <?php
 require_once __DIR__ . '/config.php';
 ?>

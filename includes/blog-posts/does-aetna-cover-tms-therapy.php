@@ -82,7 +82,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <p class="wp-block-paragraph">The primary indication covered by Aetna. For patients whose depression persists despite medications, TMS helps over 60% of patients experience significant symptom reduction, with over 30% achieving complete remission.</p>
 
 <h3 class="wp-block-heading">2. Obsessive-Compulsive Disorder (OCD)</h3>
-<p class="wp-block-paragraph">Aetna covers specialized Deep TMS protocols for OCD when patients have not responded to standard SSRIs and therapy. Read our clinical guide on <a href="/how-can-i-get-tms-for-ocd">how to get TMS for OCD</a> for details.</p>
+<p class="wp-block-paragraph">Aetna covers specialized Deep TMS protocols for OCD when patients have not responded to standard SSRIs and therapy. Read our clinical guide on <a href="/tms-for-ocd">how to get TMS for OCD</a> for details.</p>
 
 <h3 class="wp-block-heading">3. Depressive Symptoms with Anxious Distress</h3>
 <p class="wp-block-paragraph">Aetna covers TMS for major depression accompanied by anxious distress, helping relieve co-occurring anxiety symptoms. Explore our <a href="/anxiety">anxiety disorder treatments</a>, <a href="/ocd">OCD care</a>, <a href="/ptsd">PTSD services</a>, and <a href="/bipolar">bipolar depression support</a>.</p>

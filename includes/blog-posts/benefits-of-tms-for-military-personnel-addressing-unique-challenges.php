@@ -12,10 +12,8 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <li><a href="#why-military-personnel-face-unique-mental-health-struggles">Why Military Personnel Face Unique Mental Health Struggles</a></li>
 <li><a href="#7-key-benefits-of-tms-for-military-personnel">7 Key Benefits of TMS for Military Personnel</a></li>
 <li><a href="#comparing-tms-to-traditional-treatments">Comparing TMS to Traditional Treatments</a></li>
-<li><a href="#real-stories-how-veterans-found-relief-with-tms">Real Stories: How Veterans Found Relief with TMS</a></li>
 <li><a href="#accessibility-and-availability-of-tms-for-military-personnel">Accessibility and Availability of TMS for Military Personnel</a></li>
 <li><a href="#conclusion-an-optimistic-way-forward-with-tms">Conclusion: An Optimistic Way Forward with TMS</a></li>
-<li><a href="#faqs-on-tms-for-military-personnel">FAQs on TMS for Military Personnel</a></li>
 </ul>
 
 </div></div>
@@ -102,12 +100,6 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">The best outcomes involve a multi-modal approach. E.g., TMS, counseling, along with mindfulness exercises, physical exercise, and peer support groups.</p>
 
-<h2 class="wp-block-heading" id="real-stories-how-veterans-found-relief-with-tms" id="aioseo-real-stories-how-veterans-found-relief-with-tms">Real Stories: How Veterans Found Relief with TMS</h2>
-
-<p class="wp-block-paragraph">TMS has been shown to yield significant improvements for many veterans struggling with depression and PTSD, even after years of suffering. It is common for individuals to recover their sleep cycle and experience any enjoyment in life for the first time in decades. For veterans who once accepted a life of suffering and despair, TMS is a chance at a new life they never believed possible.</p>
-
-<p class="wp-block-paragraph">(For further stories, consult the lists of the <a href="https://www.va.gov/health-care/health-needs-conditions/mental-health/" target="_blank" rel="noopener nofollow" title="">Department of Veterans Affairs</a> resources.)</p>
-
 <h2 class="wp-block-heading" id="accessibility-and-availability-of-tms-for-military-personnel" id="aioseo-accessibility-and-availability-of-tms-for-military-personnel">Accessibility and Availability of TMS for Military Personnel</h2>
 
 <p class="wp-block-paragraph"><strong>VA Hospital and Coverage</strong>:</p>
@@ -118,6 +110,21 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">Private TMS clinics may also provide care to military personnel; some clinics may even partner with veteran organizations to reduce cost and access.</p>
 
+<h2 class="wp-block-heading">TMS for spouses and military families</h2>
+
+<p class="wp-block-paragraph">Long separations, frequent moves and worry about a loved one affect the whole family. A spouse with major depression can be evaluated for TMS in the same way as a service member.</p>
+
+<h2 class="wp-block-heading">Before you start TMS</h2>
+
+<ul class="wp-block-list">
+<li>Bring a list of the medicines you have tried, with doses if you know them</li>
+<li>Tell the clinic about any metal in or near your head, including shrapnel, and any past seizure or head injury</li>
+<li>Plan around a move or deployment, because a course usually takes four to six weeks of weekday visits</li>
+<li>Ask about approval first. Here is <a href="/does-tricare-cover-tms-therapy-everything-you-need-to-know">how TRICARE covers TMS</a></li>
+</ul>
+
+<p class="wp-block-paragraph">TMS is FDA-cleared for major depression. For PTSD it is off-label, so ask your doctor what to expect.</p>
+
 <h2 class="wp-block-heading" id="conclusion-an-optimistic-way-forward-with-tms" id="aioseo-conclusion-an-optimistic-way-forward-with-tms">Conclusion: An Optimistic Way Forward with TMS</h2>
 
 <p class="wp-block-paragraph">Military members have to face several challenges related to mental health. The use of Transcranial Magnetic Stimulation provides hope for all military types of personnel. It reduces PTSD symptoms, builds resilience in new situations, and helps improve focus. Most importantly, it builds personal empowerment over chronic conditions.</p>
@@ -127,11 +134,9 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <p class="wp-block-paragraph"><strong>Also, read these blogs:</strong></p>
 
 <ul class="wp-block-list">
-<li><a href="/how-tms-is-helping-veterans-address-mental-health-challenges" title="How TMS Is Helping Veterans Address Mental Health Challenges">How TMS Is Helping Veterans Address Mental Health Challenges</a></li>
+<li>How TMS Is Helping Veterans Address Mental Health Challenges</li>
 
-<li><a href="/how-tms-helps-military-members-dependents" title="How TMS Helps Military Members &amp; Dependents?">How TMS Helps Military Members &amp; Dependents</a></li>
+<li>How TMS Helps Military Members &amp; Dependents</li>
 </ul>
 
-<h2 class="wp-block-heading" id="faqs-on-tms-for-military-personnel" id="aioseo-faqs-on-tms-for-military-personnel">FAQs on TMS for Military Personnel</h2>
-
-<p class="wp-block-paragraph"></p>';
+';

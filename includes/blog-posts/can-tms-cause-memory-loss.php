@@ -49,7 +49,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <li><strong>Promotes Neuroplasticity:</strong> Repeated TMS sessions encourage the growth of new synaptic connections over time.</li>
 </ul>
 
-<p class="wp-block-paragraph">For an in-depth look at treatment mechanics, read our complete guide on <a href="/is-tms-therapy-legitimate-a-2026-evidence-based-guide">is TMS therapy legitimate and evidence-based</a>.</p>
+<p class="wp-block-paragraph">For an in-depth look at treatment mechanics, read our complete guide on <a href="/is-tms-a-hoax">is TMS therapy legitimate and evidence-based</a>.</p>
 
 <h2 class="wp-block-heading" id="what-medical-evidence-shows">Does TMS Cause Memory Loss? What Clinical Research Shows</h2>
 

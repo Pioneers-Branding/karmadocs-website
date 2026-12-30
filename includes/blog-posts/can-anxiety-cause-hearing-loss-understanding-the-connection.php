@@ -19,7 +19,7 @@ return '<p class="wp-block-paragraph"><strong>Can anxiety cause hearing loss?</s
 
 <p class="wp-block-paragraph">So, <strong>can anxiety cause hearing loss?</strong> In most cases, anxiety is not considered a direct cause of permanent hearing loss. Hearing loss can develop because of several factors, including aging, prolonged exposure to loud noise, ear infections, earwax buildup, certain medications, injuries, and other medical conditions.</p>
 
-<p class="wp-block-paragraph">However, anxiety can affect concentration and the way the brain responds to sensory information. When you are anxious, your attention may become focused on possible threats or physical sensations. This can make ordinary sounds feel different or make it harder to focus on what someone is saying.<a href="/how-to-calm-anxiety-proven-tips-that-actually-work"> Learning how to calm anxiety</a> may help reduce some of the stress and physical responses associated with anxiety.</p>
+<p class="wp-block-paragraph">However, anxiety can affect concentration and the way the brain responds to sensory information. When you are anxious, your attention may become focused on possible threats or physical sensations. This can make ordinary sounds feel different or make it harder to focus on what someone is saying.<a href="/how-to-deal-with-anxiety-when-it-affects-daily-life"> Learning how to calm anxiety</a> may help reduce some of the stress and physical responses associated with anxiety.</p>
 
 <p class="wp-block-paragraph">For example, you may be able to hear a person speaking but have trouble understanding them in a crowded room when you are feeling highly anxious. This may feel like hearing loss even when your hearing ability has not actually changed.</p>
 

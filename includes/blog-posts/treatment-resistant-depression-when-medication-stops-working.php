@@ -75,7 +75,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph">TMS is an FDA-cleared, non-invasive neurostimulation treatment that uses magnetic pulses to stimulate underactive regions of the brain associated with mood regulation — primarily the left dorsolateral prefrontal cortex. TMS has a strong evidence base for treatment-resistant depression, with response rates of approximately 50–60% and remission rates of 30–35% in patients who have not responded to antidepressants.</p>
 
-<p class="wp-block-paragraph">Unlike medications, TMS has no systemic side effects and requires no sedation. Treatment is typically administered five days a week for four to six weeks. The <a href="/the-effectiveness-of-tms-on-treatment-resistant-depression">effectiveness of TMS for treatment-resistant depression</a> has been demonstrated across multiple large-scale clinical trials.</p>
+<p class="wp-block-paragraph">Unlike medications, TMS has no systemic side effects and requires no sedation. Treatment is typically administered five days a week for four to six weeks. The <a href="/treatment-resistant-depression">effectiveness of TMS for treatment-resistant depression</a> has been demonstrated across multiple large-scale clinical trials.</p>
 
 <p class="wp-block-paragraph">For those concerned about cost, TMS is covered by many insurance plans for treatment-resistant depression. Review our guide on <a href="/is-tms-therapy-covered-by-insurance-complete-guide-for">TMS therapy insurance coverage</a> and our breakdown of <a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">TMS cost without insurance</a> for detailed information.</p>
 

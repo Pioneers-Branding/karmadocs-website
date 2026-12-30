@@ -104,7 +104,7 @@ require_once __DIR__ . '/includes/header.php';
                     <li><strong>Schedule:</strong> sessions on most weekdays for about six weeks, with symptom checks along the way.</li>
                     <li><strong>Side effects:</strong> scalp discomfort and headache are common early on and usually ease as the course continues. Serious side effects are rare.</li>
                 </ul>
-                <p>For a deeper look at the treatment, read <a href="/how-can-i-get-tms-for-ocd">how to get TMS for OCD in the Coachella Valley</a> and <a href="/what-is-deep-tms-therapy-process-benefits-treatment-overview">what deep TMS involves</a>.</p>
+                <p>For a deeper look at the treatment, read how to get TMS for OCD in the Coachella Valley and <a href="/what-is-deep-tms-therapy-process-benefits-treatment-overview">what deep TMS involves</a>.</p>
             </div>
         </div>
     </section>

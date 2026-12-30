@@ -211,6 +211,20 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph"><strong>8. How do I find the best psychiatrist California for my condition?<br></strong>Use trusted platforms like <a href="/"><strong>KarmaDocs</strong></a> that verify credentials and allow patient reviews.</p>
 
+<h2 class="wp-block-heading">Which kind of psychiatrist do you need?</h2>
+
+<p class="wp-block-paragraph">No list can name one psychiatrist who suits everyone. Start with the problem you want help with:</p>
+
+<ul class="wp-block-list">
+<li><strong>Mood:</strong> experience with depression and bipolar disorder</li>
+<li><strong>Anxiety or trauma:</strong> a clinic that offers therapy as well as medicine</li>
+<li><strong>A child or teen:</strong> training in child and adolescent psychiatry</li>
+<li><strong>An older adult:</strong> experience with memory changes and several medicines at once</li>
+<li><strong>Far from a clinic:</strong> a California-licensed doctor who offers <a href="/telehealth-psychiatry">video visits</a></li>
+</ul>
+
+<p class="wp-block-paragraph">Before you book, look up the doctor&#8217;s license on the Medical Board of California website. It is free. You can also check <a href="/how-much-does-a-psychiatrist-cost-a-complete-guide-to-mental-health-care">what a psychiatrist costs</a>.</p>
+
 <h2 class="wp-block-heading" id="final-thoughts"><strong>Final Thoughts</strong></h2>
 
 <p class="wp-block-paragraph">Mental health is one of the most important investments you can make in yourself. Choosing the <em>best psychiatrist California</em> can transform not just your mood but your entire quality of life.</p>

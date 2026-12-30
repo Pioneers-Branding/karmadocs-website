@@ -65,7 +65,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <li><strong>Quieting Mind-Wandering:</strong> Reinforcing task-positive networks enables patients to effectively suppress internal distractions and intrusive thoughts.</li>
 </ol>
 
-<p class="wp-block-paragraph">Read our clinical guide on <a href="/is-tms-therapy-legitimate-a-2026-evidence-based-guide">is TMS therapy legitimate and scientific</a> for further neurobiological context.</p>
+<p class="wp-block-paragraph">Read our clinical guide on <a href="/is-tms-a-hoax">is TMS therapy legitimate and scientific</a> for further neurobiological context.</p>
 
 <h2 class="wp-block-heading" id="clinical-evidence-and-research">What Clinical Research Proves About TMS for ADHD</h2>
 

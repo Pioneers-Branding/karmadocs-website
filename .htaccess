@@ -44,6 +44,18 @@
     # Weaker TMS-cost article merged into the stronger one (both chased "TMS cost")
     RewriteRule ^the-cost-of-tms-without-insurance-your-complete-guide(?:\.php)?/?$ /tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment [R=301,L]
 
+    # Overlapping articles merged into the stronger page (31 Dec 2026)
+    RewriteRule ^adhd-treatment-online-can-it-work(?:\.php)?/?$ /adhd-online-doctors [R=301,L]
+    RewriteRule ^what-does-tms-therapy-help-with(?:\.php)?/?$ /what-are-tms-treatments [R=301,L]
+    RewriteRule ^top-10-psychiatrists-in-california-your-guide-to-trusted-mental-health-care(?:\.php)?/?$ /best-psychiatrist-california-how-to-find-expert-mental-health-care [R=301,L]
+    RewriteRule ^how-tms-helps-military-members-dependents(?:\.php)?/?$ /benefits-of-tms-for-military-personnel-addressing-unique-challenges [R=301,L]
+    RewriteRule ^how-tms-is-helping-veterans-address-mental-health-challenges(?:\.php)?/?$ /benefits-of-tms-for-military-personnel-addressing-unique-challenges [R=301,L]
+    RewriteRule ^is-tms-therapy-legitimate-a-2026-evidence-based-guide(?:\.php)?/?$ /is-tms-a-hoax [R=301,L]
+    RewriteRule ^how-long-does-tms-therapy-last(?:\.php)?/?$ /how-many-tms-sessions-do-you-need [R=301,L]
+    RewriteRule ^the-effectiveness-of-tms-on-treatment-resistant-depression(?:\.php)?/?$ /treatment-resistant-depression [R=301,L]
+    RewriteRule ^how-can-i-get-tms-for-ocd(?:\.php)?/?$ /tms-for-ocd [R=301,L]
+    RewriteRule ^how-to-calm-anxiety-proven-tips-that-actually-work(?:\.php)?/?$ /how-to-deal-with-anxiety-when-it-affects-daily-life [R=301,L]
+
     # Alias slug of the Cigna article -> its canonical URL
     RewriteRule ^does-cigna-cover-tms-therapy-what-patients-should-know(?:\.php)?/?$ /does-cigna-cover-tms-therapy [R=301,L]
 
@@ -82,7 +94,7 @@
 
     # Articles whose slug changed during the migration
     RewriteRule ^is-anxiety-a-disability/?$ /is-anxiety-a-disability-the-legal-and-medical-truth [R=301,L]
-    RewriteRule ^tms-helping-veterans-address-mental-health-challenges/?$ /how-tms-is-helping-veterans-address-mental-health-challenges [R=301,L]
+    RewriteRule ^tms-helping-veterans-address-mental-health-challenges/?$ /benefits-of-tms-for-military-personnel-addressing-unique-challenges [R=301,L]
     RewriteRule ^mental-health-role-of-psychiatrists/?$ /understanding-your-mental-health-the-vital-role-of-psychiatrists [R=301,L]
     RewriteRule ^culturally-responsive-care-for-diverse-mental-health/?$ /embracing-diversity-in-mental-health-care-culturally-responsive-psychiatry [R=301,L]
     RewriteRule ^what-is-major-depressive-disorder/?$ /depression [R=301,L]
@@ -91,7 +103,7 @@
     RewriteRule ^mental-health-palm-springs/?$ /mental-health-palm-springs-ca-karmadocs [R=301,L]
     RewriteRule ^does-ocd-go-away-without-treatment-palm-springs-experts-reveal/?$ /does-ocd-go-away-without-treatment [R=301,L]
     RewriteRule ^role-of-family-in-mental-health-recovery/?$ /family-and-friends-in-mental-health-recovery [R=301,L]
-    RewriteRule ^top-10-psychiatrists-in-california/?$ /top-10-psychiatrists-in-california-your-guide-to-trusted-mental-health-care [R=301,L]
+    RewriteRule ^top-10-psychiatrists-in-california/?$ /best-psychiatrist-california-how-to-find-expert-mental-health-care [R=301,L]
     RewriteRule ^how-much-does-a-psychiatrist-cost/?$ /how-much-does-a-psychiatrist-cost-a-complete-guide-to-mental-health-care [R=301,L]
     RewriteRule ^tms-cost-without-insurance/?$ /tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment [R=301,L]
     RewriteRule ^why-some-patients-say-tms-ruined-my-life/?$ /why-some-patients-say-tms-ruined-my-life-a-psychiatrists-perspective [R=301,L]

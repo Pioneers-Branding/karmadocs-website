@@ -31,7 +31,7 @@ $related = [
     ['depression', 'Depression treatment'],
     ['pharmacogenomic-testing', 'Pharmacogenomic testing'],
     ['treatment-resistant-depression-when-medication-stops-working', 'When medication stops working'],
-    ['the-effectiveness-of-tms-on-treatment-resistant-depression', 'How well TMS works for TRD'],
+    ['treatment-resistant-depression', 'How well TMS works for TRD'],
     ['can-depression-come-back-after-treatment', 'Can depression come back?'],
     ['insurance-rates', 'Insurance we accept'],
 ];
@@ -140,7 +140,7 @@ require_once __DIR__ . '/includes/header.php';
             <div class="space-y-5 text-gray-700 text-lg leading-relaxed">
                 <p>Call us at <a href="tel:+19512978375">(951) 297-8375</a> or <a href="/contact">request an appointment</a>. We see patients in Palm Springs, Rancho Mirage and Twentynine Palms, and many follow-up visits can be done by telehealth.</p>
                 <p>Gather what you can before your first visit: a list of medications you have tried, pharmacy records, and names of past prescribers and therapists. Plans that cover TMS usually ask for this history, so it speeds up approval. Our plans list is on the <a href="/insurance-rates">insurance and rates page</a>.</p>
-                <p>Want more background first? Read <a href="/treatment-resistant-depression-when-medication-stops-working">what to do when medication stops working</a> and <a href="/the-effectiveness-of-tms-on-treatment-resistant-depression">how well TMS works for treatment-resistant depression</a>, or take our short <a href="/tms-quiz">TMS quiz</a>.</p>
+                <p>Want more background first? Read <a href="/treatment-resistant-depression-when-medication-stops-working">what to do when medication stops working</a> and how well TMS works for treatment-resistant depression, or take our short <a href="/tms-quiz">TMS quiz</a>.</p>
                 <p>If you are thinking about suicide, call or text 988, the Suicide &amp; Crisis Lifeline, or call 911.</p>
             </div>
         </div>

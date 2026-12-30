@@ -86,7 +86,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <p class="wp-block-paragraph">The primary condition covered by Cigna. When medications fail, TMS reactivates sluggish neural pathways. Learn more in our review on <a href="/treatment-resistant-depression-when-medication-stops-working">treatment-resistant depression when medication stops working</a>.</p>
 
 <h3 class="wp-block-heading">2. Obsessive-Compulsive Disorder (OCD)</h3>
-<p class="wp-block-paragraph">Cigna covers FDA-cleared Deep TMS for OCD when patients do not respond to SSRIs and ERP therapy. Read our guide on <a href="/how-can-i-get-tms-for-ocd">how to get TMS for OCD</a>.</p>
+<p class="wp-block-paragraph">Cigna covers FDA-cleared Deep TMS for OCD when patients do not respond to SSRIs and ERP therapy. Read our guide on <a href="/tms-for-ocd">how to get TMS for OCD</a>.</p>
 
 <h3 class="wp-block-heading">3. Major Depression with Anxious Distress</h3>
 <p class="wp-block-paragraph">Cigna covers TMS for depressive episodes accompanied by severe anxiety. Explore our services for <a href="/anxiety">anxiety disorders</a>, <a href="/ocd">OCD care</a>, <a href="/ptsd">PTSD therapy</a>, and <a href="/bipolar">bipolar depression support</a>.</p>

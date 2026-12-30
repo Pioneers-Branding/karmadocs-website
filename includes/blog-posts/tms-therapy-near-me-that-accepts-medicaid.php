@@ -9,6 +9,8 @@ return '<p class="wp-block-paragraph">If you&#8217;ve been searching for <strong
 
 <p class="wp-block-paragraph">At <strong>Karma Doctors &amp; Associates</strong>, we believe everyone deserves access to high-quality mental health care. Our team helps patients in <strong><a href="/psychiatrist-near-palm-springs">Palm Springs</a>, <a href="/psychiatrist-near-palm-springs">Rancho Mirage</a>, <a href="/psychiatrist-near-cathedral-city">Cathedral City</a>, <a href="/psychiatrist-near-palm-desert">Palm Desert</a>, <a href="/psychiatrist-near-palm-desert">Desert Hot Springs</a>, <a href="/psychiatrist-near-palm-desert">Indio</a>, <a href="/psychiatrist-near-palm-desert">La Quinta</a>, and surrounding Coachella Valley communities</strong> understand their insurance benefits and determine whether TMS therapy is the right option for them.</p>
 
+<p class="wp-block-paragraph"><strong>In short:</strong> Medi-Cal is California&#8217;s Medicaid program, and coverage for TMS depends on your plan. Karma Doctors accepts IEHP. We do not accept Medi-Cal on its own or Molina. Call (951) 297-8375 and we will check your plan. See <a href="/does-iehp-cover-tms-therapy">how IEHP covers TMS</a>.</p>
+
 <h2 class="wp-block-heading">What Is TMS Therapy?</h2>
 
 <p class="wp-block-paragraph"><a href="/tms">Transcranial Magnetic Stimulation (TMS)</a> is an FDA-cleared treatment that uses targeted magnetic pulses to stimulate areas of the brain involved in mood regulation.</p>

@@ -82,7 +82,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <h2 class="wp-block-heading" id="coping-strategies-for-daily-anxiety">9 Proven Ways to Deal With Anxiety Day to Day</h2>
 
-<p class="wp-block-paragraph">These evidence-based strategies help calm symptoms in the moment and reduce anxiety over time. For more in-the-moment techniques, read <a href="/how-to-calm-anxiety-proven-tips-that-actually-work">how to calm anxiety: proven tips that actually work</a>.</p>
+<p class="wp-block-paragraph">These evidence-based strategies help calm symptoms in the moment and reduce anxiety over time. For more in-the-moment techniques, read how to calm anxiety: proven tips that actually work.</p>
 
 <h3 class="wp-block-heading">1. Slow Your Breathing to Calm Your Body</h3>
 <p class="wp-block-paragraph">Try <strong>4-7-8 breathing</strong> or box breathing: inhale for 4 seconds, hold, then exhale longer than you inhaled. A longer exhale activates the parasympathetic nervous system and lowers heart rate within minutes.</p>
@@ -145,6 +145,17 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <a href="tel:+19512978375" style="display:inline-block;background-color:#F48F12;color:#ffffff;font-weight:700;padding:12px 28px;border-radius:50px;text-decoration:none;text-transform:uppercase;font-size:0.82rem;letter-spacing:1px;">Call (951) 297-8375</a>
 </div>
 </div>
+
+<h2 class="wp-block-heading">How to calm anxiety in the moment</h2>
+
+<ul class="wp-block-list">
+<li><strong>Box breathing:</strong> breathe in for four counts, hold for four, breathe out for four, hold for four. Repeat for a few minutes.</li>
+<li><strong>Muscle relaxation:</strong> tense one muscle group for five seconds, then let go. Work from your feet to your face.</li>
+<li><strong>Write it down:</strong> put the worry on paper, then write one small thing you can do about it.</li>
+<li><strong>Call someone:</strong> tell a person you trust how you feel, even for five minutes.</li>
+</ul>
+
+<p class="wp-block-paragraph">New chest pain, fainting or trouble breathing needs medical care right away. Do not assume it is anxiety.</p>
 
 <h2 class="wp-block-heading" id="professional-anxiety-treatment">Professional Anxiety Treatment Options That Work</h2>
 

@@ -194,6 +194,19 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 <p class="wp-block-paragraph"><strong>8. How do I start treatment with KarmaDocs?<br></strong>Visit <a href="/"><strong>KarmaDocs</strong></a>, fill out a short intake form, and get matched with an <em>ADHD online doctor</em> within days.</p>
 
+<h2 class="wp-block-heading">Red flags when you choose an online ADHD provider</h2>
+
+<p class="wp-block-paragraph">Online ADHD care can work well, but only when the provider takes time to get to know you. Look elsewhere if:</p>
+
+<ul class="wp-block-list">
+<li>Your evaluation feels rushed</li>
+<li>There is no time for your questions</li>
+<li>You are given a medicine and nobody explains why</li>
+<li>Nobody talks you through side effects</li>
+</ul>
+
+<p class="wp-block-paragraph">Depression, PTSD and mood disorders can all look like ADHD. A full evaluation should come before any prescription. Here is <a href="/how-do-psychiatrists-diagnose-adhd-in-adults">how psychiatrists diagnose ADHD in adults</a>.</p>
+
 <h2 class="wp-block-heading" id="when-to-seek-help"><strong>When to Seek Help from ADHD Online Doctors</strong></h2>
 
 <p class="wp-block-paragraph">If you experience any of the following, it’s time to consult an expert:</p>

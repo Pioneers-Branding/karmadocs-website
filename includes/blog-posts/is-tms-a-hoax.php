@@ -60,7 +60,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <li><strong>Clinical Guideline Recognition:</strong> The American Psychiatric Association (APA), CANMAT (Canada), and NICE (UK) endorse rTMS as a first-tier interventional standard of care.</li>
 </ul>
 
-<p class="wp-block-paragraph">Read more in our comprehensive clinical guide on <a href="/is-tms-therapy-legitimate-a-2026-evidence-based-guide">is TMS therapy legitimate and evidence-based</a>.</p>
+<p class="wp-block-paragraph">Read more in our comprehensive clinical guide on is TMS therapy legitimate and evidence-based.</p>
 
 <h2 class="wp-block-heading" id="placebo-vs-reality-sham-trials">Placebo vs. Reality: What Sham-Controlled Trials Prove</h2>
 
@@ -84,7 +84,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <li><strong>Long-Term Durability:</strong> Follow-up studies in the <em>Journal of Clinical Psychiatry</em> show over 68% of responders maintain remission at 12 months.</li>
 </ul>
 
-<p class="wp-block-paragraph">By comparison, the NIMH STAR*D study demonstrated that after failing two antidepressant trials, the likelihood of remitting on a third oral medication drops to just 13.7%. A 50% to 60% response rate with TMS in this challenging group is clinically substantial. Learn more in our overview of <a href="/the-effectiveness-of-tms-on-treatment-resistant-depression">the effectiveness of TMS on treatment-resistant depression</a>.</p>
+<p class="wp-block-paragraph">By comparison, the NIMH STAR*D study demonstrated that after failing two antidepressant trials, the likelihood of remitting on a third oral medication drops to just 13.7%. A 50% to 60% response rate with TMS in this challenging group is clinically substantial. Learn more in our overview of <a href="/treatment-resistant-depression">the effectiveness of TMS on treatment-resistant depression</a>.</p>
 
 <h2 class="wp-block-heading" id="why-some-patients-say-tms-didnt-work">Why Doesn\'t TMS Work for Everyone? (Non-Response vs. Scam)</h2>
 
@@ -191,6 +191,15 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 <p class="wp-block-paragraph">We proudly serve patients throughout Coachella Valley, including <a href="/psychiatrist-near-palm-springs">Palm Springs</a>, <a href="/psychiatrist-near-rancho-mirage">Rancho Mirage</a>, <a href="/psychiatrist-near-palm-desert">Palm Desert</a>, <a href="/psychiatrist-near-cathedral-city">Cathedral City</a>, and <a href="/psychiatrist-near-twentynine-palms">Twentynine Palms</a>.</p>
 
 <p class="wp-block-paragraph">Our staff coordinates insurance benefits directly with Medicare and private insurers, ensuring clear coverage expectations before starting treatment.</p>
+
+<h2 class="wp-block-heading">Is TMS legitimate? What it is and what it is not</h2>
+
+<ul class="wp-block-list">
+<li><strong>It is not electroshock.</strong> You stay awake, and there is no anesthesia.</li>
+<li><strong>It is not experimental for depression.</strong> The FDA first cleared it for that use in 2008.</li>
+<li><strong>It is not instant.</strong> Most courses take several weeks.</li>
+<li><strong>It does not work for everyone.</strong> A clinic that promises it will is a warning sign.</li>
+</ul>
 
 <h2 class="wp-block-heading" id="conclusion-is-tms-a-hoax">Conclusion: Separating Science from Skepticism</h2>
 
