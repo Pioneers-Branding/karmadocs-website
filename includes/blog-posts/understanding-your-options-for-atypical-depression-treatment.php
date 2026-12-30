@@ -47,7 +47,7 @@ return '<div class="wp-block-group table-of-contents-block" style="border-color:
 
 &nbsp;
 
-<span style="font-weight: 400;">Transcranial Magnetic Stimulation (TMS) is an innovative treatment that uses magnetic impulses to change the brain. We use it to help people with treatment-resistant depression, Post-traumatic stress disorder, bipolar disorder, and more. </span><a href="https://karmatms.com/" target="_blank" rel="noopener"><span style="font-weight: 400;">KarmaTMS</span></a><span style="font-weight: 400;"> is an integrative psychiatric and TMS treatment center in Palm Desert, California. </span>
+<span style="font-weight: 400;">Transcranial Magnetic Stimulation (TMS) is an innovative treatment that uses magnetic impulses to change the brain. We use it to help people with treatment-resistant depression, Post-traumatic stress disorder, bipolar disorder, and more. </span><a href="https://karmatms.com/" target="_blank" rel="noopener"><span style="font-weight: 400;">KarmaTMS</span></a><span style="font-weight: 400;"> is a psychiatric and TMS practice with clinics in Palm Springs, Rancho Mirage and Twentynine Palms, California. </span>
 
 &nbsp;
 
