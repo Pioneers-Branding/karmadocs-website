@@ -212,7 +212,7 @@ $is_active = function($key) use ($page_key) {
                             <a href="<?php echo url('insurance-rates'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Insurance & Rates</a>
                             <a href="<?php echo url('medicare-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Medicare Patients</a>
                             <a href="<?php echo url('tricare-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Tricare &amp; TriWest</a>
-                            <a href="<?php echo url('iehp-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">IEHP &amp; Medi-Cal</a>
+                            <a href="<?php echo url('iehp-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">IEHP</a>
                             <a href="<?php echo url('anthem-blue-cross-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Anthem Blue Cross</a>
                             <a href="<?php echo url('blue-shield-of-california-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">Blue Shield of California</a>
                             <a href="<?php echo url('ppo-psychiatrist'); ?>" class="block px-4 py-2.5 hover:bg-gray-50 hover:text-brand-purple transition-colors text-xs font-bold text-gray-800">PPO Plans</a>
@@ -313,7 +313,7 @@ $is_active = function($key) use ($page_key) {
                         <a href="<?php echo url('insurance-rates'); ?>" class="block hover:text-brand-purple transition-colors">Insurance & Rates</a>
                         <a href="<?php echo url('medicare-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Medicare Patients</a>
                         <a href="<?php echo url('tricare-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Tricare &amp; TriWest</a>
-                        <a href="<?php echo url('iehp-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">IEHP &amp; Medi-Cal</a>
+                        <a href="<?php echo url('iehp-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">IEHP</a>
                         <a href="<?php echo url('anthem-blue-cross-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Anthem Blue Cross</a>
                         <a href="<?php echo url('blue-shield-of-california-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">Blue Shield of California</a>
                         <a href="<?php echo url('ppo-psychiatrist'); ?>" class="block hover:text-brand-purple transition-colors">PPO Plans</a>

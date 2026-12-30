@@ -72,15 +72,15 @@ require_once __DIR__ . '/includes/header.php';
 
 <section class="aws-hero">
     <div style="position: absolute; top:0; left:0; right:0; bottom:0; background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 30px 30px; opacity: 0.3;"></div>
-    <h1>Areas We Serve: Psychiatry Across the Coachella Valley</h1>
-    <p>Providing expert psychiatric clinical excellence to over 495 communities across California.</p>
+    <h1>Areas We Serve in the Coachella Valley and Inland Empire</h1>
+    <p>Our offices are in Palm Springs, Rancho Mirage and Twentynine Palms. Many visits can be by secure video while you are in California.</p>
 </section>
 
 <div class="max-w-7xl mx-auto px-4 py-16">
     <div class="aws-grid-header">
         <h2>Clinical Network</h2>
         <div class="line"></div>
-        <span style="color: #999; font-weight: 700;">41 Dedicated Location Pages</span>
+        <span style="color: #999; font-weight: 700;">48 Location Pages</span>
     </div>
 
     <div class="aws-location-grid">
@@ -91,10 +91,13 @@ require_once __DIR__ . '/includes/header.php';
         <a href="<?php echo url('psychiatrist-near-canyon-lake'); ?>" class="aws-loc-link">Canyon Lake</a>
         <a href="<?php echo url('psychiatrist-near-cathedral-city'); ?>" class="aws-loc-link">Cathedral City</a>
         <a href="<?php echo url('psychiatrist-near-cherry-valley'); ?>" class="aws-loc-link">Cherry Valley</a>
+        <a href="<?php echo url('psychiatrist-near-chino'); ?>" class="aws-loc-link">Chino</a>
         <a href="<?php echo url('psychiatrist-near-coachella'); ?>" class="aws-loc-link">Coachella</a>
         <a href="<?php echo url('psychiatrist-near-colton'); ?>" class="aws-loc-link">Colton</a>
         <a href="<?php echo url('psychiatrist-near-desert-hot-springs'); ?>" class="aws-loc-link">Desert Hot Springs</a>
         <a href="<?php echo url('psychiatrist-near-desert-shores'); ?>" class="aws-loc-link">Desert Shores</a>
+        <a href="<?php echo url('psychiatrist-near-fontana'); ?>" class="aws-loc-link">Fontana</a>
+        <a href="<?php echo url('psychiatrist-near-french-valley'); ?>" class="aws-loc-link">French Valley</a>
         <a href="<?php echo url('psychiatrist-near-hemet'); ?>" class="aws-loc-link">Hemet</a>
         <a href="<?php echo url('psychiatrist-near-homeland'); ?>" class="aws-loc-link">Homeland</a>
         <a href="<?php echo url('psychiatrist-near-indian-wells'); ?>" class="aws-loc-link">Indian Wells</a>
@@ -102,6 +105,7 @@ require_once __DIR__ . '/includes/header.php';
         <a href="<?php echo url('psychiatrist-near-la-quinta'); ?>" class="aws-loc-link">La Quinta</a>
         <a href="<?php echo url('psychiatrist-near-lake-elsinore'); ?>" class="aws-loc-link">Lake Elsinore</a>
         <a href="<?php echo url('psychiatrist-near-lakeland-village'); ?>" class="aws-loc-link">Lakeland Village</a>
+        <a href="<?php echo url('psychiatrist-near-march-air-reserve-base'); ?>" class="aws-loc-link">March Air Reserve Base</a>
         <a href="<?php echo url('psychiatrist-near-mecca'); ?>" class="aws-loc-link">Mecca</a>
         <a href="<?php echo url('psychiatrist-near-menifee'); ?>" class="aws-loc-link">Menifee</a>
         <a href="<?php echo url('psychiatrist-near-moreno-valley'); ?>" class="aws-loc-link">Moreno Valley</a>
@@ -112,6 +116,7 @@ require_once __DIR__ . '/includes/header.php';
         <a href="<?php echo url('psychiatrist-near-palm-springs'); ?>" class="aws-loc-link">Palm Springs</a>
         <a href="<?php echo url('psychiatrist-near-palo-verde'); ?>" class="aws-loc-link">Palo Verde</a>
         <a href="<?php echo url('psychiatrist-near-perris'); ?>" class="aws-loc-link">Perris</a>
+        <a href="<?php echo url('psychiatrist-near-rancho-cucamonga'); ?>" class="aws-loc-link">Rancho Cucamonga</a>
         <a href="<?php echo url('psychiatrist-near-rancho-mirage'); ?>" class="aws-loc-link">Rancho Mirage</a>
         <a href="<?php echo url('psychiatrist-near-redlands'); ?>" class="aws-loc-link">Redlands</a>
         <a href="<?php echo url('psychiatrist-near-riverside'); ?>" class="aws-loc-link">Riverside</a>
@@ -122,7 +127,9 @@ require_once __DIR__ . '/includes/header.php';
         <a href="<?php echo url('psychiatrist-near-temecula'); ?>" class="aws-loc-link">Temecula</a>
         <a href="<?php echo url('psychiatrist-near-thermal'); ?>" class="aws-loc-link">Thermal</a>
         <a href="<?php echo url('psychiatrist-near-twentynine-palms'); ?>" class="aws-loc-link">Twentynine Palms</a>
+        <a href="<?php echo url('psychiatrist-near-upland'); ?>" class="aws-loc-link">Upland</a>
         <a href="<?php echo url('psychiatrist-near-valle-vista'); ?>" class="aws-loc-link">Valle Vista</a>
+        <a href="<?php echo url('psychiatrist-near-wildomar'); ?>" class="aws-loc-link">Wildomar</a>
         <a href="<?php echo url('psychiatrist-near-winchester'); ?>" class="aws-loc-link">Winchester</a>
         <a href="<?php echo url('psychiatrist-near-yucca-valley'); ?>" class="aws-loc-link">Yucca Valley</a>
     </div>
