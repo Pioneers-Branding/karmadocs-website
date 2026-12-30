@@ -88,6 +88,11 @@ require_once __DIR__ . '/header.php';
 
     <?php $faq_heading = "Questions from $name"; include __DIR__ . '/../template-parts/faq-list.php'; ?>
     <?php
+    $related_heading = 'What we can help with';
+    $related = [['depression', 'Depression'], ['treatment-resistant-depression', 'Depression that has not improved'], ['anxiety', 'Anxiety and panic'], ['ptsd', 'PTSD'], ['adhd', 'Adult ADHD'], ['bipolar', 'Bipolar disorder'], ['trauma-therapy', 'Trauma therapy']];
+    foreach (require __DIR__ . '/condition-data.php' as $slug => $c) if ($c['live']) $related[] = [$slug, $c['name']];
+    $related[] = ['conditions', 'All conditions'];
+    include __DIR__ . '/../template-parts/related-links.php';
     $related_heading = "Near $name";
     $related = array_map(function ($s) use ($towns) { return ["psychiatrist-near-$s", $towns[$s]['name']]; }, $t['near']);
     $related[] = ['areas-we-serve', 'All areas'];

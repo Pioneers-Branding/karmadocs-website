@@ -76,6 +76,21 @@ require_once __DIR__ . '/includes/header.php';
         </div>
     </section>
 
+    <?php $complex = array_filter(require __DIR__ . '/includes/condition-data.php', function ($c) { return $c['live']; }); if ($complex): ?>
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <h2 class="font-sans text-3xl font-bold text-gray-900 mb-8">More Complex Cases</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <?php foreach ($complex as $slug => $c): ?>
+                <a href="<?php echo url($slug); ?>" class="block bg-white rounded-2xl p-6 border border-gray-100 hover:border-brand-purple transition-colors">
+                    <h3 class="font-sans text-xl font-bold text-gray-900 mb-3"><?php echo $c['name']; ?></h3>
+                    <p class="text-gray-700 leading-relaxed"><?php echo $c['lead']; ?></p>
+                </a>
+                <?php endforeach; ?>
+            </div>
+        </div>
+    </section>
+    <?php endif; ?>
     <section class="py-16 bg-white">
         <div class="container mx-auto px-4 max-w-5xl">
             <h2 class="font-sans text-3xl font-bold text-gray-900 mb-4">Care for Specific Groups</h2>

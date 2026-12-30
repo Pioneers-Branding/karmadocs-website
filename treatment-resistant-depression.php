@@ -146,6 +146,7 @@ require_once __DIR__ . '/includes/header.php';
         </div>
     </section>
 
+    <?php include __DIR__ . '/template-parts/care-access.php'; ?>
     <?php include __DIR__ . '/template-parts/faq-list.php'; ?>
     <?php include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php $cta_heading = 'Take the Next Step With Treatment-Resistant Depression'; include __DIR__ . '/template-parts/cta-band.php'; ?>

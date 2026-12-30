@@ -868,6 +868,6 @@ require_once __DIR__ . '/includes/header.php';
     </section>
 
     <!-- Footer -->
-    <?php $related = [['tms-for-anxiety', 'TMS for anxiety'], ['cognitive-behavioral-therapy', 'CBT for anxiety'], ['conditions', 'All conditions we treat'], ['psychiatric-evaluation', 'Start with a psychiatric evaluation'], ['therapy', 'Therapy for anxiety in Palm Springs'], ['medication-management', 'Anxiety medication management'], ['telehealth-psychiatry', 'Telehealth psychiatry visits'], ['physical-symptoms-of-anxiety-most-people-dont-recognize', 'Physical symptoms of anxiety'], ['faq', 'Patient FAQ']]; include __DIR__ . '/template-parts/related-links.php'; ?>
+    <?php include __DIR__ . '/template-parts/care-access.php'; $related = [['tms-for-anxiety', 'TMS for anxiety'], ['cognitive-behavioral-therapy', 'CBT for anxiety'], ['conditions', 'All conditions we treat'], ['psychiatric-evaluation', 'Start with a psychiatric evaluation'], ['therapy', 'Therapy for anxiety in Palm Springs'], ['medication-management', 'Anxiety medication management'], ['telehealth-psychiatry', 'Telehealth psychiatry visits'], ['physical-symptoms-of-anxiety-most-people-dont-recognize', 'Physical symptoms of anxiety'], ['faq', 'Patient FAQ']]; include __DIR__ . '/template-parts/related-links.php'; ?>
     <?php include __DIR__ . '/template-parts/cta-band.php'; ?>
     <?php require_once __DIR__ . '/includes/footer.php'; ?>

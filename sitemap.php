@@ -56,6 +56,10 @@ $static_pages = [
     ['path' => '/terms-conditions', 'changefreq' => 'yearly', 'priority' => '0.3'],
 ];
 
+foreach (require __DIR__ . '/includes/condition-data.php' as $slug => $c) {
+    if ($c['live']) $static_pages[] = ['path' => "/$slug", 'changefreq' => 'monthly', 'priority' => '0.9'];
+}
+
 $area_files = glob(__DIR__ . '/locations/location-psychiatrist-near-*.php');
 sort($area_files);
 
