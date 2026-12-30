@@ -43,6 +43,7 @@ require_once __DIR__ . '/header.php';
                 <a href="tel:+19512978375" class="inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-brand-orange hover:bg-brand-orangeHover text-white font-bold tracking-wide transition-colors shadow-lg"><i class="fas fa-phone-alt mr-2"></i> Call (951) 297-8375</a>
                 <a href="<?php echo url('contact'); ?>" class="inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-white text-brand-purple hover:bg-gray-100 font-bold tracking-wide transition-colors shadow-lg">Request an Appointment</a>
             </div>
+            <p class="mt-6 text-base text-purple-100">Video visits within 48 hours, subject to clinician availability and eligibility.</p>
         </div>
     </section>
 
@@ -79,7 +80,7 @@ require_once __DIR__ . '/header.php';
         <div class="container mx-auto px-4 max-w-3xl">
             <h2 class="font-sans text-3xl font-bold text-gray-900 mb-6">Video or office visit?</h2>
             <div class="space-y-5 text-gray-700 text-lg leading-relaxed">
-                <p>Medication follow-ups and therapy can often be by <a href="<?php echo url('telehealth-psychiatry'); ?>" class="text-brand-purple font-semibold underline">secure video</a> while you are in California. A first evaluation may be possible by video too, depending on your needs, so ask when you book. <a href="<?php echo url('tms'); ?>" class="text-brand-purple font-semibold underline">TMS</a>, brain mapping and some prescriptions need an office visit.</p>
+                <p>Medication follow-ups and therapy can often be by <a href="<?php echo url('telehealth-psychiatry'); ?>" class="text-brand-purple font-semibold underline">secure video</a> while you are in California. Your first visit can be by video too, within 48 hours. That depends on clinician availability and whether video care is right for you, so please call to check. <a href="<?php echo url('tms'); ?>" class="text-brand-purple font-semibold underline">TMS</a>, brain mapping and some prescriptions need an office visit.</p>
                 <p><strong>Insurance:</strong> we accept most <a href="<?php echo url('ppo-psychiatrist'); ?>" class="text-brand-purple font-semibold underline">PPO plans</a>, <a href="<?php echo url('iehp-psychiatrist'); ?>" class="text-brand-purple font-semibold underline">IEHP</a>, <a href="<?php echo url('medicare-psychiatrist'); ?>" class="text-brand-purple font-semibold underline">Medicare</a> and <a href="<?php echo url('tricare-psychiatrist'); ?>" class="text-brand-purple font-semibold underline">TRICARE</a>. We check your benefits before your first visit.</p>
             </div>
         </div>
