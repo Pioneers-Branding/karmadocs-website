@@ -19,6 +19,8 @@
 
     # Dynamic XML sitemap
     RewriteRule ^sitemap\.xml$ sitemap.php [L]
+    # Old WordPress sitemap address, still registered in Search Console
+    RewriteRule ^sitemap_index\.xml$ /sitemap.xml [R=301,L]
 
     # Leftover WordPress system/login/asset endpoints and Cloudflare email-protection -> 410 Gone
     # Handled above .php stripping so /wp-login.php does not 301 to /wp-login -> 404.

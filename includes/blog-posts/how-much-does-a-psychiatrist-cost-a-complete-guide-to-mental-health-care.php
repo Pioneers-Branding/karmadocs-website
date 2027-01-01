@@ -3,7 +3,9 @@
  * Article body: how-much-does-a-psychiatrist-cost-a-complete-guide-to-mental-health-care
  * Migrated from karmadocs.com WordPress export.
  */
-return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px solid #6b21a8;border-radius:8px;padding:18px 20px"><strong>Short answer:</strong> Without insurance, a first psychiatrist visit in the US often costs a few hundred dollars, and follow-ups usually cost less. With insurance, you normally pay a copay or coinsurance, and your deductible may apply first. Prices differ by clinic, visit length and plan, so ask for the exact cost before you book.</p>
+return '<p class="wp-block-paragraph"><strong>Short answer:</strong> Without insurance, a first psychiatrist visit in the US usually costs about $250 to $600, and a follow-up about $100 to $300. With insurance, most people pay about $20 to $60 a visit, once any deductible is met. These are estimates. Prices differ by clinic, visit length and plan, so ask for the exact cost before you book.</p>
+<figure style="margin:24px 0;"><img src="/assets/blog/psychiatrist-cost-with-and-without-insurance.webp" alt="Chart of typical psychiatrist prices: first visit without insurance $250 to $600, follow-up $100 to $300, video visit $120 to $200, your share with insurance $20 to $60." width="1080" height="900" loading="lazy" decoding="async" style="width:100%;max-width:640px;height:auto;border-radius:12px;"><figcaption style="font-size:14px;color:#4b5563;margin-top:8px;">General estimates, not a quote from our clinics.</figcaption></figure>
+
 
 <div class="wp-block-group table-of-contents-block" style="border-color:#2b6cb0;border-width:2px;border-radius:8px;background-color:#ebf8ff;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
 
@@ -41,15 +43,13 @@ return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px 
 
 <p class="wp-block-paragraph">Understanding psychiatrist costs helps you plan for care. Learn more about finding the <a href="/best-psychiatrist-california-how-to-find-expert-mental-health-care">best psychiatrist in California</a> for your needs. If you&#8217;re exploring TMS Therapy, read about <a href="/tms-cost-without-insurance-what-you-need-to-know-before-starting-treatment">TMS cost without insurance</a> and <a href="/is-tms-therapy-covered-by-insurance-complete-guide-for">TMS insurance coverage options</a>.</p>
 
-<p class="wp-block-paragraph">According to <a href="https://en.wikipedia.org/wiki/Psychiatry" rel="nofollow noopener" target="_blank">Wikipedia&#8217;s article on psychiatry</a>, psychiatrists are medical doctors who specialize in diagnosing, treating, and preventing mental disorders — and are the only mental health professionals who can prescribe medications in most jurisdictions.</p>
 
-<p class="wp-block-paragraph">If you’ve ever searched online wondering <strong>how much does a psychiatrist cost</strong>, you’re not alone. Cost is one of the first concerns many people have when considering professional mental health care.</p>
 
-<p class="wp-block-paragraph">The truth is, the cost of seeing a psychiatrist can vary widely — depending on where you live, your insurance coverage, the type of visit, and even the treatment method. But the good news is, mental health care has become more accessible and affordable than ever before.</p>
 
-<p class="wp-block-paragraph">At <strong>KarmaDocs</strong>, we believe cost should never be a barrier to wellness. Our compassionate psychiatrists and therapists offer flexible, patient-centered care — from in-person sessions to convenient online appointments — so you can access the help you need without financial stress.</p>
 
-<p class="wp-block-paragraph">This comprehensive guide explains <strong>how much psychiatrists cost</strong>, <strong>what affects pricing</strong>, <strong>how insurance can help</strong>, and <strong>how to find affordable, high-quality psychiatric care in 2025</strong>.</p>
+
+
+
 
 <h2 class="wp-block-heading" id="what-psychiatrists-do"><strong>Understanding What Psychiatrists Do</strong></h2>
 
@@ -75,7 +75,7 @@ return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px 
 
 <p class="wp-block-paragraph">If you’re paying out-of-pocket, the <strong>average cost of a psychiatrist visit in the U.S. ranges from $150 to $600 per session</strong>, depending on the type of appointment and provider experience.</p>
 
-<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Type of Appointment</strong></td><td><strong>Average Cost (Without Insurance)</strong></td><td><strong>Description</strong></td></tr><tr><td><strong>Initial Evaluation (60–90 mins)</strong></td><td>$250–$600</td><td>Comprehensive assessment, diagnosis, and treatment plan</td></tr><tr><td><strong>Follow-Up Session (15–30 mins)</strong></td><td>$100–$300</td><td>Medication management and symptom review</td></tr><tr><td><strong>Therapy Session (45–60 mins)</strong></td><td>$150–$250</td><td>Ongoing psychotherapy with or without medication</td></tr><tr><td><strong>TMS Therapy (per session)</strong></td><td>$250–$450</td><td>Non-invasive brain stimulation for treatment-resistant depression</td></tr><tr><td><strong>Emergency or After-Hours Appointment</strong></td><td>$300–$600</td><td>Urgent mental health intervention</td></tr></tbody></table></figure>
+<figure class="wp-block-table" style="overflow-x:auto;"><table class="has-fixed-layout"><tbody><tr><td><strong>Type of Appointment</strong></td><td><strong>Average Cost (Without Insurance)</strong></td><td><strong>Description</strong></td></tr><tr><td><strong>Initial Evaluation (60–90 mins)</strong></td><td>$250–$600</td><td>Comprehensive assessment, diagnosis, and treatment plan</td></tr><tr><td><strong>Follow-Up Session (15–30 mins)</strong></td><td>$100–$300</td><td>Medication management and symptom review</td></tr><tr><td><strong>Therapy Session (45–60 mins)</strong></td><td>$150–$250</td><td>Ongoing psychotherapy with or without medication</td></tr><tr><td><strong>TMS Therapy (per session)</strong></td><td>$250–$450</td><td>Non-invasive brain stimulation for treatment-resistant depression</td></tr><tr><td><strong>Emergency or After-Hours Appointment</strong></td><td>$300–$600</td><td>Urgent mental health intervention</td></tr></tbody></table></figure>
 
 <p class="wp-block-paragraph">At <strong>KarmaDocs</strong>, transparent pricing and insurance compatibility ensure you always know what to expect — no surprise bills, just quality care at fair rates.</p>
 
@@ -83,7 +83,7 @@ return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px 
 
 <p class="wp-block-paragraph">With insurance, most patients pay <strong>between $20 and $60 per visit</strong> after copays and deductibles.</p>
 
-<p class="wp-block-paragraph">Because psychiatric care is considered a medical service, most major insurance plans — including <strong>Blue Cross, Aetna, Cigna, UnitedHealthcare, and Medicare</strong> — cover psychiatry visits when medically necessary.</p>
+<p class="wp-block-paragraph">Because psychiatric care is considered a medical service, most major insurance plans — including <strong>Blue Cross, Aetna, Cigna and Medicare</strong> — cover psychiatry visits when medically necessary.</p>
 
 <p class="wp-block-paragraph">However, coverage depends on:</p>
 
@@ -131,7 +131,7 @@ return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px 
 
 <p class="wp-block-paragraph">Since <strong>KarmaDocs</strong> is based in California, here’s a closer look at typical psychiatrist rates across the state:</p>
 
-<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Service Type</strong></td><td><strong>Average Cost (CA)</strong></td><td><strong>Notes</strong></td></tr><tr><td>Initial Psychiatric Evaluation</td><td>$300–$500</td><td>60–90 minutes</td></tr><tr><td>Medication Management</td><td>$150–$250</td><td>20–30 minutes</td></tr><tr><td>Psychotherapy</td><td>$180–$250</td><td>Per session</td></tr><tr><td>TMS Therapy (per session)</td><td>$300–$450</td><td>Typically covered by insurance after approval</td></tr><tr><td>Telepsychiatry</td><td>$120–$200</td><td>Often more affordable, equally effective</td></tr></tbody></table></figure>
+<figure class="wp-block-table" style="overflow-x:auto;"><table class="has-fixed-layout"><tbody><tr><td><strong>Service Type</strong></td><td><strong>Average Cost (CA)</strong></td><td><strong>Notes</strong></td></tr><tr><td>Initial Psychiatric Evaluation</td><td>$300–$500</td><td>60–90 minutes</td></tr><tr><td>Medication Management</td><td>$150–$250</td><td>20–30 minutes</td></tr><tr><td>Psychotherapy</td><td>$180–$250</td><td>Per session</td></tr><tr><td>TMS Therapy (per session)</td><td>$300–$450</td><td>Typically covered by insurance after approval</td></tr><tr><td>Telepsychiatry</td><td>$120–$200</td><td>Often more affordable, equally effective</td></tr></tbody></table></figure>
 
 <p class="wp-block-paragraph"><strong>KarmaDocs</strong> strives to make care accessible with flexible payment options and insurance partnerships. Our team helps you maximize your benefits while keeping treatment affordable.</p>
 
@@ -167,7 +167,7 @@ return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px 
 
 <p class="wp-block-paragraph">The good news is that most antidepressants, antianxiety medications, and mood stabilizers are available as <strong>generics</strong>, keeping costs low.</p>
 
-<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Medication Type</strong></td><td><strong>Generic Example</strong></td><td><strong>Average Monthly Cost (Without Insurance)</strong></td></tr><tr><td>SSRI Antidepressants</td><td>Sertraline (Zoloft), Fluoxetine (Prozac)</td><td>$5–$30</td></tr><tr><td>SNRI Antidepressants</td><td>Duloxetine (Cymbalta), Venlafaxine (Effexor)</td><td>$10–$50</td></tr><tr><td>Mood Stabilizers</td><td>Lithium, Lamotrigine (Lamictal)</td><td>$15–$60</td></tr><tr><td>Antianxiety Medications</td><td>Buspirone, Hydroxyzine</td><td>$5–$25</td></tr><tr><td>ADHD Medications</td><td>Adderall, Ritalin</td><td>$20–$120</td></tr></tbody></table></figure>
+<figure class="wp-block-table" style="overflow-x:auto;"><table class="has-fixed-layout"><tbody><tr><td><strong>Medication Type</strong></td><td><strong>Generic Example</strong></td><td><strong>Average Monthly Cost (Without Insurance)</strong></td></tr><tr><td>SSRI Antidepressants</td><td>Sertraline (Zoloft), Fluoxetine (Prozac)</td><td>$5–$30</td></tr><tr><td>SNRI Antidepressants</td><td>Duloxetine (Cymbalta), Venlafaxine (Effexor)</td><td>$10–$50</td></tr><tr><td>Mood Stabilizers</td><td>Lithium, Lamotrigine (Lamictal)</td><td>$15–$60</td></tr><tr><td>Antianxiety Medications</td><td>Buspirone, Hydroxyzine</td><td>$5–$25</td></tr><tr><td>ADHD Medications</td><td>Adderall, Ritalin</td><td>$20–$120</td></tr></tbody></table></figure>
 
 <p class="wp-block-paragraph">Most insurance plans cover prescription costs, especially for FDA-approved medications used in psychiatric care. KarmaDocs psychiatrists tailor prescriptions to medical needs and patient budgets.</p>
 
@@ -175,14 +175,14 @@ return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px 
 
 <h3 class="wp-block-heading"><strong>TMS Therapy (Transcranial Magnetic Stimulation)</strong></h3>
 
-<p class="wp-block-paragraph">One of the most advanced and effective treatments for depression, <strong>TMS therapy</strong> is FDA-approved and covered by most insurance providers.</p>
+<p class="wp-block-paragraph">One of the most advanced and effective treatments for depression, <strong>TMS therapy</strong> is FDA-cleared and covered by most insurance providers.</p>
 
 <ul class="wp-block-list">
 <li><strong>Per-Session Cost:</strong> $250–$450 (before insurance)<br></li>
 
 <li><strong>Typical Treatment Course:</strong> 30–36 sessions over 6–8 weeks<br></li>
 
-<li><strong>Insurance Coverage:</strong> Often 100% after preauthorization<br></li>
+<li><strong>Insurance Coverage:</strong> Often covered after the plan approves it first<br></li>
 </ul>
 
 <p class="wp-block-paragraph">At <strong>KarmaDocs</strong>, TMS therapy is performed in a comfortable, spa-like environment under the guidance of <strong>Dr. Keerthy Sunder</strong>, a double board-certified psychiatrist.</p>
@@ -229,7 +229,7 @@ return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px 
 
 <p class="wp-block-paragraph">While psychiatrists focus on diagnosis and medication management, therapists focus on counseling and behavioral change.</p>
 
-<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Provider Type</strong></td><td class="has-text-align-center" data-align="center"><strong>Average Cost</strong></td><td class="has-text-align-center" data-align="center"><strong>Can Prescribe Medication?</strong></td></tr><tr><td><strong>Psychiatrist</strong></td><td class="has-text-align-center" data-align="center">$150–$500 per visit</td><td class="has-text-align-center" data-align="center">Yes</td></tr><tr><td><strong>Psychologist</strong></td><td class="has-text-align-center" data-align="center">$100–$250 per session</td><td class="has-text-align-center" data-align="center">No</td></tr><tr><td><strong>Therapist (LCSW/LMFT)</strong></td><td class="has-text-align-center" data-align="center">$80–$200 per session</td><td class="has-text-align-center" data-align="center">No</td></tr></tbody></table></figure>
+<figure class="wp-block-table" style="overflow-x:auto;"><table class="has-fixed-layout"><tbody><tr><td><strong>Provider Type</strong></td><td class="has-text-align-center" data-align="center"><strong>Average Cost</strong></td><td class="has-text-align-center" data-align="center"><strong>Can Prescribe Medication?</strong></td></tr><tr><td><strong>Psychiatrist</strong></td><td class="has-text-align-center" data-align="center">$150–$500 per visit</td><td class="has-text-align-center" data-align="center">Yes</td></tr><tr><td><strong>Psychologist</strong></td><td class="has-text-align-center" data-align="center">$100–$250 per session</td><td class="has-text-align-center" data-align="center">No</td></tr><tr><td><strong>Therapist (LCSW/LMFT)</strong></td><td class="has-text-align-center" data-align="center">$80–$200 per session</td><td class="has-text-align-center" data-align="center">No</td></tr></tbody></table></figure>
 
 <p class="wp-block-paragraph">Many patients benefit from combining psychiatry with therapy — addressing both biological and emotional aspects of mental health. <strong>KarmaDocs</strong> offers <strong>integrative care</strong>, coordinating between psychiatrists and therapists for holistic wellness.</p>
 
