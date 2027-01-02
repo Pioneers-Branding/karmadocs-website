@@ -3,7 +3,9 @@
  * Article body: does-adhd-get-worse-without-treatment-long-term-effects
  * Migrated from karmadocs.com WordPress export.
  */
-return '<p class="wp-block-paragraph">Does ADHD get worse without treatment is one of the most important questions asked by individuals, parents, and adults who suspect they may be living with attention deficit hyperactivity disorder. ADHD is not simply a phase or a lack of discipline. It is a lifelong neurodevelopmental condition that affects how the brain manages attention, impulse control, motivation, and emotional regulation. </p>
+return '<p class="wp-block-paragraph" style="background:#faf5ff;border-left:4px solid #6b21a8;border-radius:8px;padding:18px 20px"><strong>Short answer:</strong> ADHD does not get biologically worse over time, but its impact often increases without treatment. As school, work and relationships ask more of you, problems with focus, organization and emotions can become easier to notice.</p>
+
+<p class="wp-block-paragraph">Does ADHD get worse without treatment is one of the most important questions asked by individuals, parents, and adults who suspect they may be living with attention deficit hyperactivity disorder. ADHD is not simply a phase or a lack of discipline. It is a lifelong neurodevelopmental condition that affects how the brain manages attention, impulse control, motivation, and emotional regulation. </p>
 
 <p class="wp-block-paragraph">When left unaddressed, the effects of untreated ADHD can quietly intensify over time, creating deeper challenges in education, work, relationships, and mental health. For individuals exploring <strong><a title="" href="/adhd">ADHD treatment in Palm Springs</a>, Karma Doctors &amp; Associates</strong>, understanding what happens when ADHD goes untreated is a crucial first step toward long term stability and growth.</p>
 
